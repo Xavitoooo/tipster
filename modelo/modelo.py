@@ -9,7 +9,8 @@ entrada.json es una lista. Cada elemento, uno de estos tipos:
   "casas1x2":[[..],..],"par":[cuota_mas,cuota_menos],"cuota":1.91}
  {"tipo":"jugador","id":"..","por90":0.9,"minutos90":800,"media_puesto":0.6,"minutos_previstos":70,
   "rival_concede":4.8,"media_liga":4.2,"linea":0.5,"cuota":1.80}
-"casas" son cuotas completas de una misma casa; cuantas más, mejor. "cuota" es la que se puede apostar.
+"casas" son cuotas completas de una misma casa y recientes; cuantas más, mejor. Las filas de comparadores con
+el mejor precio de varias casas (suman menos de 101,5 %) NO valen aquí y se ignoran: solo sirven para "cuota". "cuota" es la que se puede apostar.
 """
 import json,math,os,sys
 A=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'parametros.json')))
@@ -18,8 +19,8 @@ VALOR_MINIMO=.02   # la cuota mínima exige un 2 % de ventaja
 lg=lambda p:math.log(p/(1-p)); sg=lambda z:1/(1+math.exp(-z))
 def sin_margen(c): s=sum(1/x for x in c); return [1/x/s for x in c]
 def consenso(casas):
-    q=[sin_margen(c) for c in casas if all(x>1 for x in c)]
-    if not q: raise ValueError('faltan cuotas completas')
+    q=[sin_margen(c) for c in casas if all(x>1 for x in c) and sum(1/x for x in c)>=1.015]
+    if not q: raise ValueError('faltan cuotas completas de una misma casa')
     return [sum(x[i] for x in q)/len(q) for i in range(len(q[0]))]
 def calibrar(p,k): a,b=A['mercado'][k]; return sg(a*lg(p)+b)
 def resultado(casas):
@@ -55,4 +56,6 @@ def calcular(e):
     v=p*e['cuota']-1
     return dict(id=e['id'],confianza=round(p*100,1),necesario=round(100/e['cuota'],1),cuota=e['cuota'],minima=math.ceil((1+VALOR_MINIMO)/p*100-1e-9)/100,ventaja=round(v*100,1),compensa=v>=VALOR_MINIMO,**x)
 if __name__=='__main__':
-    for e in json.load(open(sys.argv[1])): print(json.dumps(calcular(e),ensure_ascii=False))
+    for e in json.load(open(sys.argv[1])):
+        try: print(json.dumps(calcular(e),ensure_ascii=False))
+        except (ValueError,KeyError) as x: print(json.dumps(dict(id=e.get('id'),error=str(x)),ensure_ascii=False))

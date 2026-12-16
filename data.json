@@ -1,43 +1,175 @@
 {
- "actualizado": "2026-12-16T19:40:00+01:00",
+ "actualizado": "2026-12-16T19:43:59+01:00",
  "dias": [
   {
    "fecha": "2026-12-16",
-   "nota": "Recalculadas a las 19:40 con la nueva fórmula. Las cuotas no son de Winamax: mira la mínima de cada una.",
+   "nota": "Apuestas cambiadas a las 19:43 con la fórmula. Las cuotas no son de Winamax: mira la mínima de cada una.",
    "picks": [
     {
-     "partido": "Sant Andreu - Valencia",
-     "competicion": "Copa del Rey",
-     "hora": "21:00",
-     "apuesta": "Gana el Valencia",
-     "cuota": 1.9,
-     "fuente_cuota": "Notiactual",
-     "minima": 1.84,
-     "confianza": 56,
+     "partido": "Crystal Palace - Sunderland",
+     "competicion": "Carabao Cup",
+     "hora": "20:30",
+     "apuesta": "Gana el Crystal Palace",
+     "cuota": 2.24,
+     "fuente_cuota": "Wincomparator (mejor precio visto a las 17:46)",
+     "minima": 2.19,
+     "confianza": 47,
      "porque": [
       {
-       "t": "Suma 15 victorias seguidas como visitante en Copa.",
-       "u": "https://notiactual.com/pronosticos-copa-del-rey-16dic26/"
+       "t": "Viene de ganar 2-1 al Manchester United.",
+       "u": "https://www.tntsports.co.uk/betting/tips/crystal-palace-vs-sunderland-prediction-tips-and-odds-16-12-2026/"
       },
       {
-       "t": "Lleva ocho partidos sin perder fuera de casa.",
-       "u": "https://www.eldesmarque.com/futbol/copa-del-rey/20261216/posibles-andreu-valencia-cf-aguirre_18_020965472.html"
+       "t": "Ha pasado 13 de sus últimas 15 eliminatorias en casa en esta copa.",
+       "u": "https://news.paddypower.com/football/2026/12/16/crystal-palace-sunderland-bet-builder-tips-wednesday-16-december/"
       }
      ],
-     "riesgo": "Aguirre prepara muchos cambios y el Sant Andreu ya ganó 3-0 al Eibar.",
+     "riesgo": "El Palace es último en la Premier y el Sunderland no pierde en su campo desde 2013. Varias cuotas de la media son de hace dos días.",
      "estado": "pendiente",
      "marcador": "",
      "local": {
-      "color": "#f5c431",
-      "color2": "#d01f2e",
+      "color": "#1b458f",
+      "color2": "#c4122e",
       "dibujo": "rayas"
      },
      "visitante": {
-      "color": "#ffffff",
-      "color2": "#15171a",
+      "color": "#d81e2c",
+      "color2": "#ffffff",
+      "dibujo": "rayas"
+     },
+     "calculo": "Media de 6 casas sin comisión y ajuste con el histórico."
+    },
+    {
+     "partido": "Liverpool - Bournemouth",
+     "competicion": "Carabao Cup",
+     "hora": "21:00",
+     "apuesta": "Gana el Liverpool",
+     "cuota": 1.95,
+     "fuente_cuota": "Wincomparator (mejor precio visto a las 17:46)",
+     "minima": 1.94,
+     "confianza": 53,
+     "porque": [
+      {
+       "t": "Ha ganado cinco de los últimos seis partidos contra el Bournemouth.",
+       "u": "https://dailysports.net/predictions/iraola-faces-his-former-club-liverpool-vs-bournemouth-prediction-16122026"
+      },
+      {
+       "t": "El Bournemouth ha perdido 11 de sus 12 visitas a Anfield.",
+       "u": "https://news.williamhill.com/football/carabao-cup-predictions-and-betting-tips-for-wednesday-16th-december-2026"
+      }
+     ],
+     "riesgo": "El Liverpool lleva tres partidos sin ganar. Varias cuotas de la media son de hace dos días.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#c8102e",
+      "color2": "#ffffff",
       "dibujo": "lisa"
      },
-     "calculo": "Media de las cuotas sin comisión (1 juego de cuotas) y ajuste con el histórico."
+     "visitante": {
+      "color": "#d3122a",
+      "color2": "#15171a",
+      "dibujo": "rayas"
+     },
+     "calculo": "Media de 6 casas sin comisión y ajuste con el histórico."
+    },
+    {
+     "partido": "Crystal Palace - Sunderland",
+     "competicion": "Carabao Cup",
+     "hora": "20:30",
+     "apuesta": "Sunderland, más de 4,5 córners",
+     "cuota": 2.17,
+     "fuente_cuota": "BetMGM, según Sportsgambler",
+     "minima": 2.2,
+     "confianza": 46,
+     "porque": [
+      {
+       "t": "El Palace ha concedido 9,1 córners de media en sus últimos 10 partidos.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/crystal-palace-vs-sunderland-prediction-lineups-odds-2026-12-16/"
+      },
+      {
+       "t": "El Sunderland saca 4,3 córners por partido en 23 partidos.",
+       "u": "https://www.forebet.com/en/football/matches/crystal-palace-sunderland-2567738"
+      }
+     ],
+     "riesgo": "No ha pasado de 4 córners en sus últimos cinco partidos, y otra fuente le da solo 2,1 de media reciente.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#1b458f",
+      "color2": "#c4122e",
+      "dibujo": "rayas"
+     },
+     "visitante": {
+      "color": "#d81e2c",
+      "color2": "#ffffff",
+      "dibujo": "rayas"
+     },
+     "calculo": "Córners esperados del Sunderland: 5,1. Cuota 43 %, modelo 54 %."
+    },
+    {
+     "partido": "Nápoles - Fiorentina",
+     "competicion": "Copa Italia",
+     "hora": "21:00",
+     "apuesta": "Gana el Nápoles",
+     "cuota": 1.71,
+     "fuente_cuota": "Wincomparator",
+     "minima": 1.79,
+     "confianza": 57,
+     "porque": [
+      {
+       "t": "La Fiorentina ha perdido cinco de sus seis últimas salidas y lleva tres sin marcar fuera.",
+       "u": "https://legalbet.es/pronosticos-deportivos/apuesta-combinada-de-futbol-para-el-16-de-diciembre-sergio-gonzalez/"
+      }
+     ],
+     "riesgo": "Al Nápoles le faltan De Bruyne, Buongiorno, Meret, Beukema y Vergara.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#1b9be2",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     },
+     "visitante": {
+      "color": "#5c2d91",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     },
+     "calculo": "Media de 8 casas sin comisión y ajuste con el histórico."
+    },
+    {
+     "partido": "Roma F - Real Madrid F",
+     "competicion": "Champions femenina",
+     "hora": "21:00",
+     "apuesta": "Gana el Real Madrid",
+     "cuota": 1.36,
+     "fuente_cuota": "Wincomparator",
+     "minima": 1.43,
+     "confianza": 71,
+     "porque": [
+      {
+       "t": "El Madrid solo ha perdido 1 de sus 21 partidos esta temporada.",
+       "u": "https://www.ceroacero.es/noticias/roma-vs-real-madrid-prediccion-noticias-de-equipos-y-alineaciones-liga-de-campeones-fem-16-12/1287511"
+      },
+      {
+       "t": "La Roma se ha quedado sin marcar en tres de sus cinco partidos europeos.",
+       "u": "https://www.covers.com/soccer/womens-champions-league-predictions-picks-dec-16-2026"
+      }
+     ],
+     "riesgo": "La Roma ha ganado sus dos últimos partidos de Champions y el Madrid tiene dos delanteras con molestias.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#8e1f2f",
+      "color2": "#f0a830",
+      "dibujo": "lisa"
+     },
+     "visitante": {
+      "color": "#ffffff",
+      "color2": "#1d2a5b",
+      "dibujo": "lisa"
+     },
+     "calculo": "Una sola casa sin comisión y ajuste con el histórico."
     },
     {
      "partido": "Castellón - Albacete",
@@ -110,172 +242,6 @@
       "dibujo": "rayas"
      },
      "calculo": "Estimación a mano, anterior a la fórmula."
-    },
-    {
-     "partido": "Liverpool - Bournemouth",
-     "competicion": "Carabao Cup",
-     "hora": "21:00",
-     "apuesta": "Ambos marcan y más de 2,5 goles",
-     "cuota": 2.0,
-     "fuente_cuota": "William Hill",
-     "minima": 1.93,
-     "confianza": 52,
-     "porque": [
-      {
-       "t": "Siete de los ocho partidos de copa del Liverpool en casa y el Bournemouth fuera pasaron de 2,5 goles.",
-       "u": "https://www.covers.com/soccer/liverpool-vs-bournemouth-predictions-picks-dec-16-2026"
-      },
-      {
-       "t": "El Bournemouth nunca ha dejado a cero al Liverpool en Anfield.",
-       "u": "https://news.williamhill.com/football/carabao-cup-predictions-and-betting-tips-for-wednesday-16th-december-2026"
-      }
-     ],
-     "riesgo": "El Liverpool solo ha marcado en uno de sus últimos tres partidos.",
-     "estado": "pendiente",
-     "marcador": "",
-     "local": {
-      "color": "#c8102e",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#d3122a",
-      "color2": "#15171a",
-      "dibujo": "rayas"
-     },
-     "calculo": "Estimación a mano: la fórmula no calcula esta combinación."
-    },
-    {
-     "partido": "Crystal Palace - Sunderland",
-     "competicion": "Carabao Cup",
-     "hora": "20:30",
-     "apuesta": "Gana el Sunderland",
-     "cuota": 3.65,
-     "fuente_cuota": "Wincomparator",
-     "minima": 3.93,
-     "confianza": 26,
-     "porque": [
-      {
-       "t": "No pierde en el campo del Palace desde 2013: tres victorias y un empate en cuatro visitas.",
-       "u": "https://news.williamhill.com/football/carabao-cup-predictions-and-betting-tips-for-wednesday-16th-december-2026"
-      },
-      {
-       "t": "El Palace es último en la Premier.",
-       "u": "https://news.williamhill.com/football/carabao-cup-predictions-and-betting-tips-for-wednesday-16th-december-2026"
-      }
-     ],
-     "riesgo": "Lo normal es que falle. El Palace es favorito y viene de ganar al Manchester United.",
-     "estado": "pendiente",
-     "marcador": "",
-     "local": {
-      "color": "#1b458f",
-      "color2": "#c4122e",
-      "dibujo": "rayas"
-     },
-     "visitante": {
-      "color": "#d81e2c",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     },
-     "calculo": "Media de las cuotas sin comisión (4 juegos de cuotas) y ajuste con el histórico."
-    },
-    {
-     "partido": "Roma F - Real Madrid F",
-     "competicion": "Champions femenina",
-     "hora": "21:00",
-     "apuesta": "Gana el Real Madrid",
-     "cuota": 1.36,
-     "fuente_cuota": "Wincomparator",
-     "minima": 1.41,
-     "confianza": 72,
-     "porque": [
-      {
-       "t": "El Madrid solo ha perdido 1 de sus 21 partidos esta temporada.",
-       "u": "https://www.ceroacero.es/noticias/roma-vs-real-madrid-prediccion-noticias-de-equipos-y-alineaciones-liga-de-campeones-fem-16-12/1287511"
-      },
-      {
-       "t": "La Roma se ha quedado sin marcar en tres de sus cinco partidos europeos.",
-       "u": "https://www.covers.com/soccer/womens-champions-league-predictions-picks-dec-16-2026"
-      }
-     ],
-     "riesgo": "La Roma ha ganado sus dos últimos partidos de Champions y el Madrid tiene dos delanteras con molestias.",
-     "estado": "pendiente",
-     "marcador": "",
-     "local": {
-      "color": "#8e1f2f",
-      "color2": "#f0a830",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#ffffff",
-      "color2": "#1d2a5b",
-      "dibujo": "lisa"
-     },
-     "calculo": "Media de las cuotas sin comisión (2 juegos de cuotas) y ajuste con el histórico."
-    },
-    {
-     "partido": "Nápoles - Fiorentina",
-     "competicion": "Copa Italia",
-     "hora": "21:00",
-     "apuesta": "Gana el Nápoles",
-     "cuota": 1.7,
-     "fuente_cuota": "Bwin, según Spazio Calcio",
-     "minima": 1.78,
-     "confianza": 57,
-     "porque": [
-      {
-       "t": "La Fiorentina ha perdido cinco de sus seis últimas salidas y lleva tres sin marcar fuera.",
-       "u": "https://legalbet.es/pronosticos-deportivos/apuesta-combinada-de-futbol-para-el-16-de-diciembre-sergio-gonzalez/"
-      }
-     ],
-     "riesgo": "Al Nápoles le faltan De Bruyne, Buongiorno, Meret, Beukema y Vergara.",
-     "estado": "pendiente",
-     "marcador": "",
-     "local": {
-      "color": "#1b9be2",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#5c2d91",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     },
-     "calculo": "Media de las cuotas sin comisión (2 juegos de cuotas) y ajuste con el histórico."
-    },
-    {
-     "partido": "Mirandés - Deportivo",
-     "competicion": "Copa del Rey",
-     "hora": "21:00",
-     "apuesta": "Más de 2,5 goles",
-     "cuota": 1.72,
-     "fuente_cuota": "bet365, según MightyTips",
-     "minima": 1.86,
-     "confianza": 55,
-     "porque": [
-      {
-       "t": "Las cuatro eliminatorias previas de ambos en esta Copa tuvieron muchos goles.",
-       "u": "https://notiactual.com/pronosticos-copa-del-rey-16dic26/"
-      },
-      {
-       "t": "El Dépor lleva cinco partidos seguidos encajando.",
-       "u": "https://www.mightytips.com/football-predictions/mirandes-vs-deportivo-a-coruna-prediction-16-12-2026/"
-      }
-     ],
-     "riesgo": "Son pocos partidos para sacar conclusiones y el Dépor podría rotar.",
-     "estado": "pendiente",
-     "marcador": "",
-     "local": {
-      "color": "#cf2030",
-      "color2": "#15171a",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#1d62c4",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     },
-     "calculo": "Media de las cuotas sin comisión (2 juegos de cuotas) y ajuste con el histórico."
     }
    ]
   }

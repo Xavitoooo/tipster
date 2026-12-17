@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T19:43:59+01:00",
+ "actualizado": "2026-12-17T10:48:38+01:00",
  "dias": [
   {
    "fecha": "2026-12-16",
@@ -25,8 +25,8 @@
       }
      ],
      "riesgo": "El Palace es último en la Premier y el Sunderland no pierde en su campo desde 2013. Varias cuotas de la media son de hace dos días.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "acertada",
+     "marcador": "1-0",
      "local": {
       "color": "#1b458f",
       "color2": "#c4122e",
@@ -59,8 +59,8 @@
       }
      ],
      "riesgo": "El Liverpool lleva tres partidos sin ganar. Varias cuotas de la media son de hace dos días.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "acertada",
+     "marcador": "4-2",
      "local": {
       "color": "#c8102e",
       "color2": "#ffffff",
@@ -123,8 +123,8 @@
       }
      ],
      "riesgo": "Al Nápoles le faltan De Bruyne, Buongiorno, Meret, Beukema y Vergara.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "fallada",
+     "marcador": "1-1",
      "local": {
       "color": "#1b9be2",
       "color2": "#ffffff",
@@ -157,8 +157,8 @@
       }
      ],
      "riesgo": "La Roma ha ganado sus dos últimos partidos de Champions y el Madrid tiene dos delanteras con molestias.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "acertada",
+     "marcador": "1-6",
      "local": {
       "color": "#8e1f2f",
       "color2": "#f0a830",
@@ -195,8 +195,8 @@
       }
      ],
      "riesgo": "Rotaciones en Copa. En alguna casa paga solo 1,55 y ahí ya no compensa.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "acertada",
+     "marcador": "3-1",
      "local": {
       "color": "#15171a",
       "color2": "#ffffff",
@@ -229,8 +229,8 @@
       }
      ],
      "riesgo": "La Real ha encajado 13 goles en cinco partidos y venía de cinco derrotas seguidas.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "acertada",
+     "marcador": "1-2",
      "local": {
       "color": "#c4122f",
       "color2": "#15171a",
@@ -242,6 +242,250 @@
       "dibujo": "rayas"
      },
      "calculo": "Estimación a mano, anterior a la fórmula."
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-17",
+   "nota": "No se ha podido ver la cuota de Winamax: mira la mínima de cada una. Hoy no hay córners, tarjetas ni tiros porque ninguno de los que se han podido calcular llega al mínimo.",
+   "picks": [
+    {
+     "partido": "Estrella Roja - Trabzonspor",
+     "competicion": "Conference League",
+     "hora": "21:00",
+     "apuesta": "Gana el Trabzonspor",
+     "cuota": 3.1,
+     "fuente_cuota": "bet365, según Sportytrader (16 de diciembre)",
+     "minima": 3.08,
+     "confianza": 33,
+     "porque": [
+      {
+       "t": "Salah y Onuachu, los dos del Trabzonspor, son los favoritos de BetMGM para tirar a puerta.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/crvena-zvezda-vs-trabzonspor-prediction-lineups-odds-2026-12-17/"
+      },
+      {
+       "t": "Saca 5,4 córners y concede 4,2 de media en sus últimos 10 partidos.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/crvena-zvezda-vs-trabzonspor-prediction-lineups-odds-2026-12-17/"
+      }
+     ],
+     "riesgo": "Cálculo hecho con una sola casa, así que es el menos fiable del día. El Trabzonspor viene de perder 3-1 con el Fenerbahçe y tiene bajas; la Estrella Roja, ninguna conocida.",
+     "calculo": "Una sola casa sin comisión y ajuste con el histórico.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#d81e2c",
+      "color2": "#ffffff",
+      "dibujo": "rayas"
+     },
+     "visitante": {
+      "color": "#7b1e3a",
+      "color2": "#4fa3d9",
+      "dibujo": "rayas"
+     }
+    },
+    {
+     "partido": "Panathinaikos - Brighton",
+     "competicion": "Conference League",
+     "hora": "21:00",
+     "apuesta": "Gana el Brighton",
+     "cuota": 1.9,
+     "fuente_cuota": "Betsson, según Sportytrader (16 de diciembre)",
+     "minima": 1.91,
+     "confianza": 54,
+     "porque": [
+      {
+       "t": "No ha perdido en sus cinco partidos de Conference: tres victorias y dos empates.",
+       "u": "https://www.mightytips.com/football-predictions/panathinaikos-vs-brighton-prediction-17-12-2026/"
+      },
+      {
+       "t": "Ha dejado la portería a cero en cuatro de esos cinco.",
+       "u": "https://gainblers.com/ca/bets/football/europe/conference-league/panathinaikos-brighton/"
+      }
+     ],
+     "riesgo": "Según Mightytips, ni gana ni marca en sus tres últimas salidas. Le faltan Dunk, Mitoma y Ferguson. En bet365 pagaba 1,83.",
+     "calculo": "Media de 5 casas sin comisión y ajuste con el histórico.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#0b7a3e",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     },
+     "visitante": {
+      "color": "#0057b8",
+      "color2": "#ffffff",
+      "dibujo": "rayas"
+     }
+    },
+    {
+     "partido": "Craiova - Copenhague",
+     "competicion": "Conference League",
+     "hora": "21:00",
+     "apuesta": "Gana el Craiova",
+     "cuota": 2.48,
+     "fuente_cuota": "Betsson, según Sportytrader (16 de diciembre)",
+     "minima": 2.58,
+     "confianza": 40,
+     "porque": [
+      {
+       "t": "Tres victorias, un empate y una derrota en la fase de liga; la última, 3-0 en el campo del Kairat.",
+       "u": "https://www.mightytips.com/football-predictions/universitatea-craiova-vs-fc-copenhagen-prediction-17-12-2026/"
+      },
+      {
+       "t": "El Copenhague viene de empatar 1-1 con el Lugano.",
+       "u": "https://www.mightytips.com/football-predictions/universitatea-craiova-vs-fc-copenhagen-prediction-17-12-2026/"
+      }
+     ],
+     "riesgo": "Partido muy igualado. Al Craiova le falta Screciu, sancionado.",
+     "calculo": "Media de 4 casas sin comisión y ajuste con el histórico.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#1d5fc4",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     },
+     "visitante": {
+      "color": "#ffffff",
+      "color2": "#1c3f94",
+      "dibujo": "lisa"
+     }
+    },
+    {
+     "partido": "Gante - Brann",
+     "competicion": "Conference League",
+     "hora": "21:00",
+     "apuesta": "Gana el Gante",
+     "cuota": 1.75,
+     "fuente_cuota": "bet365, según Mightytips (15 de diciembre)",
+     "minima": 1.81,
+     "confianza": 57,
+     "porque": [
+      {
+       "t": "No ha perdido en sus últimos 12 partidos en casa.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/gent-vs-brann-prediction-lineups-odds-2026-12-17/"
+      },
+      {
+       "t": "El Brann llega con varias bajas, entre ellas Tronstad y Kjartansson.",
+       "u": "https://www.mightytips.com/football-predictions/gent-vs-brann-prediction-17-12-2026/"
+      }
+     ],
+     "riesgo": "El Gante ha encajado gol en sus últimos cinco partidos y tiene cuatro lesionados.",
+     "calculo": "Media de 5 casas sin comisión y ajuste con el histórico.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#0f4da2",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     },
+     "visitante": {
+      "color": "#d3122a",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     }
+    },
+    {
+     "partido": "Ajax - Getafe",
+     "competicion": "Conference League",
+     "hora": "21:00",
+     "apuesta": "Más de 2,5 goles",
+     "cuota": 1.55,
+     "fuente_cuota": "Coral, según The Football Faithful (16 de diciembre)",
+     "minima": 1.62,
+     "confianza": 63,
+     "porque": [
+      {
+       "t": "El Ajax hace 6,4 tiros a puerta de media en sus últimos 10 partidos y el Getafe concede 4,9.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/ajax-vs-getafe-prediction-lineups-odds-2026-12-17/"
+      },
+      {
+       "t": "El Ajax ha ganado sus siete últimos partidos en casa.",
+       "u": "https://www.mightytips.com/football-predictions/ajax-vs-getafe-prediction-17-12-2026/"
+      }
+     ],
+     "riesgo": "El Getafe no ha marcado en sus cinco últimas salidas, así que quizá tenga que ponerlos todos el Ajax. En bet365 pagaba 1,53.",
+     "calculo": "Media de 3 casas sin comisión y ajuste con el histórico.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#ffffff",
+      "color2": "#d2122e",
+      "dibujo": "lisa"
+     },
+     "visitante": {
+      "color": "#005999",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     }
+    },
+    {
+     "partido": "Atalanta - Mjällby",
+     "competicion": "Conference League",
+     "hora": "21:00",
+     "apuesta": "Gana el Atalanta",
+     "cuota": 1.2,
+     "fuente_cuota": "Betway, según Sportytrader (16 de diciembre)",
+     "minima": 1.23,
+     "confianza": 84,
+     "porque": [
+      {
+       "t": "El Mjällby no ha ganado ninguno de sus cinco últimos partidos.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/atalanta-vs-mjallby-prediction-lineups-odds-2026-12-17/"
+      },
+      {
+       "t": "El Atalanta tira 7,1 veces a puerta de media en sus últimos 10 partidos; el Mjällby, 3,1.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/atalanta-vs-mjallby-prediction-lineups-odds-2026-12-17/"
+      }
+     ],
+     "riesgo": "Posibles rotaciones. Le faltan Carnesecchi y Raspadori, y Kessié es duda. Cálculo hecho con una sola casa.",
+     "calculo": "Una sola casa sin comisión y ajuste con el histórico.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#1b1b1b",
+      "color2": "#1e71b8",
+      "dibujo": "rayas"
+     },
+     "visitante": {
+      "color": "#ffd200",
+      "color2": "#15171a",
+      "dibujo": "lisa"
+     }
+    },
+    {
+     "partido": "Fleetwood - Everton",
+     "competicion": "Carabao Cup",
+     "hora": "21:00",
+     "apuesta": "Gana el Everton",
+     "cuota": 1.28,
+     "fuente_cuota": "bet365, según Mightytips (15 de diciembre)",
+     "minima": 1.33,
+     "confianza": 77,
+     "porque": [
+      {
+       "t": "El Everton eliminó al Newcastle en octavos con un 3-1.",
+       "u": "https://www.mightytips.com/football-predictions/fleetwood-vs-everton-prediction-17-12-2026/"
+      },
+      {
+       "t": "El Fleetwood juega en League Two, la cuarta categoría inglesa.",
+       "u": "https://scores24.live/en/soccer/m-14-12-2026-fleetwood-everton-prediction"
+      }
+     ],
+     "riesgo": "El Fleetwood ya eliminó al Arsenal en los penaltis y el Everton lleva cinco partidos de liga sin ganar. Si empatan en los 90 minutos, la apuesta falla.",
+     "calculo": "Media de 5 casas sin comisión y ajuste con el histórico.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#d81e2c",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     },
+     "visitante": {
+      "color": "#003399",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     }
     }
    ]
   }

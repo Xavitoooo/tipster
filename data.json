@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T10:48:38+01:00",
+ "actualizado": "2026-12-18T09:48:32+01:00",
  "dias": [
   {
    "fecha": "2026-12-16",
@@ -93,8 +93,8 @@
       }
      ],
      "riesgo": "No ha pasado de 4 córners en sus últimos cinco partidos, y otra fuente le da solo 2,1 de media reciente.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "acertada",
+     "marcador": "5 córners",
      "local": {
       "color": "#1b458f",
       "color2": "#c4122e",
@@ -270,8 +270,8 @@
      ],
      "riesgo": "Cálculo hecho con una sola casa, así que es el menos fiable del día. El Trabzonspor viene de perder 3-1 con el Fenerbahçe y tiene bajas; la Estrella Roja, ninguna conocida.",
      "calculo": "Una sola casa sin comisión y ajuste con el histórico.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "fallada",
+     "marcador": "2-1",
      "local": {
       "color": "#d81e2c",
       "color2": "#ffffff",
@@ -304,8 +304,8 @@
      ],
      "riesgo": "Según Mightytips, ni gana ni marca en sus tres últimas salidas. Le faltan Dunk, Mitoma y Ferguson. En bet365 pagaba 1,83.",
      "calculo": "Media de 5 casas sin comisión y ajuste con el histórico.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "fallada",
+     "marcador": "1-1",
      "local": {
       "color": "#0b7a3e",
       "color2": "#ffffff",
@@ -338,8 +338,8 @@
      ],
      "riesgo": "Partido muy igualado. Al Craiova le falta Screciu, sancionado.",
      "calculo": "Media de 4 casas sin comisión y ajuste con el histórico.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "fallada",
+     "marcador": "0-3",
      "local": {
       "color": "#1d5fc4",
       "color2": "#ffffff",
@@ -372,8 +372,8 @@
      ],
      "riesgo": "El Gante ha encajado gol en sus últimos cinco partidos y tiene cuatro lesionados.",
      "calculo": "Media de 5 casas sin comisión y ajuste con el histórico.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "acertada",
+     "marcador": "2-0",
      "local": {
       "color": "#0f4da2",
       "color2": "#ffffff",
@@ -406,8 +406,8 @@
      ],
      "riesgo": "El Getafe no ha marcado en sus cinco últimas salidas, así que quizá tenga que ponerlos todos el Ajax. En bet365 pagaba 1,53.",
      "calculo": "Media de 3 casas sin comisión y ajuste con el histórico.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "acertada",
+     "marcador": "1-2",
      "local": {
       "color": "#ffffff",
       "color2": "#d2122e",
@@ -440,8 +440,8 @@
      ],
      "riesgo": "Posibles rotaciones. Le faltan Carnesecchi y Raspadori, y Kessié es duda. Cálculo hecho con una sola casa.",
      "calculo": "Una sola casa sin comisión y ajuste con el histórico.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "acertada",
+     "marcador": "4-0",
      "local": {
       "color": "#1b1b1b",
       "color2": "#1e71b8",
@@ -474,8 +474,8 @@
      ],
      "riesgo": "El Fleetwood ya eliminó al Arsenal en los penaltis y el Everton lleva cinco partidos de liga sin ganar. Si empatan en los 90 minutos, la apuesta falla.",
      "calculo": "Media de 5 casas sin comisión y ajuste con el histórico.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "acertada",
+     "marcador": "0-4",
      "local": {
       "color": "#d81e2c",
       "color2": "#ffffff",
@@ -483,6 +483,214 @@
      },
      "visitante": {
       "color": "#003399",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     }
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-18",
+   "nota": "No se ha podido ver la cuota de Winamax: mira la mínima de cada una. Hoy ninguna compensa a la cuota encontrada. No hay tarjetas ni tiros porque no se han encontrado sus cuotas completas.",
+   "picks": [
+    {
+     "partido": "Lecce - Inter",
+     "competicion": "Serie A",
+     "hora": "20:45",
+     "apuesta": "Gana el Inter",
+     "cuota": 1.29,
+     "fuente_cuota": "BetMGM, según Sportsgambler",
+     "minima": 1.36,
+     "confianza": 75,
+     "porque": [
+      {
+       "t": "El Lecce ha perdido sus últimos cinco partidos en casa.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/lecce-vs-inter-milan-prediction-lineups-odds-2026-12-18/"
+      },
+      {
+       "t": "El Inter ha ganado los últimos cinco duelos de liga contra el Lecce.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/lecce-vs-inter-milan-prediction-lineups-odds-2026-12-18/"
+      },
+      {
+       "t": "Footballwhispers apunta a que el Lecce es el peor local de la Serie A.",
+       "u": "https://footballwhispers.com/blog/lecce-vs-inter-milan-prediction-18-12-2026/"
+      }
+     ],
+     "riesgo": "Bastoni, en duda. Cuota baja: un empate la tumba.",
+     "calculo": "Una casa sin comisión y ajuste con el histórico.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#ffd700",
+      "color2": "#d71920",
+      "dibujo": "rayas"
+     },
+     "visitante": {
+      "color": "#0068a8",
+      "color2": "#000000",
+      "dibujo": "rayas"
+     }
+    },
+    {
+     "partido": "Frosinone - Lazio",
+     "competicion": "Serie A",
+     "hora": "18:30",
+     "apuesta": "Más de 2,5 goles",
+     "cuota": 1.36,
+     "fuente_cuota": "bet365, según Kickoff",
+     "minima": 1.41,
+     "confianza": 72,
+     "porque": [
+      {
+       "t": "BetMGM y bet365 dan el más de 2,5 por debajo de 1,40.",
+       "u": "https://www.kickoff.co.uk/italian-serie-a-predictions-stats-odds/frosinone-vs-lazio/"
+      },
+      {
+       "t": "El Frosinone tira 8,2 veces a puerta por partido y concede 6,4.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/frosinone-vs-lazio-prediction-lineups-odds-2026-12-18/"
+      },
+      {
+       "t": "Footballwhispers prevé un 2-2.",
+       "u": "https://footballwhispers.com/blog/frosinone-vs-lazio-prediction-18-12-2026/"
+      }
+     ],
+     "riesgo": "La Lazio, líder, encaja poco y tiene bajas en el centro del campo (Rovella).",
+     "calculo": "Media de 2 casas sin comisión y ajuste con el histórico.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#ffd700",
+      "color2": "#1d4fa0",
+      "dibujo": "lisa"
+     },
+     "visitante": {
+      "color": "#87ceeb",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     }
+    },
+    {
+     "partido": "Núremberg - Osnabrück",
+     "competicion": "2. Bundesliga",
+     "hora": "18:30",
+     "apuesta": "Gana el Núremberg",
+     "cuota": 1.73,
+     "fuente_cuota": "BetMGM, según Sportsgambler",
+     "minima": 1.82,
+     "confianza": 56,
+     "porque": [
+      {
+       "t": "El Núremberg no ha perdido en sus últimos seis duelos con el Osnabrück.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/nurnberg-vs-osnabruck-prediction-lineups-odds-2026-12-18/"
+      },
+      {
+       "t": "El Osnabrück no ha ganado ninguno de sus últimos seis partidos.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/nurnberg-vs-osnabruck-prediction-lineups-odds-2026-12-18/"
+      }
+     ],
+     "riesgo": "Segunda alemana, liga igualada; una sola casa.",
+     "calculo": "Una casa sin comisión y ajuste con el histórico.",
+     "estado": "pendiente",
+     "marcador": ""
+    },
+    {
+     "partido": "Frosinone - Lazio",
+     "competicion": "Serie A",
+     "hora": "18:30",
+     "apuesta": "Gana el Frosinone",
+     "cuota": 3.1,
+     "fuente_cuota": "bet365, según Kickoff",
+     "minima": 3.21,
+     "confianza": 32,
+     "porque": [
+      {
+       "t": "El Frosinone lleva siete partidos seguidos sin perder en casa.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/frosinone-vs-lazio-prediction-lineups-odds-2026-12-18/"
+      },
+      {
+       "t": "Saca 7,8 córners y tira 8,2 veces a puerta por partido.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/frosinone-vs-lazio-prediction-lineups-odds-2026-12-18/"
+      }
+     ],
+     "riesgo": "Nunca ha ganado a la Lazio en Serie A, y la Lazio lleva siete salidas sin perder.",
+     "calculo": "Media de 2 casas sin comisión y ajuste con el histórico.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#ffd700",
+      "color2": "#1d4fa0",
+      "dibujo": "lisa"
+     },
+     "visitante": {
+      "color": "#87ceeb",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     }
+    },
+    {
+     "partido": "Bayern - Werder",
+     "competicion": "Bundesliga",
+     "hora": "20:30",
+     "apuesta": "Bayern, menos de 7,5 córners",
+     "cuota": 1.877,
+     "fuente_cuota": "BetMGM, según Sportsgambler",
+     "minima": 1.95,
+     "confianza": 52,
+     "porque": [
+      {
+       "t": "El Bayern saca 6,7 córners por partido en sus últimos 10.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/bayern-munich-vs-werder-bremen-prediction-lineups-odds-2026-12-18/"
+      },
+      {
+       "t": "Bajas de Kane, Musiala y Kimmich en el Bayern.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/bayern-munich-vs-werder-bremen-prediction-lineups-odds-2026-12-18/"
+      }
+     ],
+     "riesgo": "El Bayern domina mucho en casa; si el Werder se encierra, los córners pueden dispararse.",
+     "calculo": "Córners del Bayern esperados: 7,1. Cuota 49 %, modelo 59 %.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#dc052d",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     },
+     "visitante": {
+      "color": "#1d9053",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     }
+    },
+    {
+     "partido": "Bayern - Werder",
+     "competicion": "Bundesliga",
+     "hora": "20:30",
+     "apuesta": "Werder, más de 2,5 córners",
+     "cuota": 1.877,
+     "fuente_cuota": "BetMGM, según Sportsgambler",
+     "minima": 1.95,
+     "confianza": 52,
+     "porque": [
+      {
+       "t": "El Werder saca 4,0 córners por partido en sus últimos 10.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/bayern-munich-vs-werder-bremen-prediction-lineups-odds-2026-12-18/"
+      },
+      {
+       "t": "El Bayern concede 3,6 córners por partido.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/bayern-munich-vs-werder-bremen-prediction-lineups-odds-2026-12-18/"
+      }
+     ],
+     "riesgo": "El Werder llega con dos derrotas seguidas y puede pasar el partido defendiendo.",
+     "calculo": "Córners del Werder esperados: 3,2. Cuota 49 %, modelo 59 %.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#dc052d",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     },
+     "visitante": {
+      "color": "#1d9053",
       "color2": "#ffffff",
       "dibujo": "lisa"
      }

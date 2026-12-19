@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T09:48:32+01:00",
+ "actualizado": "2026-12-19T09:48:20+01:00",
  "dias": [
   {
    "fecha": "2026-12-16",
@@ -556,8 +556,8 @@
      ],
      "riesgo": "La Lazio, líder, encaja poco y tiene bajas en el centro del campo (Rovella).",
      "calculo": "Media de 2 casas sin comisión y ajuste con el histórico.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "acertada",
+     "marcador": "2-6",
      "local": {
       "color": "#ffd700",
       "color2": "#1d4fa0",
@@ -590,8 +590,8 @@
      ],
      "riesgo": "Segunda alemana, liga igualada; una sola casa.",
      "calculo": "Una casa sin comisión y ajuste con el histórico.",
-     "estado": "pendiente",
-     "marcador": ""
+     "estado": "fallada",
+     "marcador": "2-2"
     },
     {
      "partido": "Frosinone - Lazio",
@@ -614,8 +614,8 @@
      ],
      "riesgo": "Nunca ha ganado a la Lazio en Serie A, y la Lazio lleva siete salidas sin perder.",
      "calculo": "Media de 2 casas sin comisión y ajuste con el histórico.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "fallada",
+     "marcador": "2-6",
      "local": {
       "color": "#ffd700",
       "color2": "#1d4fa0",
@@ -648,8 +648,8 @@
      ],
      "riesgo": "El Bayern domina mucho en casa; si el Werder se encierra, los córners pueden dispararse.",
      "calculo": "Córners del Bayern esperados: 7,1. Cuota 49 %, modelo 59 %.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "fallada",
+     "marcador": "8 córners",
      "local": {
       "color": "#dc052d",
       "color2": "#ffffff",
@@ -682,8 +682,8 @@
      ],
      "riesgo": "El Werder llega con dos derrotas seguidas y puede pasar el partido defendiendo.",
      "calculo": "Córners del Werder esperados: 3,2. Cuota 49 %, modelo 59 %.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "fallada",
+     "marcador": "1 córner",
      "local": {
       "color": "#dc052d",
       "color2": "#ffffff",
@@ -693,6 +693,240 @@
       "color": "#1d9053",
       "color2": "#ffffff",
       "dibujo": "lisa"
+     }
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-19",
+   "nota": "No se ha podido ver la cuota de Winamax: mira la mínima de cada una. Hoy ninguna compensa a la cuota encontrada. No hay tarjetas ni tiros porque no se han encontrado sus cuotas completas.",
+   "picks": [
+    {
+     "partido": "Man City - Hull",
+     "competicion": "Premier League",
+     "hora": "16:00",
+     "apuesta": "Gana el Man City",
+     "cuota": 1.222,
+     "fuente_cuota": "Betfred, en su página de partidos",
+     "minima": 1.27,
+     "confianza": 81,
+     "porque": [
+      {
+       "t": "El Hull concede 6,3 tiros a puerta y 6,8 córners por partido en sus últimos 10 de liga.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/manchester-city-vs-hull-prediction-lineups-odds-2026-12-19/"
+      },
+      {
+       "t": "El Hull tiene muchas bajas: Targett, Morita, Stroud, Iroegbunam y Matazo, entre otros.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/manchester-city-vs-hull-prediction-lineups-odds-2026-12-19/"
+      }
+     ],
+     "riesgo": "Diferencia enorme sobre el papel, pero un empate a esta cuota se lleva todo; el City puede rotar.",
+     "calculo": "Media de 2 casas sin comisión y ajuste con el histórico: 80,5 %. Ventaja -1,6 %.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#6cabdd",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     }
+    },
+    {
+     "partido": "Man City - Hull",
+     "competicion": "Premier League",
+     "hora": "16:00",
+     "apuesta": "Hull, más de 2,5 córners",
+     "cuota": 1.758,
+     "fuente_cuota": "BetMGM, según Sportsgambler",
+     "minima": 1.84,
+     "confianza": 56,
+     "porque": [
+      {
+       "t": "El Hull saca 4,7 córners por partido en sus últimos 10 de liga.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/manchester-city-vs-hull-prediction-lineups-odds-2026-12-19/"
+      },
+      {
+       "t": "El City concede 4,6 córners por partido en ese mismo tramo.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/manchester-city-vs-hull-prediction-lineups-odds-2026-12-19/"
+      }
+     ],
+     "riesgo": "Si el City tiene el balón casi todo el partido, el Hull puede atacar muy poco.",
+     "calculo": "Córners del Hull esperados: 3,4. Cuota 52 %, modelo 62 %.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#6cabdd",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     }
+    },
+    {
+     "partido": "Brentford - Newcastle",
+     "competicion": "Premier League",
+     "hora": "13:30",
+     "apuesta": "Menos de 10,5 córners",
+     "cuota": 1.719,
+     "fuente_cuota": "BetMGM, según Sportsgambler",
+     "minima": 1.78,
+     "confianza": 58,
+     "porque": [
+      {
+       "t": "El Brentford saca 4,0 córners por partido en sus últimos 10 de liga.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/brentford-vs-newcastle-prediction-lineups-odds-2026-12-19/"
+      },
+      {
+       "t": "El Newcastle concede solo 3,6 córners por partido en ese tramo.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/brentford-vs-newcastle-prediction-lineups-odds-2026-12-19/"
+      }
+     ],
+     "riesgo": "Un gol pronto obliga al otro a volcarse y puede disparar los córners.",
+     "calculo": "Córners esperados: 9,4. Cuota 54 %, modelo 65 %.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#e30613",
+      "color2": "#ffffff",
+      "dibujo": "rayas"
+     },
+     "visitante": {
+      "color": "#000000",
+      "color2": "#ffffff",
+      "dibujo": "rayas"
+     }
+    },
+    {
+     "partido": "Roma - Juventus",
+     "competicion": "Serie A",
+     "hora": "20:45",
+     "apuesta": "Juventus, menos de 4,5 córners",
+     "cuota": 1.709,
+     "fuente_cuota": "BetMGM, según Sportsgambler",
+     "minima": 1.8,
+     "confianza": 57,
+     "porque": [
+      {
+       "t": "La Roma concede 3,9 córners por partido en sus últimos 10.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/roma-vs-juventus-prediction-lineups-odds-2026-12-19/"
+      },
+      {
+       "t": "La Roma ha ganado 6 de sus 7 partidos en casa esta temporada.",
+       "u": "https://gainblers.com/it/scommesse/calcio/italia/serie-a/roma-juventus/"
+      }
+     ],
+     "riesgo": "La Juventus saca 7,2 córners de media en sus últimos 10, bastante por encima de la línea.",
+     "calculo": "Córners de la Juventus esperados: 4,1. Cuota 54 %, modelo 62 %.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#8e1f2f",
+      "color2": "#f0bc42",
+      "dibujo": "lisa"
+     },
+     "visitante": {
+      "color": "#000000",
+      "color2": "#ffffff",
+      "dibujo": "rayas"
+     }
+    },
+    {
+     "partido": "Liverpool - Tottenham",
+     "competicion": "Premier League",
+     "hora": "18:30",
+     "apuesta": "Gana el Liverpool",
+     "cuota": 1.9,
+     "fuente_cuota": "Betfred, en su página de partidos",
+     "minima": 1.93,
+     "confianza": 53,
+     "porque": [
+      {
+       "t": "El Liverpool saca 7,9 córners y 5,4 tiros a puerta por partido en sus últimos 10.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/liverpool-vs-tottenham-prediction-lineups-odds-2026-12-19/"
+      },
+      {
+       "t": "El Tottenham no tiene a Xavi Simons, Odobert ni Adarabioyo.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/liverpool-vs-tottenham-prediction-lineups-odds-2026-12-19/"
+      }
+     ],
+     "riesgo": "El Liverpool tampoco tiene a Gravenberch, Ekitike ni Bradley.",
+     "calculo": "Media de 2 casas sin comisión y ajuste con el histórico: 53,1 %. Ventaja 0,8 %.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#c8102e",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     },
+     "visitante": {
+      "color": "#ffffff",
+      "color2": "#132257",
+      "dibujo": "lisa"
+     }
+    },
+    {
+     "partido": "Roma - Juventus",
+     "competicion": "Serie A",
+     "hora": "20:45",
+     "apuesta": "Gana la Roma",
+     "cuota": 1.95,
+     "fuente_cuota": "Betfred, en su página de partidos",
+     "minima": 2.01,
+     "confianza": 51,
+     "porque": [
+      {
+       "t": "La Roma ha ganado 6 de sus 7 partidos en casa esta temporada.",
+       "u": "https://gainblers.com/it/scommesse/calcio/italia/serie-a/roma-juventus/"
+      },
+      {
+       "t": "Bremer, de la Juventus, está sancionado.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/roma-vs-juventus-prediction-lineups-odds-2026-12-19/"
+      }
+     ],
+     "riesgo": "La Juventus no ha perdido en 9 de sus últimos 10 partidos contra la Roma, que tiene a Gasperini y Wesley sancionados.",
+     "calculo": "Media de 2 casas sin comisión y ajuste con el histórico: 50,8 %. Ventaja -0,9 %.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#8e1f2f",
+      "color2": "#f0bc42",
+      "dibujo": "lisa"
+     },
+     "visitante": {
+      "color": "#000000",
+      "color2": "#ffffff",
+      "dibujo": "rayas"
+     }
+    },
+    {
+     "partido": "Brentford - Newcastle",
+     "competicion": "Premier League",
+     "hora": "13:30",
+     "apuesta": "Gana el Brentford",
+     "cuota": 1.95,
+     "fuente_cuota": "Betfred, en su página de partidos",
+     "minima": 2.01,
+     "confianza": 51,
+     "porque": [
+      {
+       "t": "Al Newcastle le faltan Murphy (sancionado), Jaouen y Livramento.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/brentford-vs-newcastle-prediction-lineups-odds-2026-12-19/"
+      },
+      {
+       "t": "El Newcastle solo hace 3,3 tiros a puerta por partido en sus últimos 10.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/brentford-vs-newcastle-prediction-lineups-odds-2026-12-19/"
+      }
+     ],
+     "riesgo": "El Brentford también tiene bajas: Collins, Henry, Hickey y Wilson.",
+     "calculo": "Media de 2 casas sin comisión y ajuste con el histórico: 50,8 %. Ventaja -0,9 %.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#e30613",
+      "color2": "#ffffff",
+      "dibujo": "rayas"
+     },
+     "visitante": {
+      "color": "#000000",
+      "color2": "#ffffff",
+      "dibujo": "rayas"
      }
     }
    ]

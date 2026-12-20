@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T09:48:20+01:00",
+ "actualizado": "2026-12-20T09:45:26+01:00",
  "dias": [
   {
    "fecha": "2026-12-16",
@@ -518,8 +518,8 @@
      ],
      "riesgo": "Bastoni, en duda. Cuota baja: un empate la tumba.",
      "calculo": "Una casa sin comisión y ajuste con el histórico.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "acertada",
+     "marcador": "1-5",
      "local": {
       "color": "#ffd700",
       "color2": "#d71920",
@@ -722,8 +722,8 @@
      ],
      "riesgo": "Diferencia enorme sobre el papel, pero un empate a esta cuota se lleva todo; el City puede rotar.",
      "calculo": "Media de 2 casas sin comisión y ajuste con el histórico: 80,5 %. Ventaja -1,6 %.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "acertada",
+     "marcador": "2-1",
      "local": {
       "color": "#6cabdd",
       "color2": "#ffffff",
@@ -780,8 +780,8 @@
      ],
      "riesgo": "Un gol pronto obliga al otro a volcarse y puede disparar los córners.",
      "calculo": "Córners esperados: 9,4. Cuota 54 %, modelo 65 %.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "fallada",
+     "marcador": "11 córners",
      "local": {
       "color": "#e30613",
       "color2": "#ffffff",
@@ -848,8 +848,8 @@
      ],
      "riesgo": "El Liverpool tampoco tiene a Gravenberch, Ekitike ni Bradley.",
      "calculo": "Media de 2 casas sin comisión y ajuste con el histórico: 53,1 %. Ventaja 0,8 %.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "acertada",
+     "marcador": "2-1",
      "local": {
       "color": "#c8102e",
       "color2": "#ffffff",
@@ -882,8 +882,8 @@
      ],
      "riesgo": "La Juventus no ha perdido en 9 de sus últimos 10 partidos contra la Roma, que tiene a Gasperini y Wesley sancionados.",
      "calculo": "Media de 2 casas sin comisión y ajuste con el histórico: 50,8 %. Ventaja -0,9 %.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "fallada",
+     "marcador": "0-3",
      "local": {
       "color": "#8e1f2f",
       "color2": "#f0bc42",
@@ -916,8 +916,8 @@
      ],
      "riesgo": "El Brentford también tiene bajas: Collins, Henry, Hickey y Wilson.",
      "calculo": "Media de 2 casas sin comisión y ajuste con el histórico: 50,8 %. Ventaja -0,9 %.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "fallada",
+     "marcador": "1-4",
      "local": {
       "color": "#e30613",
       "color2": "#ffffff",
@@ -925,6 +925,122 @@
      },
      "visitante": {
       "color": "#000000",
+      "color2": "#ffffff",
+      "dibujo": "rayas"
+     }
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-20",
+   "nota": "No se ha podido ver la cuota de Winamax: mira la mínima de cada una. Hoy ninguna compensa a la cuota encontrada y no hay atrevidas que lleguen al mínimo. No hay córners porque los calculados quedan por debajo del mínimo, ni tarjetas ni tiros porque no se han encontrado sus cuotas completas.",
+   "picks": [
+    {
+     "partido": "Brighton - Ipswich",
+     "competicion": "Premier League",
+     "hora": "15:00",
+     "apuesta": "Gana el Brighton",
+     "cuota": 1.33,
+     "fuente_cuota": "Bwin, según el comparador Wincomparator",
+     "minima": 1.37,
+     "confianza": 75,
+     "porque": [
+      {
+       "t": "En sus últimos 10 partidos de liga en casa, el Brighton marca 2,3 goles y encaja 0,6 de media.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/brighton-vs-ipswich-prediction-lineups-odds-2026-12-20/"
+      },
+      {
+       "t": "El Ipswich encaja 2 goles por partido y recibe 5,1 tiros a puerta en sus últimos 10 de liga.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/brighton-vs-ipswich-prediction-lineups-odds-2026-12-20/"
+      },
+      {
+       "t": "Las 15 casas del comparador ponen al Brighton entre 1,26 y 1,33.",
+       "u": "https://www.wincomparator.com/es-es/pronosticos/brighton-ipswich-town-8558966/"
+      }
+     ],
+     "riesgo": "El Brighton tiene bajas importantes (Dunk, Mitoma, Ferguson); un empate se lleva la apuesta.",
+     "calculo": "Media de 15 casas sin comisión y ajuste con el histórico: 74,5 %. Ventaja -0,9 %.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#0057b8",
+      "color2": "#ffffff",
+      "dibujo": "rayas"
+     },
+     "visitante": {
+      "color": "#0044a9",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
+     }
+    },
+    {
+     "partido": "Deportivo - Real Madrid",
+     "competicion": "LaLiga",
+     "hora": "21:00",
+     "apuesta": "Gana el Real Madrid",
+     "cuota": 1.22,
+     "fuente_cuota": "BetMGM, en la previa de Sportsgambler",
+     "minima": 1.28,
+     "confianza": 80,
+     "porque": [
+      {
+       "t": "El Real Madrid lleva 8 victorias, 1 empate y 1 derrota en sus últimos 10 de liga, con 2,6 goles a favor y 0,6 en contra.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/deportivo-la-coruna-vs-real-madrid-prediction-lineups-odds-2026-12-20/"
+      },
+      {
+       "t": "El Deportivo encaja 1,7 goles por partido en sus últimos 10 de liga.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/deportivo-la-coruna-vs-real-madrid-prediction-lineups-odds-2026-12-20/"
+      }
+     ],
+     "riesgo": "Riazor aprieta y el Madrid tiene bajas (Huijsen, Asencio); a esta cuota cualquier empate se lo lleva todo.",
+     "calculo": "Una casa sin comisión y ajuste con el histórico: 80,3 %. Ventaja -2,1 %.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#1a52a8",
+      "color2": "#ffffff",
+      "dibujo": "rayas"
+     },
+     "visitante": {
+      "color": "#ffffff",
+      "color2": "#1c2c5b",
+      "dibujo": "lisa"
+     }
+    },
+    {
+     "partido": "Rayo - Málaga",
+     "competicion": "LaLiga",
+     "hora": "14:00",
+     "apuesta": "Gana el Rayo",
+     "cuota": 1.55,
+     "fuente_cuota": "William Hill, según Betbrothers",
+     "minima": 1.61,
+     "confianza": 64,
+     "porque": [
+      {
+       "t": "Fuera de casa, el Málaga marca 0,7 goles y encaja 1,9 de media en sus últimos 10 de liga.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/rayo-vallecano-vs-malaga-prediction-lineups-odds-2026-12-20/"
+      },
+      {
+       "t": "El Málaga ha encajado 40 goles y solo ha marcado 13 esta temporada.",
+       "u": "https://betbrothers.es/pronosticos-deportivos/rayo-vallecano-malaga-laliga-20-12-2026/"
+      },
+      {
+       "t": "Las 12 casas consultadas pagan la victoria del Rayo entre 1,50 y 1,60.",
+       "u": "https://betbrothers.es/pronosticos-deportivos/rayo-vallecano-malaga-laliga-20-12-2026/"
+      }
+     ],
+     "riesgo": "En casa el Rayo va 4-1-3 y tiene bajas (Pedro Díaz, Lejeune, Batalla).",
+     "calculo": "Media de 12 casas sin comisión y ajuste con el histórico: 63,6 %. Ventaja -1,4 %.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#ffffff",
+      "color2": "#e2001a",
+      "dibujo": "banda"
+     },
+     "visitante": {
+      "color": "#4fa3dc",
       "color2": "#ffffff",
       "dibujo": "rayas"
      }

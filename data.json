@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T09:44:47+01:00",
+ "actualizado": "2026-12-22T09:50:21+01:00",
  "dias": [
   {
    "fecha": "2026-12-16",
@@ -1072,8 +1072,8 @@
      ],
      "riesgo": "El propio modelo del comparador da ventaja al Betis y el empate se lleva la apuesta; en casi todas las casas la cuota (unos 1,94) queda por debajo de la mínima.",
      "calculo": "Media de 16 casas sin comisión y ajuste con el histórico: 50,8 %. Ventaja +2,5 % a 2,02; a 1,94, -1,5 %.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "acertada",
+     "marcador": "2-1",
      "local": {
       "color": "#d71920",
       "color2": "#ffffff",
@@ -1083,6 +1083,75 @@
       "color": "#00954c",
       "color2": "#ffffff",
       "dibujo": "rayas"
+     }
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-22",
+   "nota": "No se ha podido ver la cuota de Winamax: mira la mínima de cada una. Hoy ninguna compensa a la cuota encontrada. Martes con pocos partidos (Liga Portugal y League One). No hay córners, tarjetas ni tiros porque no se han encontrado sus cuotas completas, y el Braga - Viseu queda fuera porque sus cuotas quedan demasiado por debajo de la mínima.",
+   "picks": [
+    {
+     "partido": "Sporting - Estoril",
+     "competicion": "Liga Portugal",
+     "hora": "21:45",
+     "apuesta": "Gana el Sporting",
+     "cuota": 1.2,
+     "fuente_cuota": "Bwin, según el comparador Wincomparator",
+     "minima": 1.24,
+     "confianza": 82,
+     "porque": [
+      {
+       "t": "El Sporting ha ganado los 8 últimos duelos con el Estoril; el último, 3-0 en febrero.",
+       "u": "https://footballpredictions.ai/football-predictions/sporting-cp-vs-estoril-predictions-tips-22-dec-2026/"
+      },
+      {
+       "t": "El Estoril es último con 6 puntos y ha perdido sus 6 partidos de liga fuera de casa.",
+       "u": "https://www.kickoff.co.uk/portuguese-primeira-liga-predictions-stats-odds/sporting-lisbon-vs-estoril/"
+      }
+     ],
+     "riesgo": "Cuota muy baja: un empate o un mal día se lleva la apuesta. La mayoría de casas pagan entre 1,15 y 1,18, por debajo de la mínima; Ioannidis aparece como baja.",
+     "calculo": "Media de 13 casas sin comisión y ajuste con el histórico: 82,4 %. A 1,20 hace falta 83,3 %; ventaja -1,1 %.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#00845c",
+      "color2": "#ffffff",
+      "dibujo": "franjas"
+     }
+    },
+    {
+     "partido": "Mansfield - Leyton Orient",
+     "competicion": "League One",
+     "hora": "20:45",
+     "apuesta": "Gana el Mansfield",
+     "cuota": 2.03,
+     "fuente_cuota": "1xBet, según el comparador Wincomparator",
+     "minima": 2.14,
+     "confianza": 48,
+     "porque": [
+      {
+       "t": "Las casas del comparador ponen al Mansfield entre 1,95 y 2,03 y al Orient entre 3,28 y 3,45.",
+       "u": "https://www.wincomparator.com/predictions/mansfield-town-leyton-orient-9185292/"
+      },
+      {
+       "t": "El Mansfield es 19.º con 21 puntos (23 goles a favor, 25 en contra); el Orient, 11.º con 26 (27 y 19).",
+       "u": "https://www.futbol24.com/pt/apostas-palpites/previa/22-12-2026-mansfield-town-leyton-orient-dica/"
+      }
+     ],
+     "riesgo": "El Orient va mejor en la tabla y en goles, y el empate también hace perder. A esta cuota no compensa: hace falta 2,14 o más.",
+     "calculo": "Media de 8 casas sin comisión y ajuste con el histórico: 47,8 %. A 2,03 hace falta 49,3 %; ventaja -2,9 %.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#f2a900",
+      "color2": "#1d3c87",
+      "dibujo": "lisa"
+     },
+     "visitante": {
+      "color": "#d3171e",
+      "color2": "#ffffff",
+      "dibujo": "lisa"
      }
     }
    ]

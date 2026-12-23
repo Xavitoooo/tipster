@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T09:50:21+01:00",
+ "actualizado": "2026-12-23T09:50:32+01:00",
  "dias": [
   {
    "fecha": "2026-12-16",
@@ -751,8 +751,8 @@
      ],
      "riesgo": "Si el City tiene el balón casi todo el partido, el Hull puede atacar muy poco.",
      "calculo": "Córners del Hull esperados: 3,4. Cuota 52 %, modelo 62 %.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "acertada",
+     "marcador": "4 córners del Hull",
      "local": {
       "color": "#6cabdd",
       "color2": "#ffffff",
@@ -814,8 +814,8 @@
      ],
      "riesgo": "La Juventus saca 7,2 córners de media en sus últimos 10, bastante por encima de la línea.",
      "calculo": "Córners de la Juventus esperados: 4,1. Cuota 54 %, modelo 62 %.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "acertada",
+     "marcador": "3 córners de la Juventus",
      "local": {
       "color": "#8e1f2f",
       "color2": "#f0bc42",
@@ -1112,8 +1112,8 @@
      ],
      "riesgo": "Cuota muy baja: un empate o un mal día se lleva la apuesta. La mayoría de casas pagan entre 1,15 y 1,18, por debajo de la mínima; Ioannidis aparece como baja.",
      "calculo": "Media de 13 casas sin comisión y ajuste con el histórico: 82,4 %. A 1,20 hace falta 83,3 %; ventaja -1,1 %.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "acertada",
+     "marcador": "3-1",
      "local": {
       "color": "#00845c",
       "color2": "#ffffff",
@@ -1141,8 +1141,8 @@
      ],
      "riesgo": "El Orient va mejor en la tabla y en goles, y el empate también hace perder. A esta cuota no compensa: hace falta 2,14 o más.",
      "calculo": "Media de 8 casas sin comisión y ajuste con el histórico: 47,8 %. A 2,03 hace falta 49,3 %; ventaja -2,9 %.",
-     "estado": "pendiente",
-     "marcador": "",
+     "estado": "fallada",
+     "marcador": "1-1",
      "local": {
       "color": "#f2a900",
       "color2": "#1d3c87",
@@ -1151,6 +1151,84 @@
      "visitante": {
       "color": "#d3171e",
       "color2": "#ffffff",
+      "dibujo": "lisa"
+     }
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-23",
+   "nota": "No se ha podido ver la cuota de Winamax: mira la mínima de cada una. Hoy ninguna compensa a la cuota encontrada. 23 de diciembre con muy pocos partidos de ligas conocidas: solo hay dos atrevidas del Olympiacos - AEK. Sus córners quedan muy por debajo de la mínima, no se han encontrado cuotas de tarjetas ni de tiros, y de los partidos de Escocia y de la Copa griega no hay cuotas que lleguen al mínimo ni cuotas completas de una casa identificada.",
+   "picks": [
+    {
+     "partido": "Olympiacos - AEK",
+     "competicion": "Super League Grecia",
+     "hora": "19:00",
+     "apuesta": "Gana el Olympiacos",
+     "cuota": 1.92,
+     "fuente_cuota": "Paripesa, según MightyTips",
+     "minima": 1.97,
+     "confianza": 52,
+     "porque": [
+      {
+       "t": "Olympiacos es 2.º con 35 puntos y AEK 3.º con 33, tras 14 jornadas.",
+       "u": "https://www.wincomparator.com/predictions/olympiacos-aek-athens-9136936/"
+      },
+      {
+       "t": "En casa, el Olympiacos marca 2,33 goles por partido y encaja 0,67.",
+       "u": "https://gainblers.com/ca/bets/football/greece/superleague/olympiakos-aek/"
+      },
+      {
+       "t": "Las casas lo pagan entre 1,80 y 1,92.",
+       "u": "https://www.mightytips.com/football-predictions/olympiacos-vs-aek-athens-prediction-23-12-2026/"
+      }
+     ],
+     "riesgo": "Derbi igualado: AEK solo ha perdido un partido de liga. El Olympiacos no tiene a su goleador El Kaabi, ni a Chiquinho ni a Puerta. A esta cuota no compensa: hace falta 1,97 o más.",
+     "calculo": "Media de 24 casas sin comisión y ajuste con el histórico: 52,0 %. A 1,92 hace falta 52,1 %; ventaja -0,2 %.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#d71920",
+      "color2": "#ffffff",
+      "dibujo": "rayas"
+     },
+     "visitante": {
+      "color": "#ffd200",
+      "color2": "#000000",
+      "dibujo": "lisa"
+     }
+    },
+    {
+     "partido": "Olympiacos - AEK",
+     "competicion": "Super League Grecia",
+     "hora": "19:00",
+     "apuesta": "Menos de 2,5 goles",
+     "cuota": 1.97,
+     "fuente_cuota": "Paripesa, según MightyTips",
+     "minima": 2.07,
+     "confianza": 49,
+     "porque": [
+      {
+       "t": "Los dos han encajado solo 8 goles en 14 jornadas (0,57 por partido).",
+       "u": "https://www.apwin.com/predictions/olympiakos-piraeus-vs-aek-athens-prediction-super-league-23-12-2026/"
+      },
+      {
+       "t": "Olympiacos llega sin El Kaabi, Yazici, Chiquinho ni Puerta; AEK, sin Arriaga ni Zubkov.",
+       "u": "https://www.sportsgambler.com/betting-tips/football/olympiacos-vs-aek-prediction-lineups-odds-2026-12-23/"
+      }
+     ],
+     "riesgo": "Los dos marcan más de 2 goles por partido en liga y AEK tiene a Jović (17 goles). A esta cuota no compensa: hace falta 2,07 o más.",
+     "calculo": "Media de 22 casas sin comisión y ajuste con el histórico: 49,4 %. A 1,97 hace falta 50,8 %; ventaja -2,7 %.",
+     "estado": "pendiente",
+     "marcador": "",
+     "local": {
+      "color": "#d71920",
+      "color2": "#ffffff",
+      "dibujo": "rayas"
+     },
+     "visitante": {
+      "color": "#ffd200",
+      "color2": "#000000",
       "dibujo": "lisa"
      }
     }

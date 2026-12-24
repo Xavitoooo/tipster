@@ -1,1238 +1,1243 @@
 {
- "actualizado": "2026-12-23T09:50:32+01:00",
- "dias": [
-  {
-   "fecha": "2026-12-16",
-   "nota": "Apuestas cambiadas a las 19:43 con la fórmula. Las cuotas no son de Winamax: mira la mínima de cada una.",
-   "picks": [
+  "actualizado": "2026-12-24T09:46:00+01:00",
+  "dias": [
     {
-     "partido": "Crystal Palace - Sunderland",
-     "competicion": "Carabao Cup",
-     "hora": "20:30",
-     "apuesta": "Gana el Crystal Palace",
-     "cuota": 2.24,
-     "fuente_cuota": "Wincomparator (mejor precio visto a las 17:46)",
-     "minima": 2.19,
-     "confianza": 47,
-     "porque": [
-      {
-       "t": "Viene de ganar 2-1 al Manchester United.",
-       "u": "https://www.tntsports.co.uk/betting/tips/crystal-palace-vs-sunderland-prediction-tips-and-odds-16-12-2026/"
-      },
-      {
-       "t": "Ha pasado 13 de sus últimas 15 eliminatorias en casa en esta copa.",
-       "u": "https://news.paddypower.com/football/2026/12/16/crystal-palace-sunderland-bet-builder-tips-wednesday-16-december/"
-      }
-     ],
-     "riesgo": "El Palace es último en la Premier y el Sunderland no pierde en su campo desde 2013. Varias cuotas de la media son de hace dos días.",
-     "estado": "acertada",
-     "marcador": "1-0",
-     "local": {
-      "color": "#1b458f",
-      "color2": "#c4122e",
-      "dibujo": "rayas"
-     },
-     "visitante": {
-      "color": "#d81e2c",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     },
-     "calculo": "Media de 6 casas sin comisión y ajuste con el histórico."
+      "fecha": "2026-12-16",
+      "nota": "Apuestas cambiadas a las 19:43 con la fórmula. Las cuotas no son de Winamax: mira la mínima de cada una.",
+      "picks": [
+        {
+          "partido": "Crystal Palace - Sunderland",
+          "competicion": "Carabao Cup",
+          "hora": "20:30",
+          "apuesta": "Gana el Crystal Palace",
+          "cuota": 2.24,
+          "fuente_cuota": "Wincomparator (mejor precio visto a las 17:46)",
+          "minima": 2.19,
+          "confianza": 47,
+          "porque": [
+            {
+              "t": "Viene de ganar 2-1 al Manchester United.",
+              "u": "https://www.tntsports.co.uk/betting/tips/crystal-palace-vs-sunderland-prediction-tips-and-odds-16-12-2026/"
+            },
+            {
+              "t": "Ha pasado 13 de sus últimas 15 eliminatorias en casa en esta copa.",
+              "u": "https://news.paddypower.com/football/2026/12/16/crystal-palace-sunderland-bet-builder-tips-wednesday-16-december/"
+            }
+          ],
+          "riesgo": "El Palace es último en la Premier y el Sunderland no pierde en su campo desde 2013. Varias cuotas de la media son de hace dos días.",
+          "estado": "acertada",
+          "marcador": "1-0",
+          "local": {
+            "color": "#1b458f",
+            "color2": "#c4122e",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#d81e2c",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "calculo": "Media de 6 casas sin comisión y ajuste con el histórico."
+        },
+        {
+          "partido": "Liverpool - Bournemouth",
+          "competicion": "Carabao Cup",
+          "hora": "21:00",
+          "apuesta": "Gana el Liverpool",
+          "cuota": 1.95,
+          "fuente_cuota": "Wincomparator (mejor precio visto a las 17:46)",
+          "minima": 1.94,
+          "confianza": 53,
+          "porque": [
+            {
+              "t": "Ha ganado cinco de los últimos seis partidos contra el Bournemouth.",
+              "u": "https://dailysports.net/predictions/iraola-faces-his-former-club-liverpool-vs-bournemouth-prediction-16122026"
+            },
+            {
+              "t": "El Bournemouth ha perdido 11 de sus 12 visitas a Anfield.",
+              "u": "https://news.williamhill.com/football/carabao-cup-predictions-and-betting-tips-for-wednesday-16th-december-2026"
+            }
+          ],
+          "riesgo": "El Liverpool lleva tres partidos sin ganar. Varias cuotas de la media son de hace dos días.",
+          "estado": "acertada",
+          "marcador": "4-2",
+          "local": {
+            "color": "#c8102e",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#d3122a",
+            "color2": "#15171a",
+            "dibujo": "rayas"
+          },
+          "calculo": "Media de 6 casas sin comisión y ajuste con el histórico."
+        },
+        {
+          "partido": "Crystal Palace - Sunderland",
+          "competicion": "Carabao Cup",
+          "hora": "20:30",
+          "apuesta": "Sunderland, más de 4,5 córners",
+          "cuota": 2.17,
+          "fuente_cuota": "BetMGM, según Sportsgambler",
+          "minima": 2.2,
+          "confianza": 46,
+          "porque": [
+            {
+              "t": "El Palace ha concedido 9,1 córners de media en sus últimos 10 partidos.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/crystal-palace-vs-sunderland-prediction-lineups-odds-2026-12-16/"
+            },
+            {
+              "t": "El Sunderland saca 4,3 córners por partido en 23 partidos.",
+              "u": "https://www.forebet.com/en/football/matches/crystal-palace-sunderland-2567738"
+            }
+          ],
+          "riesgo": "No ha pasado de 4 córners en sus últimos cinco partidos, y otra fuente le da solo 2,1 de media reciente.",
+          "estado": "acertada",
+          "marcador": "5 córners",
+          "local": {
+            "color": "#1b458f",
+            "color2": "#c4122e",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#d81e2c",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "calculo": "Córners esperados del Sunderland: 5,1. Cuota 43 %, modelo 54 %."
+        },
+        {
+          "partido": "Nápoles - Fiorentina",
+          "competicion": "Copa Italia",
+          "hora": "21:00",
+          "apuesta": "Gana el Nápoles",
+          "cuota": 1.71,
+          "fuente_cuota": "Wincomparator",
+          "minima": 1.79,
+          "confianza": 57,
+          "porque": [
+            {
+              "t": "La Fiorentina ha perdido cinco de sus seis últimas salidas y lleva tres sin marcar fuera.",
+              "u": "https://legalbet.es/pronosticos-deportivos/apuesta-combinada-de-futbol-para-el-16-de-diciembre-sergio-gonzalez/"
+            }
+          ],
+          "riesgo": "Al Nápoles le faltan De Bruyne, Buongiorno, Meret, Beukema y Vergara.",
+          "estado": "fallada",
+          "marcador": "1-1",
+          "local": {
+            "color": "#1b9be2",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#5c2d91",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "calculo": "Media de 8 casas sin comisión y ajuste con el histórico."
+        },
+        {
+          "partido": "Roma F - Real Madrid F",
+          "competicion": "Champions femenina",
+          "hora": "21:00",
+          "apuesta": "Gana el Real Madrid",
+          "cuota": 1.36,
+          "fuente_cuota": "Wincomparator",
+          "minima": 1.43,
+          "confianza": 71,
+          "porque": [
+            {
+              "t": "El Madrid solo ha perdido 1 de sus 21 partidos esta temporada.",
+              "u": "https://www.ceroacero.es/noticias/roma-vs-real-madrid-prediccion-noticias-de-equipos-y-alineaciones-liga-de-campeones-fem-16-12/1287511"
+            },
+            {
+              "t": "La Roma se ha quedado sin marcar en tres de sus cinco partidos europeos.",
+              "u": "https://www.covers.com/soccer/womens-champions-league-predictions-picks-dec-16-2026"
+            }
+          ],
+          "riesgo": "La Roma ha ganado sus dos últimos partidos de Champions y el Madrid tiene dos delanteras con molestias.",
+          "estado": "acertada",
+          "marcador": "1-6",
+          "local": {
+            "color": "#8e1f2f",
+            "color2": "#f0a830",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#ffffff",
+            "color2": "#1d2a5b",
+            "dibujo": "lisa"
+          },
+          "calculo": "Una sola casa sin comisión y ajuste con el histórico."
+        },
+        {
+          "partido": "Castellón - Albacete",
+          "competicion": "Copa del Rey",
+          "hora": "19:00",
+          "apuesta": "Gana el Castellón",
+          "cuota": 1.67,
+          "fuente_cuota": "Wincomparator",
+          "minima": 1.62,
+          "confianza": 63,
+          "porque": [
+            {
+              "t": "Es líder de Segunda y el Albacete pelea abajo.",
+              "u": "https://notiactual.com/pronosticos-copa-del-rey-16dic26/"
+            },
+            {
+              "t": "12 goles a favor y 1 en contra en sus últimos cinco partidos.",
+              "u": "https://statz.ai/news/19914343-castellon-vs-albacete-predictions-betting-tips"
+            },
+            {
+              "t": "El modelo de Sports Mole le da un 61,75 % de opciones.",
+              "u": "https://www.sportsmole.co.uk/football/copa-del-rey/castellon-vs-albecete_game_271395.html"
+            }
+          ],
+          "riesgo": "Rotaciones en Copa. En alguna casa paga solo 1,55 y ahí ya no compensa.",
+          "estado": "acertada",
+          "marcador": "3-1",
+          "local": {
+            "color": "#15171a",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#ffffff",
+            "color2": "#b5172c",
+            "dibujo": "lisa"
+          },
+          "calculo": "Estimación a mano, anterior a la fórmula."
+        },
+        {
+          "partido": "Reus - Real Sociedad",
+          "competicion": "Copa del Rey",
+          "hora": "19:00",
+          "apuesta": "Gana la Real Sociedad",
+          "cuota": 1.34,
+          "fuente_cuota": "Gran Madrid, según Sportytrader",
+          "minima": 1.3,
+          "confianza": 77,
+          "porque": [
+            {
+              "t": "El Reus es de cuarta categoría y la Real es la vigente campeona de Copa.",
+              "u": "https://ruptura360.mx/deportes-hoy/reus-fc-reddis-vs-real-sociedad-horario-donde-ver-copa-del-rey/"
+            },
+            {
+              "t": "La Real llega con dos victorias seguidas.",
+              "u": "https://www.eurosport.es/apuestas/pronosticos/reus-vs-real-sociedad-pronostico-cuotas-y-alineaciones-posibles-copa-del-rey-16-12-26/"
+            }
+          ],
+          "riesgo": "La Real ha encajado 13 goles en cinco partidos y venía de cinco derrotas seguidas.",
+          "estado": "acertada",
+          "marcador": "1-2",
+          "local": {
+            "color": "#c4122f",
+            "color2": "#15171a",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#0a5cb8",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "calculo": "Estimación a mano, anterior a la fórmula."
+        }
+      ]
     },
     {
-     "partido": "Liverpool - Bournemouth",
-     "competicion": "Carabao Cup",
-     "hora": "21:00",
-     "apuesta": "Gana el Liverpool",
-     "cuota": 1.95,
-     "fuente_cuota": "Wincomparator (mejor precio visto a las 17:46)",
-     "minima": 1.94,
-     "confianza": 53,
-     "porque": [
-      {
-       "t": "Ha ganado cinco de los últimos seis partidos contra el Bournemouth.",
-       "u": "https://dailysports.net/predictions/iraola-faces-his-former-club-liverpool-vs-bournemouth-prediction-16122026"
-      },
-      {
-       "t": "El Bournemouth ha perdido 11 de sus 12 visitas a Anfield.",
-       "u": "https://news.williamhill.com/football/carabao-cup-predictions-and-betting-tips-for-wednesday-16th-december-2026"
-      }
-     ],
-     "riesgo": "El Liverpool lleva tres partidos sin ganar. Varias cuotas de la media son de hace dos días.",
-     "estado": "acertada",
-     "marcador": "4-2",
-     "local": {
-      "color": "#c8102e",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#d3122a",
-      "color2": "#15171a",
-      "dibujo": "rayas"
-     },
-     "calculo": "Media de 6 casas sin comisión y ajuste con el histórico."
+      "fecha": "2026-12-17",
+      "nota": "No se ha podido ver la cuota de Winamax: mira la mínima de cada una. Hoy no hay córners, tarjetas ni tiros porque ninguno de los que se han podido calcular llega al mínimo.",
+      "picks": [
+        {
+          "partido": "Estrella Roja - Trabzonspor",
+          "competicion": "Conference League",
+          "hora": "21:00",
+          "apuesta": "Gana el Trabzonspor",
+          "cuota": 3.1,
+          "fuente_cuota": "bet365, según Sportytrader (16 de diciembre)",
+          "minima": 3.08,
+          "confianza": 33,
+          "porque": [
+            {
+              "t": "Salah y Onuachu, los dos del Trabzonspor, son los favoritos de BetMGM para tirar a puerta.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/crvena-zvezda-vs-trabzonspor-prediction-lineups-odds-2026-12-17/"
+            },
+            {
+              "t": "Saca 5,4 córners y concede 4,2 de media en sus últimos 10 partidos.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/crvena-zvezda-vs-trabzonspor-prediction-lineups-odds-2026-12-17/"
+            }
+          ],
+          "riesgo": "Cálculo hecho con una sola casa, así que es el menos fiable del día. El Trabzonspor viene de perder 3-1 con el Fenerbahçe y tiene bajas; la Estrella Roja, ninguna conocida.",
+          "calculo": "Una sola casa sin comisión y ajuste con el histórico.",
+          "estado": "fallada",
+          "marcador": "2-1",
+          "local": {
+            "color": "#d81e2c",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#7b1e3a",
+            "color2": "#4fa3d9",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Panathinaikos - Brighton",
+          "competicion": "Conference League",
+          "hora": "21:00",
+          "apuesta": "Gana el Brighton",
+          "cuota": 1.9,
+          "fuente_cuota": "Betsson, según Sportytrader (16 de diciembre)",
+          "minima": 1.91,
+          "confianza": 54,
+          "porque": [
+            {
+              "t": "No ha perdido en sus cinco partidos de Conference: tres victorias y dos empates.",
+              "u": "https://www.mightytips.com/football-predictions/panathinaikos-vs-brighton-prediction-17-12-2026/"
+            },
+            {
+              "t": "Ha dejado la portería a cero en cuatro de esos cinco.",
+              "u": "https://gainblers.com/ca/bets/football/europe/conference-league/panathinaikos-brighton/"
+            }
+          ],
+          "riesgo": "Según Mightytips, ni gana ni marca en sus tres últimas salidas. Le faltan Dunk, Mitoma y Ferguson. En bet365 pagaba 1,83.",
+          "calculo": "Media de 5 casas sin comisión y ajuste con el histórico.",
+          "estado": "fallada",
+          "marcador": "1-1",
+          "local": {
+            "color": "#0b7a3e",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#0057b8",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Craiova - Copenhague",
+          "competicion": "Conference League",
+          "hora": "21:00",
+          "apuesta": "Gana el Craiova",
+          "cuota": 2.48,
+          "fuente_cuota": "Betsson, según Sportytrader (16 de diciembre)",
+          "minima": 2.58,
+          "confianza": 40,
+          "porque": [
+            {
+              "t": "Tres victorias, un empate y una derrota en la fase de liga; la última, 3-0 en el campo del Kairat.",
+              "u": "https://www.mightytips.com/football-predictions/universitatea-craiova-vs-fc-copenhagen-prediction-17-12-2026/"
+            },
+            {
+              "t": "El Copenhague viene de empatar 1-1 con el Lugano.",
+              "u": "https://www.mightytips.com/football-predictions/universitatea-craiova-vs-fc-copenhagen-prediction-17-12-2026/"
+            }
+          ],
+          "riesgo": "Partido muy igualado. Al Craiova le falta Screciu, sancionado.",
+          "calculo": "Media de 4 casas sin comisión y ajuste con el histórico.",
+          "estado": "fallada",
+          "marcador": "0-3",
+          "local": {
+            "color": "#1d5fc4",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#ffffff",
+            "color2": "#1c3f94",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Gante - Brann",
+          "competicion": "Conference League",
+          "hora": "21:00",
+          "apuesta": "Gana el Gante",
+          "cuota": 1.75,
+          "fuente_cuota": "bet365, según Mightytips (15 de diciembre)",
+          "minima": 1.81,
+          "confianza": 57,
+          "porque": [
+            {
+              "t": "No ha perdido en sus últimos 12 partidos en casa.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/gent-vs-brann-prediction-lineups-odds-2026-12-17/"
+            },
+            {
+              "t": "El Brann llega con varias bajas, entre ellas Tronstad y Kjartansson.",
+              "u": "https://www.mightytips.com/football-predictions/gent-vs-brann-prediction-17-12-2026/"
+            }
+          ],
+          "riesgo": "El Gante ha encajado gol en sus últimos cinco partidos y tiene cuatro lesionados.",
+          "calculo": "Media de 5 casas sin comisión y ajuste con el histórico.",
+          "estado": "acertada",
+          "marcador": "2-0",
+          "local": {
+            "color": "#0f4da2",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#d3122a",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Ajax - Getafe",
+          "competicion": "Conference League",
+          "hora": "21:00",
+          "apuesta": "Más de 2,5 goles",
+          "cuota": 1.55,
+          "fuente_cuota": "Coral, según The Football Faithful (16 de diciembre)",
+          "minima": 1.62,
+          "confianza": 63,
+          "porque": [
+            {
+              "t": "El Ajax hace 6,4 tiros a puerta de media en sus últimos 10 partidos y el Getafe concede 4,9.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/ajax-vs-getafe-prediction-lineups-odds-2026-12-17/"
+            },
+            {
+              "t": "El Ajax ha ganado sus siete últimos partidos en casa.",
+              "u": "https://www.mightytips.com/football-predictions/ajax-vs-getafe-prediction-17-12-2026/"
+            }
+          ],
+          "riesgo": "El Getafe no ha marcado en sus cinco últimas salidas, así que quizá tenga que ponerlos todos el Ajax. En bet365 pagaba 1,53.",
+          "calculo": "Media de 3 casas sin comisión y ajuste con el histórico.",
+          "estado": "acertada",
+          "marcador": "1-2",
+          "local": {
+            "color": "#ffffff",
+            "color2": "#d2122e",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#005999",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Atalanta - Mjällby",
+          "competicion": "Conference League",
+          "hora": "21:00",
+          "apuesta": "Gana el Atalanta",
+          "cuota": 1.2,
+          "fuente_cuota": "Betway, según Sportytrader (16 de diciembre)",
+          "minima": 1.23,
+          "confianza": 84,
+          "porque": [
+            {
+              "t": "El Mjällby no ha ganado ninguno de sus cinco últimos partidos.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/atalanta-vs-mjallby-prediction-lineups-odds-2026-12-17/"
+            },
+            {
+              "t": "El Atalanta tira 7,1 veces a puerta de media en sus últimos 10 partidos; el Mjällby, 3,1.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/atalanta-vs-mjallby-prediction-lineups-odds-2026-12-17/"
+            }
+          ],
+          "riesgo": "Posibles rotaciones. Le faltan Carnesecchi y Raspadori, y Kessié es duda. Cálculo hecho con una sola casa.",
+          "calculo": "Una sola casa sin comisión y ajuste con el histórico.",
+          "estado": "acertada",
+          "marcador": "4-0",
+          "local": {
+            "color": "#1b1b1b",
+            "color2": "#1e71b8",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#ffd200",
+            "color2": "#15171a",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Fleetwood - Everton",
+          "competicion": "Carabao Cup",
+          "hora": "21:00",
+          "apuesta": "Gana el Everton",
+          "cuota": 1.28,
+          "fuente_cuota": "bet365, según Mightytips (15 de diciembre)",
+          "minima": 1.33,
+          "confianza": 77,
+          "porque": [
+            {
+              "t": "El Everton eliminó al Newcastle en octavos con un 3-1.",
+              "u": "https://www.mightytips.com/football-predictions/fleetwood-vs-everton-prediction-17-12-2026/"
+            },
+            {
+              "t": "El Fleetwood juega en League Two, la cuarta categoría inglesa.",
+              "u": "https://scores24.live/en/soccer/m-14-12-2026-fleetwood-everton-prediction"
+            }
+          ],
+          "riesgo": "El Fleetwood ya eliminó al Arsenal en los penaltis y el Everton lleva cinco partidos de liga sin ganar. Si empatan en los 90 minutos, la apuesta falla.",
+          "calculo": "Media de 5 casas sin comisión y ajuste con el histórico.",
+          "estado": "acertada",
+          "marcador": "0-4",
+          "local": {
+            "color": "#d81e2c",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#003399",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        }
+      ]
     },
     {
-     "partido": "Crystal Palace - Sunderland",
-     "competicion": "Carabao Cup",
-     "hora": "20:30",
-     "apuesta": "Sunderland, más de 4,5 córners",
-     "cuota": 2.17,
-     "fuente_cuota": "BetMGM, según Sportsgambler",
-     "minima": 2.2,
-     "confianza": 46,
-     "porque": [
-      {
-       "t": "El Palace ha concedido 9,1 córners de media en sus últimos 10 partidos.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/crystal-palace-vs-sunderland-prediction-lineups-odds-2026-12-16/"
-      },
-      {
-       "t": "El Sunderland saca 4,3 córners por partido en 23 partidos.",
-       "u": "https://www.forebet.com/en/football/matches/crystal-palace-sunderland-2567738"
-      }
-     ],
-     "riesgo": "No ha pasado de 4 córners en sus últimos cinco partidos, y otra fuente le da solo 2,1 de media reciente.",
-     "estado": "acertada",
-     "marcador": "5 córners",
-     "local": {
-      "color": "#1b458f",
-      "color2": "#c4122e",
-      "dibujo": "rayas"
-     },
-     "visitante": {
-      "color": "#d81e2c",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     },
-     "calculo": "Córners esperados del Sunderland: 5,1. Cuota 43 %, modelo 54 %."
+      "fecha": "2026-12-18",
+      "nota": "No se ha podido ver la cuota de Winamax: mira la mínima de cada una. Hoy ninguna compensa a la cuota encontrada. No hay tarjetas ni tiros porque no se han encontrado sus cuotas completas.",
+      "picks": [
+        {
+          "partido": "Lecce - Inter",
+          "competicion": "Serie A",
+          "hora": "20:45",
+          "apuesta": "Gana el Inter",
+          "cuota": 1.29,
+          "fuente_cuota": "BetMGM, según Sportsgambler",
+          "minima": 1.36,
+          "confianza": 75,
+          "porque": [
+            {
+              "t": "El Lecce ha perdido sus últimos cinco partidos en casa.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/lecce-vs-inter-milan-prediction-lineups-odds-2026-12-18/"
+            },
+            {
+              "t": "El Inter ha ganado los últimos cinco duelos de liga contra el Lecce.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/lecce-vs-inter-milan-prediction-lineups-odds-2026-12-18/"
+            },
+            {
+              "t": "Footballwhispers apunta a que el Lecce es el peor local de la Serie A.",
+              "u": "https://footballwhispers.com/blog/lecce-vs-inter-milan-prediction-18-12-2026/"
+            }
+          ],
+          "riesgo": "Bastoni, en duda. Cuota baja: un empate la tumba.",
+          "calculo": "Una casa sin comisión y ajuste con el histórico.",
+          "estado": "acertada",
+          "marcador": "1-5",
+          "local": {
+            "color": "#ffd700",
+            "color2": "#d71920",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#0068a8",
+            "color2": "#000000",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Frosinone - Lazio",
+          "competicion": "Serie A",
+          "hora": "18:30",
+          "apuesta": "Más de 2,5 goles",
+          "cuota": 1.36,
+          "fuente_cuota": "bet365, según Kickoff",
+          "minima": 1.41,
+          "confianza": 72,
+          "porque": [
+            {
+              "t": "BetMGM y bet365 dan el más de 2,5 por debajo de 1,40.",
+              "u": "https://www.kickoff.co.uk/italian-serie-a-predictions-stats-odds/frosinone-vs-lazio/"
+            },
+            {
+              "t": "El Frosinone tira 8,2 veces a puerta por partido y concede 6,4.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/frosinone-vs-lazio-prediction-lineups-odds-2026-12-18/"
+            },
+            {
+              "t": "Footballwhispers prevé un 2-2.",
+              "u": "https://footballwhispers.com/blog/frosinone-vs-lazio-prediction-18-12-2026/"
+            }
+          ],
+          "riesgo": "La Lazio, líder, encaja poco y tiene bajas en el centro del campo (Rovella).",
+          "calculo": "Media de 2 casas sin comisión y ajuste con el histórico.",
+          "estado": "acertada",
+          "marcador": "2-6",
+          "local": {
+            "color": "#ffd700",
+            "color2": "#1d4fa0",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#87ceeb",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Núremberg - Osnabrück",
+          "competicion": "2. Bundesliga",
+          "hora": "18:30",
+          "apuesta": "Gana el Núremberg",
+          "cuota": 1.73,
+          "fuente_cuota": "BetMGM, según Sportsgambler",
+          "minima": 1.82,
+          "confianza": 56,
+          "porque": [
+            {
+              "t": "El Núremberg no ha perdido en sus últimos seis duelos con el Osnabrück.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/nurnberg-vs-osnabruck-prediction-lineups-odds-2026-12-18/"
+            },
+            {
+              "t": "El Osnabrück no ha ganado ninguno de sus últimos seis partidos.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/nurnberg-vs-osnabruck-prediction-lineups-odds-2026-12-18/"
+            }
+          ],
+          "riesgo": "Segunda alemana, liga igualada; una sola casa.",
+          "calculo": "Una casa sin comisión y ajuste con el histórico.",
+          "estado": "fallada",
+          "marcador": "2-2"
+        },
+        {
+          "partido": "Frosinone - Lazio",
+          "competicion": "Serie A",
+          "hora": "18:30",
+          "apuesta": "Gana el Frosinone",
+          "cuota": 3.1,
+          "fuente_cuota": "bet365, según Kickoff",
+          "minima": 3.21,
+          "confianza": 32,
+          "porque": [
+            {
+              "t": "El Frosinone lleva siete partidos seguidos sin perder en casa.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/frosinone-vs-lazio-prediction-lineups-odds-2026-12-18/"
+            },
+            {
+              "t": "Saca 7,8 córners y tira 8,2 veces a puerta por partido.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/frosinone-vs-lazio-prediction-lineups-odds-2026-12-18/"
+            }
+          ],
+          "riesgo": "Nunca ha ganado a la Lazio en Serie A, y la Lazio lleva siete salidas sin perder.",
+          "calculo": "Media de 2 casas sin comisión y ajuste con el histórico.",
+          "estado": "fallada",
+          "marcador": "2-6",
+          "local": {
+            "color": "#ffd700",
+            "color2": "#1d4fa0",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#87ceeb",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Bayern - Werder",
+          "competicion": "Bundesliga",
+          "hora": "20:30",
+          "apuesta": "Bayern, menos de 7,5 córners",
+          "cuota": 1.877,
+          "fuente_cuota": "BetMGM, según Sportsgambler",
+          "minima": 1.95,
+          "confianza": 52,
+          "porque": [
+            {
+              "t": "El Bayern saca 6,7 córners por partido en sus últimos 10.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/bayern-munich-vs-werder-bremen-prediction-lineups-odds-2026-12-18/"
+            },
+            {
+              "t": "Bajas de Kane, Musiala y Kimmich en el Bayern.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/bayern-munich-vs-werder-bremen-prediction-lineups-odds-2026-12-18/"
+            }
+          ],
+          "riesgo": "El Bayern domina mucho en casa; si el Werder se encierra, los córners pueden dispararse.",
+          "calculo": "Córners del Bayern esperados: 7,1. Cuota 49 %, modelo 59 %.",
+          "estado": "fallada",
+          "marcador": "8 córners",
+          "local": {
+            "color": "#dc052d",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#1d9053",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Bayern - Werder",
+          "competicion": "Bundesliga",
+          "hora": "20:30",
+          "apuesta": "Werder, más de 2,5 córners",
+          "cuota": 1.877,
+          "fuente_cuota": "BetMGM, según Sportsgambler",
+          "minima": 1.95,
+          "confianza": 52,
+          "porque": [
+            {
+              "t": "El Werder saca 4,0 córners por partido en sus últimos 10.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/bayern-munich-vs-werder-bremen-prediction-lineups-odds-2026-12-18/"
+            },
+            {
+              "t": "El Bayern concede 3,6 córners por partido.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/bayern-munich-vs-werder-bremen-prediction-lineups-odds-2026-12-18/"
+            }
+          ],
+          "riesgo": "El Werder llega con dos derrotas seguidas y puede pasar el partido defendiendo.",
+          "calculo": "Córners del Werder esperados: 3,2. Cuota 49 %, modelo 59 %.",
+          "estado": "fallada",
+          "marcador": "1 córner",
+          "local": {
+            "color": "#dc052d",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#1d9053",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        }
+      ]
     },
     {
-     "partido": "Nápoles - Fiorentina",
-     "competicion": "Copa Italia",
-     "hora": "21:00",
-     "apuesta": "Gana el Nápoles",
-     "cuota": 1.71,
-     "fuente_cuota": "Wincomparator",
-     "minima": 1.79,
-     "confianza": 57,
-     "porque": [
-      {
-       "t": "La Fiorentina ha perdido cinco de sus seis últimas salidas y lleva tres sin marcar fuera.",
-       "u": "https://legalbet.es/pronosticos-deportivos/apuesta-combinada-de-futbol-para-el-16-de-diciembre-sergio-gonzalez/"
-      }
-     ],
-     "riesgo": "Al Nápoles le faltan De Bruyne, Buongiorno, Meret, Beukema y Vergara.",
-     "estado": "fallada",
-     "marcador": "1-1",
-     "local": {
-      "color": "#1b9be2",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#5c2d91",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     },
-     "calculo": "Media de 8 casas sin comisión y ajuste con el histórico."
+      "fecha": "2026-12-19",
+      "nota": "No se ha podido ver la cuota de Winamax: mira la mínima de cada una. Hoy ninguna compensa a la cuota encontrada. No hay tarjetas ni tiros porque no se han encontrado sus cuotas completas.",
+      "picks": [
+        {
+          "partido": "Man City - Hull",
+          "competicion": "Premier League",
+          "hora": "16:00",
+          "apuesta": "Gana el Man City",
+          "cuota": 1.222,
+          "fuente_cuota": "Betfred, en su página de partidos",
+          "minima": 1.27,
+          "confianza": 81,
+          "porque": [
+            {
+              "t": "El Hull concede 6,3 tiros a puerta y 6,8 córners por partido en sus últimos 10 de liga.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/manchester-city-vs-hull-prediction-lineups-odds-2026-12-19/"
+            },
+            {
+              "t": "El Hull tiene muchas bajas: Targett, Morita, Stroud, Iroegbunam y Matazo, entre otros.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/manchester-city-vs-hull-prediction-lineups-odds-2026-12-19/"
+            }
+          ],
+          "riesgo": "Diferencia enorme sobre el papel, pero un empate a esta cuota se lleva todo; el City puede rotar.",
+          "calculo": "Media de 2 casas sin comisión y ajuste con el histórico: 80,5 %. Ventaja -1,6 %.",
+          "estado": "acertada",
+          "marcador": "2-1",
+          "local": {
+            "color": "#6cabdd",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Man City - Hull",
+          "competicion": "Premier League",
+          "hora": "16:00",
+          "apuesta": "Hull, más de 2,5 córners",
+          "cuota": 1.758,
+          "fuente_cuota": "BetMGM, según Sportsgambler",
+          "minima": 1.84,
+          "confianza": 56,
+          "porque": [
+            {
+              "t": "El Hull saca 4,7 córners por partido en sus últimos 10 de liga.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/manchester-city-vs-hull-prediction-lineups-odds-2026-12-19/"
+            },
+            {
+              "t": "El City concede 4,6 córners por partido en ese mismo tramo.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/manchester-city-vs-hull-prediction-lineups-odds-2026-12-19/"
+            }
+          ],
+          "riesgo": "Si el City tiene el balón casi todo el partido, el Hull puede atacar muy poco.",
+          "calculo": "Córners del Hull esperados: 3,4. Cuota 52 %, modelo 62 %.",
+          "estado": "acertada",
+          "marcador": "4 córners del Hull",
+          "local": {
+            "color": "#6cabdd",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Brentford - Newcastle",
+          "competicion": "Premier League",
+          "hora": "13:30",
+          "apuesta": "Menos de 10,5 córners",
+          "cuota": 1.719,
+          "fuente_cuota": "BetMGM, según Sportsgambler",
+          "minima": 1.78,
+          "confianza": 58,
+          "porque": [
+            {
+              "t": "El Brentford saca 4,0 córners por partido en sus últimos 10 de liga.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/brentford-vs-newcastle-prediction-lineups-odds-2026-12-19/"
+            },
+            {
+              "t": "El Newcastle concede solo 3,6 córners por partido en ese tramo.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/brentford-vs-newcastle-prediction-lineups-odds-2026-12-19/"
+            }
+          ],
+          "riesgo": "Un gol pronto obliga al otro a volcarse y puede disparar los córners.",
+          "calculo": "Córners esperados: 9,4. Cuota 54 %, modelo 65 %.",
+          "estado": "fallada",
+          "marcador": "11 córners",
+          "local": {
+            "color": "#e30613",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#000000",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Roma - Juventus",
+          "competicion": "Serie A",
+          "hora": "20:45",
+          "apuesta": "Juventus, menos de 4,5 córners",
+          "cuota": 1.709,
+          "fuente_cuota": "BetMGM, según Sportsgambler",
+          "minima": 1.8,
+          "confianza": 57,
+          "porque": [
+            {
+              "t": "La Roma concede 3,9 córners por partido en sus últimos 10.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/roma-vs-juventus-prediction-lineups-odds-2026-12-19/"
+            },
+            {
+              "t": "La Roma ha ganado 6 de sus 7 partidos en casa esta temporada.",
+              "u": "https://gainblers.com/it/scommesse/calcio/italia/serie-a/roma-juventus/"
+            }
+          ],
+          "riesgo": "La Juventus saca 7,2 córners de media en sus últimos 10, bastante por encima de la línea.",
+          "calculo": "Córners de la Juventus esperados: 4,1. Cuota 54 %, modelo 62 %.",
+          "estado": "acertada",
+          "marcador": "3 córners de la Juventus",
+          "local": {
+            "color": "#8e1f2f",
+            "color2": "#f0bc42",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#000000",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Liverpool - Tottenham",
+          "competicion": "Premier League",
+          "hora": "18:30",
+          "apuesta": "Gana el Liverpool",
+          "cuota": 1.9,
+          "fuente_cuota": "Betfred, en su página de partidos",
+          "minima": 1.93,
+          "confianza": 53,
+          "porque": [
+            {
+              "t": "El Liverpool saca 7,9 córners y 5,4 tiros a puerta por partido en sus últimos 10.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/liverpool-vs-tottenham-prediction-lineups-odds-2026-12-19/"
+            },
+            {
+              "t": "El Tottenham no tiene a Xavi Simons, Odobert ni Adarabioyo.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/liverpool-vs-tottenham-prediction-lineups-odds-2026-12-19/"
+            }
+          ],
+          "riesgo": "El Liverpool tampoco tiene a Gravenberch, Ekitike ni Bradley.",
+          "calculo": "Media de 2 casas sin comisión y ajuste con el histórico: 53,1 %. Ventaja 0,8 %.",
+          "estado": "acertada",
+          "marcador": "2-1",
+          "local": {
+            "color": "#c8102e",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#ffffff",
+            "color2": "#132257",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Roma - Juventus",
+          "competicion": "Serie A",
+          "hora": "20:45",
+          "apuesta": "Gana la Roma",
+          "cuota": 1.95,
+          "fuente_cuota": "Betfred, en su página de partidos",
+          "minima": 2.01,
+          "confianza": 51,
+          "porque": [
+            {
+              "t": "La Roma ha ganado 6 de sus 7 partidos en casa esta temporada.",
+              "u": "https://gainblers.com/it/scommesse/calcio/italia/serie-a/roma-juventus/"
+            },
+            {
+              "t": "Bremer, de la Juventus, está sancionado.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/roma-vs-juventus-prediction-lineups-odds-2026-12-19/"
+            }
+          ],
+          "riesgo": "La Juventus no ha perdido en 9 de sus últimos 10 partidos contra la Roma, que tiene a Gasperini y Wesley sancionados.",
+          "calculo": "Media de 2 casas sin comisión y ajuste con el histórico: 50,8 %. Ventaja -0,9 %.",
+          "estado": "fallada",
+          "marcador": "0-3",
+          "local": {
+            "color": "#8e1f2f",
+            "color2": "#f0bc42",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#000000",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Brentford - Newcastle",
+          "competicion": "Premier League",
+          "hora": "13:30",
+          "apuesta": "Gana el Brentford",
+          "cuota": 1.95,
+          "fuente_cuota": "Betfred, en su página de partidos",
+          "minima": 2.01,
+          "confianza": 51,
+          "porque": [
+            {
+              "t": "Al Newcastle le faltan Murphy (sancionado), Jaouen y Livramento.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/brentford-vs-newcastle-prediction-lineups-odds-2026-12-19/"
+            },
+            {
+              "t": "El Newcastle solo hace 3,3 tiros a puerta por partido en sus últimos 10.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/brentford-vs-newcastle-prediction-lineups-odds-2026-12-19/"
+            }
+          ],
+          "riesgo": "El Brentford también tiene bajas: Collins, Henry, Hickey y Wilson.",
+          "calculo": "Media de 2 casas sin comisión y ajuste con el histórico: 50,8 %. Ventaja -0,9 %.",
+          "estado": "fallada",
+          "marcador": "1-4",
+          "local": {
+            "color": "#e30613",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#000000",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          }
+        }
+      ]
     },
     {
-     "partido": "Roma F - Real Madrid F",
-     "competicion": "Champions femenina",
-     "hora": "21:00",
-     "apuesta": "Gana el Real Madrid",
-     "cuota": 1.36,
-     "fuente_cuota": "Wincomparator",
-     "minima": 1.43,
-     "confianza": 71,
-     "porque": [
-      {
-       "t": "El Madrid solo ha perdido 1 de sus 21 partidos esta temporada.",
-       "u": "https://www.ceroacero.es/noticias/roma-vs-real-madrid-prediccion-noticias-de-equipos-y-alineaciones-liga-de-campeones-fem-16-12/1287511"
-      },
-      {
-       "t": "La Roma se ha quedado sin marcar en tres de sus cinco partidos europeos.",
-       "u": "https://www.covers.com/soccer/womens-champions-league-predictions-picks-dec-16-2026"
-      }
-     ],
-     "riesgo": "La Roma ha ganado sus dos últimos partidos de Champions y el Madrid tiene dos delanteras con molestias.",
-     "estado": "acertada",
-     "marcador": "1-6",
-     "local": {
-      "color": "#8e1f2f",
-      "color2": "#f0a830",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#ffffff",
-      "color2": "#1d2a5b",
-      "dibujo": "lisa"
-     },
-     "calculo": "Una sola casa sin comisión y ajuste con el histórico."
+      "fecha": "2026-12-20",
+      "nota": "No se ha podido ver la cuota de Winamax: mira la mínima de cada una. Hoy ninguna compensa a la cuota encontrada y no hay atrevidas que lleguen al mínimo. No hay córners porque los calculados quedan por debajo del mínimo, ni tarjetas ni tiros porque no se han encontrado sus cuotas completas.",
+      "picks": [
+        {
+          "partido": "Brighton - Ipswich",
+          "competicion": "Premier League",
+          "hora": "15:00",
+          "apuesta": "Gana el Brighton",
+          "cuota": 1.33,
+          "fuente_cuota": "Bwin, según el comparador Wincomparator",
+          "minima": 1.37,
+          "confianza": 75,
+          "porque": [
+            {
+              "t": "En sus últimos 10 partidos de liga en casa, el Brighton marca 2,3 goles y encaja 0,6 de media.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/brighton-vs-ipswich-prediction-lineups-odds-2026-12-20/"
+            },
+            {
+              "t": "El Ipswich encaja 2 goles por partido y recibe 5,1 tiros a puerta en sus últimos 10 de liga.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/brighton-vs-ipswich-prediction-lineups-odds-2026-12-20/"
+            },
+            {
+              "t": "Las 15 casas del comparador ponen al Brighton entre 1,26 y 1,33.",
+              "u": "https://www.wincomparator.com/es-es/pronosticos/brighton-ipswich-town-8558966/"
+            }
+          ],
+          "riesgo": "El Brighton tiene bajas importantes (Dunk, Mitoma, Ferguson); un empate se lleva la apuesta.",
+          "calculo": "Media de 15 casas sin comisión y ajuste con el histórico: 74,5 %. Ventaja -0,9 %.",
+          "estado": "acertada",
+          "marcador": "4-0",
+          "local": {
+            "color": "#0057b8",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#0044a9",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Deportivo - Real Madrid",
+          "competicion": "LaLiga",
+          "hora": "21:00",
+          "apuesta": "Gana el Real Madrid",
+          "cuota": 1.22,
+          "fuente_cuota": "BetMGM, en la previa de Sportsgambler",
+          "minima": 1.28,
+          "confianza": 80,
+          "porque": [
+            {
+              "t": "El Real Madrid lleva 8 victorias, 1 empate y 1 derrota en sus últimos 10 de liga, con 2,6 goles a favor y 0,6 en contra.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/deportivo-la-coruna-vs-real-madrid-prediction-lineups-odds-2026-12-20/"
+            },
+            {
+              "t": "El Deportivo encaja 1,7 goles por partido en sus últimos 10 de liga.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/deportivo-la-coruna-vs-real-madrid-prediction-lineups-odds-2026-12-20/"
+            }
+          ],
+          "riesgo": "Riazor aprieta y el Madrid tiene bajas (Huijsen, Asencio); a esta cuota cualquier empate se lo lleva todo.",
+          "calculo": "Una casa sin comisión y ajuste con el histórico: 80,3 %. Ventaja -2,1 %.",
+          "estado": "acertada",
+          "marcador": "0-3",
+          "local": {
+            "color": "#1a52a8",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#ffffff",
+            "color2": "#1c2c5b",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Rayo - Málaga",
+          "competicion": "LaLiga",
+          "hora": "14:00",
+          "apuesta": "Gana el Rayo",
+          "cuota": 1.55,
+          "fuente_cuota": "William Hill, según Betbrothers",
+          "minima": 1.61,
+          "confianza": 64,
+          "porque": [
+            {
+              "t": "Fuera de casa, el Málaga marca 0,7 goles y encaja 1,9 de media en sus últimos 10 de liga.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/rayo-vallecano-vs-malaga-prediction-lineups-odds-2026-12-20/"
+            },
+            {
+              "t": "El Málaga ha encajado 40 goles y solo ha marcado 13 esta temporada.",
+              "u": "https://betbrothers.es/pronosticos-deportivos/rayo-vallecano-malaga-laliga-20-12-2026/"
+            },
+            {
+              "t": "Las 12 casas consultadas pagan la victoria del Rayo entre 1,50 y 1,60.",
+              "u": "https://betbrothers.es/pronosticos-deportivos/rayo-vallecano-malaga-laliga-20-12-2026/"
+            }
+          ],
+          "riesgo": "En casa el Rayo va 4-1-3 y tiene bajas (Pedro Díaz, Lejeune, Batalla).",
+          "calculo": "Media de 12 casas sin comisión y ajuste con el histórico: 63,6 %. Ventaja -1,4 %.",
+          "estado": "acertada",
+          "marcador": "3-2",
+          "local": {
+            "color": "#ffffff",
+            "color2": "#e2001a",
+            "dibujo": "banda"
+          },
+          "visitante": {
+            "color": "#4fa3dc",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          }
+        }
+      ]
     },
     {
-     "partido": "Castellón - Albacete",
-     "competicion": "Copa del Rey",
-     "hora": "19:00",
-     "apuesta": "Gana el Castellón",
-     "cuota": 1.67,
-     "fuente_cuota": "Wincomparator",
-     "minima": 1.62,
-     "confianza": 63,
-     "porque": [
-      {
-       "t": "Es líder de Segunda y el Albacete pelea abajo.",
-       "u": "https://notiactual.com/pronosticos-copa-del-rey-16dic26/"
-      },
-      {
-       "t": "12 goles a favor y 1 en contra en sus últimos cinco partidos.",
-       "u": "https://statz.ai/news/19914343-castellon-vs-albacete-predictions-betting-tips"
-      },
-      {
-       "t": "El modelo de Sports Mole le da un 61,75 % de opciones.",
-       "u": "https://www.sportsmole.co.uk/football/copa-del-rey/castellon-vs-albecete_game_271395.html"
-      }
-     ],
-     "riesgo": "Rotaciones en Copa. En alguna casa paga solo 1,55 y ahí ya no compensa.",
-     "estado": "acertada",
-     "marcador": "3-1",
-     "local": {
-      "color": "#15171a",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     },
-     "visitante": {
-      "color": "#ffffff",
-      "color2": "#b5172c",
-      "dibujo": "lisa"
-     },
-     "calculo": "Estimación a mano, anterior a la fórmula."
+      "fecha": "2026-12-21",
+      "nota": "No se ha podido ver la cuota de Winamax: mira la mínima. Hoy solo hay una apuesta: el lunes hay muy pocos partidos de liga y no se han encontrado cuotas completas de córners, tiros ni tarjetas. El Rio Ave - Benfica queda fuera porque el Benfica paga menos de 1,20 y no hay cuotas completas de goles.",
+      "picks": [
+        {
+          "partido": "Athletic - Betis",
+          "competicion": "LaLiga",
+          "hora": "21:00",
+          "apuesta": "Gana el Athletic",
+          "cuota": 2.02,
+          "fuente_cuota": "1xBet, según el comparador Wincomparator",
+          "minima": 2.01,
+          "confianza": 51,
+          "porque": [
+            {
+              "t": "Las 16 casas del comparador ponen al Athletic entre 1,83 y 2,02; la mayoría, en torno a 1,94.",
+              "u": "https://www.wincomparator.com/predictions/athletic-bilbao-betis-8586575/"
+            },
+            {
+              "t": "El Betis llega con cinco bajas: Ceballos, Lo Celso, Fornals, Antony y Diego Gómez.",
+              "u": "https://oddspedia.com/football/athletic-bilbao-real-betis-74961"
+            }
+          ],
+          "riesgo": "El propio modelo del comparador da ventaja al Betis y el empate se lleva la apuesta; en casi todas las casas la cuota (unos 1,94) queda por debajo de la mínima.",
+          "calculo": "Media de 16 casas sin comisión y ajuste con el histórico: 50,8 %. Ventaja +2,5 % a 2,02; a 1,94, -1,5 %.",
+          "estado": "acertada",
+          "marcador": "2-1",
+          "local": {
+            "color": "#d71920",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#00954c",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          }
+        }
+      ]
     },
     {
-     "partido": "Reus - Real Sociedad",
-     "competicion": "Copa del Rey",
-     "hora": "19:00",
-     "apuesta": "Gana la Real Sociedad",
-     "cuota": 1.34,
-     "fuente_cuota": "Gran Madrid, según Sportytrader",
-     "minima": 1.3,
-     "confianza": 77,
-     "porque": [
-      {
-       "t": "El Reus es de cuarta categoría y la Real es la vigente campeona de Copa.",
-       "u": "https://ruptura360.mx/deportes-hoy/reus-fc-reddis-vs-real-sociedad-horario-donde-ver-copa-del-rey/"
-      },
-      {
-       "t": "La Real llega con dos victorias seguidas.",
-       "u": "https://www.eurosport.es/apuestas/pronosticos/reus-vs-real-sociedad-pronostico-cuotas-y-alineaciones-posibles-copa-del-rey-16-12-26/"
-      }
-     ],
-     "riesgo": "La Real ha encajado 13 goles en cinco partidos y venía de cinco derrotas seguidas.",
-     "estado": "acertada",
-     "marcador": "1-2",
-     "local": {
-      "color": "#c4122f",
-      "color2": "#15171a",
-      "dibujo": "rayas"
-     },
-     "visitante": {
-      "color": "#0a5cb8",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     },
-     "calculo": "Estimación a mano, anterior a la fórmula."
+      "fecha": "2026-12-22",
+      "nota": "No se ha podido ver la cuota de Winamax: mira la mínima de cada una. Hoy ninguna compensa a la cuota encontrada. Martes con pocos partidos (Liga Portugal y League One). No hay córners, tarjetas ni tiros porque no se han encontrado sus cuotas completas, y el Braga - Viseu queda fuera porque sus cuotas quedan demasiado por debajo de la mínima.",
+      "picks": [
+        {
+          "partido": "Sporting - Estoril",
+          "competicion": "Liga Portugal",
+          "hora": "21:45",
+          "apuesta": "Gana el Sporting",
+          "cuota": 1.2,
+          "fuente_cuota": "Bwin, según el comparador Wincomparator",
+          "minima": 1.24,
+          "confianza": 82,
+          "porque": [
+            {
+              "t": "El Sporting ha ganado los 8 últimos duelos con el Estoril; el último, 3-0 en febrero.",
+              "u": "https://footballpredictions.ai/football-predictions/sporting-cp-vs-estoril-predictions-tips-22-dec-2026/"
+            },
+            {
+              "t": "El Estoril es último con 6 puntos y ha perdido sus 6 partidos de liga fuera de casa.",
+              "u": "https://www.kickoff.co.uk/portuguese-primeira-liga-predictions-stats-odds/sporting-lisbon-vs-estoril/"
+            }
+          ],
+          "riesgo": "Cuota muy baja: un empate o un mal día se lleva la apuesta. La mayoría de casas pagan entre 1,15 y 1,18, por debajo de la mínima; Ioannidis aparece como baja.",
+          "calculo": "Media de 13 casas sin comisión y ajuste con el histórico: 82,4 %. A 1,20 hace falta 83,3 %; ventaja -1,1 %.",
+          "estado": "acertada",
+          "marcador": "3-1",
+          "local": {
+            "color": "#00845c",
+            "color2": "#ffffff",
+            "dibujo": "franjas"
+          }
+        },
+        {
+          "partido": "Mansfield - Leyton Orient",
+          "competicion": "League One",
+          "hora": "20:45",
+          "apuesta": "Gana el Mansfield",
+          "cuota": 2.03,
+          "fuente_cuota": "1xBet, según el comparador Wincomparator",
+          "minima": 2.14,
+          "confianza": 48,
+          "porque": [
+            {
+              "t": "Las casas del comparador ponen al Mansfield entre 1,95 y 2,03 y al Orient entre 3,28 y 3,45.",
+              "u": "https://www.wincomparator.com/predictions/mansfield-town-leyton-orient-9185292/"
+            },
+            {
+              "t": "El Mansfield es 19.º con 21 puntos (23 goles a favor, 25 en contra); el Orient, 11.º con 26 (27 y 19).",
+              "u": "https://www.futbol24.com/pt/apostas-palpites/previa/22-12-2026-mansfield-town-leyton-orient-dica/"
+            }
+          ],
+          "riesgo": "El Orient va mejor en la tabla y en goles, y el empate también hace perder. A esta cuota no compensa: hace falta 2,14 o más.",
+          "calculo": "Media de 8 casas sin comisión y ajuste con el histórico: 47,8 %. A 2,03 hace falta 49,3 %; ventaja -2,9 %.",
+          "estado": "fallada",
+          "marcador": "1-1",
+          "local": {
+            "color": "#f2a900",
+            "color2": "#1d3c87",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#d3171e",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-23",
+      "nota": "No se ha podido ver la cuota de Winamax: mira la mínima de cada una. Hoy ninguna compensa a la cuota encontrada. 23 de diciembre con muy pocos partidos de ligas conocidas: solo hay dos atrevidas del Olympiacos - AEK. Sus córners quedan muy por debajo de la mínima, no se han encontrado cuotas de tarjetas ni de tiros, y de los partidos de Escocia y de la Copa griega no hay cuotas que lleguen al mínimo ni cuotas completas de una casa identificada.",
+      "picks": [
+        {
+          "partido": "Olympiacos - AEK",
+          "competicion": "Super League Grecia",
+          "hora": "19:00",
+          "apuesta": "Gana el Olympiacos",
+          "cuota": 1.92,
+          "fuente_cuota": "Paripesa, según MightyTips",
+          "minima": 1.97,
+          "confianza": 52,
+          "porque": [
+            {
+              "t": "Olympiacos es 2.º con 35 puntos y AEK 3.º con 33, tras 14 jornadas.",
+              "u": "https://www.wincomparator.com/predictions/olympiacos-aek-athens-9136936/"
+            },
+            {
+              "t": "En casa, el Olympiacos marca 2,33 goles por partido y encaja 0,67.",
+              "u": "https://gainblers.com/ca/bets/football/greece/superleague/olympiakos-aek/"
+            },
+            {
+              "t": "Las casas lo pagan entre 1,80 y 1,92.",
+              "u": "https://www.mightytips.com/football-predictions/olympiacos-vs-aek-athens-prediction-23-12-2026/"
+            }
+          ],
+          "riesgo": "Derbi igualado: AEK solo ha perdido un partido de liga. El Olympiacos no tiene a su goleador El Kaabi, ni a Chiquinho ni a Puerta. A esta cuota no compensa: hace falta 1,97 o más.",
+          "calculo": "Media de 24 casas sin comisión y ajuste con el histórico: 52,0 %. A 1,92 hace falta 52,1 %; ventaja -0,2 %.",
+          "estado": "fallada",
+          "marcador": "1-1",
+          "local": {
+            "color": "#d71920",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#ffd200",
+            "color2": "#000000",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Olympiacos - AEK",
+          "competicion": "Super League Grecia",
+          "hora": "19:00",
+          "apuesta": "Menos de 2,5 goles",
+          "cuota": 1.97,
+          "fuente_cuota": "Paripesa, según MightyTips",
+          "minima": 2.07,
+          "confianza": 49,
+          "porque": [
+            {
+              "t": "Los dos han encajado solo 8 goles en 14 jornadas (0,57 por partido).",
+              "u": "https://www.apwin.com/predictions/olympiakos-piraeus-vs-aek-athens-prediction-super-league-23-12-2026/"
+            },
+            {
+              "t": "Olympiacos llega sin El Kaabi, Yazici, Chiquinho ni Puerta; AEK, sin Arriaga ni Zubkov.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/olympiacos-vs-aek-prediction-lineups-odds-2026-12-23/"
+            }
+          ],
+          "riesgo": "Los dos marcan más de 2 goles por partido en liga y AEK tiene a Jović (17 goles). A esta cuota no compensa: hace falta 2,07 o más.",
+          "calculo": "Media de 22 casas sin comisión y ajuste con el histórico: 49,4 %. A 1,97 hace falta 50,8 %; ventaja -2,7 %.",
+          "estado": "acertada",
+          "marcador": "1-1",
+          "local": {
+            "color": "#d71920",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#ffd200",
+            "color2": "#000000",
+            "dibujo": "lisa"
+          }
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-24",
+      "nota": "Nochebuena sin partidos de fútbol de ligas conocidas: hoy no hay apuestas. Vuelven el sábado 26 con el Boxing Day.",
+      "picks": []
     }
-   ]
-  },
-  {
-   "fecha": "2026-12-17",
-   "nota": "No se ha podido ver la cuota de Winamax: mira la mínima de cada una. Hoy no hay córners, tarjetas ni tiros porque ninguno de los que se han podido calcular llega al mínimo.",
-   "picks": [
-    {
-     "partido": "Estrella Roja - Trabzonspor",
-     "competicion": "Conference League",
-     "hora": "21:00",
-     "apuesta": "Gana el Trabzonspor",
-     "cuota": 3.1,
-     "fuente_cuota": "bet365, según Sportytrader (16 de diciembre)",
-     "minima": 3.08,
-     "confianza": 33,
-     "porque": [
-      {
-       "t": "Salah y Onuachu, los dos del Trabzonspor, son los favoritos de BetMGM para tirar a puerta.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/crvena-zvezda-vs-trabzonspor-prediction-lineups-odds-2026-12-17/"
-      },
-      {
-       "t": "Saca 5,4 córners y concede 4,2 de media en sus últimos 10 partidos.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/crvena-zvezda-vs-trabzonspor-prediction-lineups-odds-2026-12-17/"
-      }
-     ],
-     "riesgo": "Cálculo hecho con una sola casa, así que es el menos fiable del día. El Trabzonspor viene de perder 3-1 con el Fenerbahçe y tiene bajas; la Estrella Roja, ninguna conocida.",
-     "calculo": "Una sola casa sin comisión y ajuste con el histórico.",
-     "estado": "fallada",
-     "marcador": "2-1",
-     "local": {
-      "color": "#d81e2c",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     },
-     "visitante": {
-      "color": "#7b1e3a",
-      "color2": "#4fa3d9",
-      "dibujo": "rayas"
-     }
-    },
-    {
-     "partido": "Panathinaikos - Brighton",
-     "competicion": "Conference League",
-     "hora": "21:00",
-     "apuesta": "Gana el Brighton",
-     "cuota": 1.9,
-     "fuente_cuota": "Betsson, según Sportytrader (16 de diciembre)",
-     "minima": 1.91,
-     "confianza": 54,
-     "porque": [
-      {
-       "t": "No ha perdido en sus cinco partidos de Conference: tres victorias y dos empates.",
-       "u": "https://www.mightytips.com/football-predictions/panathinaikos-vs-brighton-prediction-17-12-2026/"
-      },
-      {
-       "t": "Ha dejado la portería a cero en cuatro de esos cinco.",
-       "u": "https://gainblers.com/ca/bets/football/europe/conference-league/panathinaikos-brighton/"
-      }
-     ],
-     "riesgo": "Según Mightytips, ni gana ni marca en sus tres últimas salidas. Le faltan Dunk, Mitoma y Ferguson. En bet365 pagaba 1,83.",
-     "calculo": "Media de 5 casas sin comisión y ajuste con el histórico.",
-     "estado": "fallada",
-     "marcador": "1-1",
-     "local": {
-      "color": "#0b7a3e",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#0057b8",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     }
-    },
-    {
-     "partido": "Craiova - Copenhague",
-     "competicion": "Conference League",
-     "hora": "21:00",
-     "apuesta": "Gana el Craiova",
-     "cuota": 2.48,
-     "fuente_cuota": "Betsson, según Sportytrader (16 de diciembre)",
-     "minima": 2.58,
-     "confianza": 40,
-     "porque": [
-      {
-       "t": "Tres victorias, un empate y una derrota en la fase de liga; la última, 3-0 en el campo del Kairat.",
-       "u": "https://www.mightytips.com/football-predictions/universitatea-craiova-vs-fc-copenhagen-prediction-17-12-2026/"
-      },
-      {
-       "t": "El Copenhague viene de empatar 1-1 con el Lugano.",
-       "u": "https://www.mightytips.com/football-predictions/universitatea-craiova-vs-fc-copenhagen-prediction-17-12-2026/"
-      }
-     ],
-     "riesgo": "Partido muy igualado. Al Craiova le falta Screciu, sancionado.",
-     "calculo": "Media de 4 casas sin comisión y ajuste con el histórico.",
-     "estado": "fallada",
-     "marcador": "0-3",
-     "local": {
-      "color": "#1d5fc4",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#ffffff",
-      "color2": "#1c3f94",
-      "dibujo": "lisa"
-     }
-    },
-    {
-     "partido": "Gante - Brann",
-     "competicion": "Conference League",
-     "hora": "21:00",
-     "apuesta": "Gana el Gante",
-     "cuota": 1.75,
-     "fuente_cuota": "bet365, según Mightytips (15 de diciembre)",
-     "minima": 1.81,
-     "confianza": 57,
-     "porque": [
-      {
-       "t": "No ha perdido en sus últimos 12 partidos en casa.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/gent-vs-brann-prediction-lineups-odds-2026-12-17/"
-      },
-      {
-       "t": "El Brann llega con varias bajas, entre ellas Tronstad y Kjartansson.",
-       "u": "https://www.mightytips.com/football-predictions/gent-vs-brann-prediction-17-12-2026/"
-      }
-     ],
-     "riesgo": "El Gante ha encajado gol en sus últimos cinco partidos y tiene cuatro lesionados.",
-     "calculo": "Media de 5 casas sin comisión y ajuste con el histórico.",
-     "estado": "acertada",
-     "marcador": "2-0",
-     "local": {
-      "color": "#0f4da2",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#d3122a",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     }
-    },
-    {
-     "partido": "Ajax - Getafe",
-     "competicion": "Conference League",
-     "hora": "21:00",
-     "apuesta": "Más de 2,5 goles",
-     "cuota": 1.55,
-     "fuente_cuota": "Coral, según The Football Faithful (16 de diciembre)",
-     "minima": 1.62,
-     "confianza": 63,
-     "porque": [
-      {
-       "t": "El Ajax hace 6,4 tiros a puerta de media en sus últimos 10 partidos y el Getafe concede 4,9.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/ajax-vs-getafe-prediction-lineups-odds-2026-12-17/"
-      },
-      {
-       "t": "El Ajax ha ganado sus siete últimos partidos en casa.",
-       "u": "https://www.mightytips.com/football-predictions/ajax-vs-getafe-prediction-17-12-2026/"
-      }
-     ],
-     "riesgo": "El Getafe no ha marcado en sus cinco últimas salidas, así que quizá tenga que ponerlos todos el Ajax. En bet365 pagaba 1,53.",
-     "calculo": "Media de 3 casas sin comisión y ajuste con el histórico.",
-     "estado": "acertada",
-     "marcador": "1-2",
-     "local": {
-      "color": "#ffffff",
-      "color2": "#d2122e",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#005999",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     }
-    },
-    {
-     "partido": "Atalanta - Mjällby",
-     "competicion": "Conference League",
-     "hora": "21:00",
-     "apuesta": "Gana el Atalanta",
-     "cuota": 1.2,
-     "fuente_cuota": "Betway, según Sportytrader (16 de diciembre)",
-     "minima": 1.23,
-     "confianza": 84,
-     "porque": [
-      {
-       "t": "El Mjällby no ha ganado ninguno de sus cinco últimos partidos.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/atalanta-vs-mjallby-prediction-lineups-odds-2026-12-17/"
-      },
-      {
-       "t": "El Atalanta tira 7,1 veces a puerta de media en sus últimos 10 partidos; el Mjällby, 3,1.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/atalanta-vs-mjallby-prediction-lineups-odds-2026-12-17/"
-      }
-     ],
-     "riesgo": "Posibles rotaciones. Le faltan Carnesecchi y Raspadori, y Kessié es duda. Cálculo hecho con una sola casa.",
-     "calculo": "Una sola casa sin comisión y ajuste con el histórico.",
-     "estado": "acertada",
-     "marcador": "4-0",
-     "local": {
-      "color": "#1b1b1b",
-      "color2": "#1e71b8",
-      "dibujo": "rayas"
-     },
-     "visitante": {
-      "color": "#ffd200",
-      "color2": "#15171a",
-      "dibujo": "lisa"
-     }
-    },
-    {
-     "partido": "Fleetwood - Everton",
-     "competicion": "Carabao Cup",
-     "hora": "21:00",
-     "apuesta": "Gana el Everton",
-     "cuota": 1.28,
-     "fuente_cuota": "bet365, según Mightytips (15 de diciembre)",
-     "minima": 1.33,
-     "confianza": 77,
-     "porque": [
-      {
-       "t": "El Everton eliminó al Newcastle en octavos con un 3-1.",
-       "u": "https://www.mightytips.com/football-predictions/fleetwood-vs-everton-prediction-17-12-2026/"
-      },
-      {
-       "t": "El Fleetwood juega en League Two, la cuarta categoría inglesa.",
-       "u": "https://scores24.live/en/soccer/m-14-12-2026-fleetwood-everton-prediction"
-      }
-     ],
-     "riesgo": "El Fleetwood ya eliminó al Arsenal en los penaltis y el Everton lleva cinco partidos de liga sin ganar. Si empatan en los 90 minutos, la apuesta falla.",
-     "calculo": "Media de 5 casas sin comisión y ajuste con el histórico.",
-     "estado": "acertada",
-     "marcador": "0-4",
-     "local": {
-      "color": "#d81e2c",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#003399",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     }
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-18",
-   "nota": "No se ha podido ver la cuota de Winamax: mira la mínima de cada una. Hoy ninguna compensa a la cuota encontrada. No hay tarjetas ni tiros porque no se han encontrado sus cuotas completas.",
-   "picks": [
-    {
-     "partido": "Lecce - Inter",
-     "competicion": "Serie A",
-     "hora": "20:45",
-     "apuesta": "Gana el Inter",
-     "cuota": 1.29,
-     "fuente_cuota": "BetMGM, según Sportsgambler",
-     "minima": 1.36,
-     "confianza": 75,
-     "porque": [
-      {
-       "t": "El Lecce ha perdido sus últimos cinco partidos en casa.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/lecce-vs-inter-milan-prediction-lineups-odds-2026-12-18/"
-      },
-      {
-       "t": "El Inter ha ganado los últimos cinco duelos de liga contra el Lecce.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/lecce-vs-inter-milan-prediction-lineups-odds-2026-12-18/"
-      },
-      {
-       "t": "Footballwhispers apunta a que el Lecce es el peor local de la Serie A.",
-       "u": "https://footballwhispers.com/blog/lecce-vs-inter-milan-prediction-18-12-2026/"
-      }
-     ],
-     "riesgo": "Bastoni, en duda. Cuota baja: un empate la tumba.",
-     "calculo": "Una casa sin comisión y ajuste con el histórico.",
-     "estado": "acertada",
-     "marcador": "1-5",
-     "local": {
-      "color": "#ffd700",
-      "color2": "#d71920",
-      "dibujo": "rayas"
-     },
-     "visitante": {
-      "color": "#0068a8",
-      "color2": "#000000",
-      "dibujo": "rayas"
-     }
-    },
-    {
-     "partido": "Frosinone - Lazio",
-     "competicion": "Serie A",
-     "hora": "18:30",
-     "apuesta": "Más de 2,5 goles",
-     "cuota": 1.36,
-     "fuente_cuota": "bet365, según Kickoff",
-     "minima": 1.41,
-     "confianza": 72,
-     "porque": [
-      {
-       "t": "BetMGM y bet365 dan el más de 2,5 por debajo de 1,40.",
-       "u": "https://www.kickoff.co.uk/italian-serie-a-predictions-stats-odds/frosinone-vs-lazio/"
-      },
-      {
-       "t": "El Frosinone tira 8,2 veces a puerta por partido y concede 6,4.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/frosinone-vs-lazio-prediction-lineups-odds-2026-12-18/"
-      },
-      {
-       "t": "Footballwhispers prevé un 2-2.",
-       "u": "https://footballwhispers.com/blog/frosinone-vs-lazio-prediction-18-12-2026/"
-      }
-     ],
-     "riesgo": "La Lazio, líder, encaja poco y tiene bajas en el centro del campo (Rovella).",
-     "calculo": "Media de 2 casas sin comisión y ajuste con el histórico.",
-     "estado": "acertada",
-     "marcador": "2-6",
-     "local": {
-      "color": "#ffd700",
-      "color2": "#1d4fa0",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#87ceeb",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     }
-    },
-    {
-     "partido": "Núremberg - Osnabrück",
-     "competicion": "2. Bundesliga",
-     "hora": "18:30",
-     "apuesta": "Gana el Núremberg",
-     "cuota": 1.73,
-     "fuente_cuota": "BetMGM, según Sportsgambler",
-     "minima": 1.82,
-     "confianza": 56,
-     "porque": [
-      {
-       "t": "El Núremberg no ha perdido en sus últimos seis duelos con el Osnabrück.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/nurnberg-vs-osnabruck-prediction-lineups-odds-2026-12-18/"
-      },
-      {
-       "t": "El Osnabrück no ha ganado ninguno de sus últimos seis partidos.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/nurnberg-vs-osnabruck-prediction-lineups-odds-2026-12-18/"
-      }
-     ],
-     "riesgo": "Segunda alemana, liga igualada; una sola casa.",
-     "calculo": "Una casa sin comisión y ajuste con el histórico.",
-     "estado": "fallada",
-     "marcador": "2-2"
-    },
-    {
-     "partido": "Frosinone - Lazio",
-     "competicion": "Serie A",
-     "hora": "18:30",
-     "apuesta": "Gana el Frosinone",
-     "cuota": 3.1,
-     "fuente_cuota": "bet365, según Kickoff",
-     "minima": 3.21,
-     "confianza": 32,
-     "porque": [
-      {
-       "t": "El Frosinone lleva siete partidos seguidos sin perder en casa.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/frosinone-vs-lazio-prediction-lineups-odds-2026-12-18/"
-      },
-      {
-       "t": "Saca 7,8 córners y tira 8,2 veces a puerta por partido.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/frosinone-vs-lazio-prediction-lineups-odds-2026-12-18/"
-      }
-     ],
-     "riesgo": "Nunca ha ganado a la Lazio en Serie A, y la Lazio lleva siete salidas sin perder.",
-     "calculo": "Media de 2 casas sin comisión y ajuste con el histórico.",
-     "estado": "fallada",
-     "marcador": "2-6",
-     "local": {
-      "color": "#ffd700",
-      "color2": "#1d4fa0",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#87ceeb",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     }
-    },
-    {
-     "partido": "Bayern - Werder",
-     "competicion": "Bundesliga",
-     "hora": "20:30",
-     "apuesta": "Bayern, menos de 7,5 córners",
-     "cuota": 1.877,
-     "fuente_cuota": "BetMGM, según Sportsgambler",
-     "minima": 1.95,
-     "confianza": 52,
-     "porque": [
-      {
-       "t": "El Bayern saca 6,7 córners por partido en sus últimos 10.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/bayern-munich-vs-werder-bremen-prediction-lineups-odds-2026-12-18/"
-      },
-      {
-       "t": "Bajas de Kane, Musiala y Kimmich en el Bayern.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/bayern-munich-vs-werder-bremen-prediction-lineups-odds-2026-12-18/"
-      }
-     ],
-     "riesgo": "El Bayern domina mucho en casa; si el Werder se encierra, los córners pueden dispararse.",
-     "calculo": "Córners del Bayern esperados: 7,1. Cuota 49 %, modelo 59 %.",
-     "estado": "fallada",
-     "marcador": "8 córners",
-     "local": {
-      "color": "#dc052d",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#1d9053",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     }
-    },
-    {
-     "partido": "Bayern - Werder",
-     "competicion": "Bundesliga",
-     "hora": "20:30",
-     "apuesta": "Werder, más de 2,5 córners",
-     "cuota": 1.877,
-     "fuente_cuota": "BetMGM, según Sportsgambler",
-     "minima": 1.95,
-     "confianza": 52,
-     "porque": [
-      {
-       "t": "El Werder saca 4,0 córners por partido en sus últimos 10.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/bayern-munich-vs-werder-bremen-prediction-lineups-odds-2026-12-18/"
-      },
-      {
-       "t": "El Bayern concede 3,6 córners por partido.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/bayern-munich-vs-werder-bremen-prediction-lineups-odds-2026-12-18/"
-      }
-     ],
-     "riesgo": "El Werder llega con dos derrotas seguidas y puede pasar el partido defendiendo.",
-     "calculo": "Córners del Werder esperados: 3,2. Cuota 49 %, modelo 59 %.",
-     "estado": "fallada",
-     "marcador": "1 córner",
-     "local": {
-      "color": "#dc052d",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#1d9053",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     }
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-19",
-   "nota": "No se ha podido ver la cuota de Winamax: mira la mínima de cada una. Hoy ninguna compensa a la cuota encontrada. No hay tarjetas ni tiros porque no se han encontrado sus cuotas completas.",
-   "picks": [
-    {
-     "partido": "Man City - Hull",
-     "competicion": "Premier League",
-     "hora": "16:00",
-     "apuesta": "Gana el Man City",
-     "cuota": 1.222,
-     "fuente_cuota": "Betfred, en su página de partidos",
-     "minima": 1.27,
-     "confianza": 81,
-     "porque": [
-      {
-       "t": "El Hull concede 6,3 tiros a puerta y 6,8 córners por partido en sus últimos 10 de liga.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/manchester-city-vs-hull-prediction-lineups-odds-2026-12-19/"
-      },
-      {
-       "t": "El Hull tiene muchas bajas: Targett, Morita, Stroud, Iroegbunam y Matazo, entre otros.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/manchester-city-vs-hull-prediction-lineups-odds-2026-12-19/"
-      }
-     ],
-     "riesgo": "Diferencia enorme sobre el papel, pero un empate a esta cuota se lleva todo; el City puede rotar.",
-     "calculo": "Media de 2 casas sin comisión y ajuste con el histórico: 80,5 %. Ventaja -1,6 %.",
-     "estado": "acertada",
-     "marcador": "2-1",
-     "local": {
-      "color": "#6cabdd",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     }
-    },
-    {
-     "partido": "Man City - Hull",
-     "competicion": "Premier League",
-     "hora": "16:00",
-     "apuesta": "Hull, más de 2,5 córners",
-     "cuota": 1.758,
-     "fuente_cuota": "BetMGM, según Sportsgambler",
-     "minima": 1.84,
-     "confianza": 56,
-     "porque": [
-      {
-       "t": "El Hull saca 4,7 córners por partido en sus últimos 10 de liga.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/manchester-city-vs-hull-prediction-lineups-odds-2026-12-19/"
-      },
-      {
-       "t": "El City concede 4,6 córners por partido en ese mismo tramo.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/manchester-city-vs-hull-prediction-lineups-odds-2026-12-19/"
-      }
-     ],
-     "riesgo": "Si el City tiene el balón casi todo el partido, el Hull puede atacar muy poco.",
-     "calculo": "Córners del Hull esperados: 3,4. Cuota 52 %, modelo 62 %.",
-     "estado": "acertada",
-     "marcador": "4 córners del Hull",
-     "local": {
-      "color": "#6cabdd",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     }
-    },
-    {
-     "partido": "Brentford - Newcastle",
-     "competicion": "Premier League",
-     "hora": "13:30",
-     "apuesta": "Menos de 10,5 córners",
-     "cuota": 1.719,
-     "fuente_cuota": "BetMGM, según Sportsgambler",
-     "minima": 1.78,
-     "confianza": 58,
-     "porque": [
-      {
-       "t": "El Brentford saca 4,0 córners por partido en sus últimos 10 de liga.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/brentford-vs-newcastle-prediction-lineups-odds-2026-12-19/"
-      },
-      {
-       "t": "El Newcastle concede solo 3,6 córners por partido en ese tramo.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/brentford-vs-newcastle-prediction-lineups-odds-2026-12-19/"
-      }
-     ],
-     "riesgo": "Un gol pronto obliga al otro a volcarse y puede disparar los córners.",
-     "calculo": "Córners esperados: 9,4. Cuota 54 %, modelo 65 %.",
-     "estado": "fallada",
-     "marcador": "11 córners",
-     "local": {
-      "color": "#e30613",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     },
-     "visitante": {
-      "color": "#000000",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     }
-    },
-    {
-     "partido": "Roma - Juventus",
-     "competicion": "Serie A",
-     "hora": "20:45",
-     "apuesta": "Juventus, menos de 4,5 córners",
-     "cuota": 1.709,
-     "fuente_cuota": "BetMGM, según Sportsgambler",
-     "minima": 1.8,
-     "confianza": 57,
-     "porque": [
-      {
-       "t": "La Roma concede 3,9 córners por partido en sus últimos 10.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/roma-vs-juventus-prediction-lineups-odds-2026-12-19/"
-      },
-      {
-       "t": "La Roma ha ganado 6 de sus 7 partidos en casa esta temporada.",
-       "u": "https://gainblers.com/it/scommesse/calcio/italia/serie-a/roma-juventus/"
-      }
-     ],
-     "riesgo": "La Juventus saca 7,2 córners de media en sus últimos 10, bastante por encima de la línea.",
-     "calculo": "Córners de la Juventus esperados: 4,1. Cuota 54 %, modelo 62 %.",
-     "estado": "acertada",
-     "marcador": "3 córners de la Juventus",
-     "local": {
-      "color": "#8e1f2f",
-      "color2": "#f0bc42",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#000000",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     }
-    },
-    {
-     "partido": "Liverpool - Tottenham",
-     "competicion": "Premier League",
-     "hora": "18:30",
-     "apuesta": "Gana el Liverpool",
-     "cuota": 1.9,
-     "fuente_cuota": "Betfred, en su página de partidos",
-     "minima": 1.93,
-     "confianza": 53,
-     "porque": [
-      {
-       "t": "El Liverpool saca 7,9 córners y 5,4 tiros a puerta por partido en sus últimos 10.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/liverpool-vs-tottenham-prediction-lineups-odds-2026-12-19/"
-      },
-      {
-       "t": "El Tottenham no tiene a Xavi Simons, Odobert ni Adarabioyo.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/liverpool-vs-tottenham-prediction-lineups-odds-2026-12-19/"
-      }
-     ],
-     "riesgo": "El Liverpool tampoco tiene a Gravenberch, Ekitike ni Bradley.",
-     "calculo": "Media de 2 casas sin comisión y ajuste con el histórico: 53,1 %. Ventaja 0,8 %.",
-     "estado": "acertada",
-     "marcador": "2-1",
-     "local": {
-      "color": "#c8102e",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#ffffff",
-      "color2": "#132257",
-      "dibujo": "lisa"
-     }
-    },
-    {
-     "partido": "Roma - Juventus",
-     "competicion": "Serie A",
-     "hora": "20:45",
-     "apuesta": "Gana la Roma",
-     "cuota": 1.95,
-     "fuente_cuota": "Betfred, en su página de partidos",
-     "minima": 2.01,
-     "confianza": 51,
-     "porque": [
-      {
-       "t": "La Roma ha ganado 6 de sus 7 partidos en casa esta temporada.",
-       "u": "https://gainblers.com/it/scommesse/calcio/italia/serie-a/roma-juventus/"
-      },
-      {
-       "t": "Bremer, de la Juventus, está sancionado.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/roma-vs-juventus-prediction-lineups-odds-2026-12-19/"
-      }
-     ],
-     "riesgo": "La Juventus no ha perdido en 9 de sus últimos 10 partidos contra la Roma, que tiene a Gasperini y Wesley sancionados.",
-     "calculo": "Media de 2 casas sin comisión y ajuste con el histórico: 50,8 %. Ventaja -0,9 %.",
-     "estado": "fallada",
-     "marcador": "0-3",
-     "local": {
-      "color": "#8e1f2f",
-      "color2": "#f0bc42",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#000000",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     }
-    },
-    {
-     "partido": "Brentford - Newcastle",
-     "competicion": "Premier League",
-     "hora": "13:30",
-     "apuesta": "Gana el Brentford",
-     "cuota": 1.95,
-     "fuente_cuota": "Betfred, en su página de partidos",
-     "minima": 2.01,
-     "confianza": 51,
-     "porque": [
-      {
-       "t": "Al Newcastle le faltan Murphy (sancionado), Jaouen y Livramento.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/brentford-vs-newcastle-prediction-lineups-odds-2026-12-19/"
-      },
-      {
-       "t": "El Newcastle solo hace 3,3 tiros a puerta por partido en sus últimos 10.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/brentford-vs-newcastle-prediction-lineups-odds-2026-12-19/"
-      }
-     ],
-     "riesgo": "El Brentford también tiene bajas: Collins, Henry, Hickey y Wilson.",
-     "calculo": "Media de 2 casas sin comisión y ajuste con el histórico: 50,8 %. Ventaja -0,9 %.",
-     "estado": "fallada",
-     "marcador": "1-4",
-     "local": {
-      "color": "#e30613",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     },
-     "visitante": {
-      "color": "#000000",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     }
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-20",
-   "nota": "No se ha podido ver la cuota de Winamax: mira la mínima de cada una. Hoy ninguna compensa a la cuota encontrada y no hay atrevidas que lleguen al mínimo. No hay córners porque los calculados quedan por debajo del mínimo, ni tarjetas ni tiros porque no se han encontrado sus cuotas completas.",
-   "picks": [
-    {
-     "partido": "Brighton - Ipswich",
-     "competicion": "Premier League",
-     "hora": "15:00",
-     "apuesta": "Gana el Brighton",
-     "cuota": 1.33,
-     "fuente_cuota": "Bwin, según el comparador Wincomparator",
-     "minima": 1.37,
-     "confianza": 75,
-     "porque": [
-      {
-       "t": "En sus últimos 10 partidos de liga en casa, el Brighton marca 2,3 goles y encaja 0,6 de media.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/brighton-vs-ipswich-prediction-lineups-odds-2026-12-20/"
-      },
-      {
-       "t": "El Ipswich encaja 2 goles por partido y recibe 5,1 tiros a puerta en sus últimos 10 de liga.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/brighton-vs-ipswich-prediction-lineups-odds-2026-12-20/"
-      },
-      {
-       "t": "Las 15 casas del comparador ponen al Brighton entre 1,26 y 1,33.",
-       "u": "https://www.wincomparator.com/es-es/pronosticos/brighton-ipswich-town-8558966/"
-      }
-     ],
-     "riesgo": "El Brighton tiene bajas importantes (Dunk, Mitoma, Ferguson); un empate se lleva la apuesta.",
-     "calculo": "Media de 15 casas sin comisión y ajuste con el histórico: 74,5 %. Ventaja -0,9 %.",
-     "estado": "acertada",
-     "marcador": "4-0",
-     "local": {
-      "color": "#0057b8",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     },
-     "visitante": {
-      "color": "#0044a9",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     }
-    },
-    {
-     "partido": "Deportivo - Real Madrid",
-     "competicion": "LaLiga",
-     "hora": "21:00",
-     "apuesta": "Gana el Real Madrid",
-     "cuota": 1.22,
-     "fuente_cuota": "BetMGM, en la previa de Sportsgambler",
-     "minima": 1.28,
-     "confianza": 80,
-     "porque": [
-      {
-       "t": "El Real Madrid lleva 8 victorias, 1 empate y 1 derrota en sus últimos 10 de liga, con 2,6 goles a favor y 0,6 en contra.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/deportivo-la-coruna-vs-real-madrid-prediction-lineups-odds-2026-12-20/"
-      },
-      {
-       "t": "El Deportivo encaja 1,7 goles por partido en sus últimos 10 de liga.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/deportivo-la-coruna-vs-real-madrid-prediction-lineups-odds-2026-12-20/"
-      }
-     ],
-     "riesgo": "Riazor aprieta y el Madrid tiene bajas (Huijsen, Asencio); a esta cuota cualquier empate se lo lleva todo.",
-     "calculo": "Una casa sin comisión y ajuste con el histórico: 80,3 %. Ventaja -2,1 %.",
-     "estado": "acertada",
-     "marcador": "0-3",
-     "local": {
-      "color": "#1a52a8",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     },
-     "visitante": {
-      "color": "#ffffff",
-      "color2": "#1c2c5b",
-      "dibujo": "lisa"
-     }
-    },
-    {
-     "partido": "Rayo - Málaga",
-     "competicion": "LaLiga",
-     "hora": "14:00",
-     "apuesta": "Gana el Rayo",
-     "cuota": 1.55,
-     "fuente_cuota": "William Hill, según Betbrothers",
-     "minima": 1.61,
-     "confianza": 64,
-     "porque": [
-      {
-       "t": "Fuera de casa, el Málaga marca 0,7 goles y encaja 1,9 de media en sus últimos 10 de liga.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/rayo-vallecano-vs-malaga-prediction-lineups-odds-2026-12-20/"
-      },
-      {
-       "t": "El Málaga ha encajado 40 goles y solo ha marcado 13 esta temporada.",
-       "u": "https://betbrothers.es/pronosticos-deportivos/rayo-vallecano-malaga-laliga-20-12-2026/"
-      },
-      {
-       "t": "Las 12 casas consultadas pagan la victoria del Rayo entre 1,50 y 1,60.",
-       "u": "https://betbrothers.es/pronosticos-deportivos/rayo-vallecano-malaga-laliga-20-12-2026/"
-      }
-     ],
-     "riesgo": "En casa el Rayo va 4-1-3 y tiene bajas (Pedro Díaz, Lejeune, Batalla).",
-     "calculo": "Media de 12 casas sin comisión y ajuste con el histórico: 63,6 %. Ventaja -1,4 %.",
-     "estado": "acertada",
-     "marcador": "3-2",
-     "local": {
-      "color": "#ffffff",
-      "color2": "#e2001a",
-      "dibujo": "banda"
-     },
-     "visitante": {
-      "color": "#4fa3dc",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     }
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-21",
-   "nota": "No se ha podido ver la cuota de Winamax: mira la mínima. Hoy solo hay una apuesta: el lunes hay muy pocos partidos de liga y no se han encontrado cuotas completas de córners, tiros ni tarjetas. El Rio Ave - Benfica queda fuera porque el Benfica paga menos de 1,20 y no hay cuotas completas de goles.",
-   "picks": [
-    {
-     "partido": "Athletic - Betis",
-     "competicion": "LaLiga",
-     "hora": "21:00",
-     "apuesta": "Gana el Athletic",
-     "cuota": 2.02,
-     "fuente_cuota": "1xBet, según el comparador Wincomparator",
-     "minima": 2.01,
-     "confianza": 51,
-     "porque": [
-      {
-       "t": "Las 16 casas del comparador ponen al Athletic entre 1,83 y 2,02; la mayoría, en torno a 1,94.",
-       "u": "https://www.wincomparator.com/predictions/athletic-bilbao-betis-8586575/"
-      },
-      {
-       "t": "El Betis llega con cinco bajas: Ceballos, Lo Celso, Fornals, Antony y Diego Gómez.",
-       "u": "https://oddspedia.com/football/athletic-bilbao-real-betis-74961"
-      }
-     ],
-     "riesgo": "El propio modelo del comparador da ventaja al Betis y el empate se lleva la apuesta; en casi todas las casas la cuota (unos 1,94) queda por debajo de la mínima.",
-     "calculo": "Media de 16 casas sin comisión y ajuste con el histórico: 50,8 %. Ventaja +2,5 % a 2,02; a 1,94, -1,5 %.",
-     "estado": "acertada",
-     "marcador": "2-1",
-     "local": {
-      "color": "#d71920",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     },
-     "visitante": {
-      "color": "#00954c",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     }
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-22",
-   "nota": "No se ha podido ver la cuota de Winamax: mira la mínima de cada una. Hoy ninguna compensa a la cuota encontrada. Martes con pocos partidos (Liga Portugal y League One). No hay córners, tarjetas ni tiros porque no se han encontrado sus cuotas completas, y el Braga - Viseu queda fuera porque sus cuotas quedan demasiado por debajo de la mínima.",
-   "picks": [
-    {
-     "partido": "Sporting - Estoril",
-     "competicion": "Liga Portugal",
-     "hora": "21:45",
-     "apuesta": "Gana el Sporting",
-     "cuota": 1.2,
-     "fuente_cuota": "Bwin, según el comparador Wincomparator",
-     "minima": 1.24,
-     "confianza": 82,
-     "porque": [
-      {
-       "t": "El Sporting ha ganado los 8 últimos duelos con el Estoril; el último, 3-0 en febrero.",
-       "u": "https://footballpredictions.ai/football-predictions/sporting-cp-vs-estoril-predictions-tips-22-dec-2026/"
-      },
-      {
-       "t": "El Estoril es último con 6 puntos y ha perdido sus 6 partidos de liga fuera de casa.",
-       "u": "https://www.kickoff.co.uk/portuguese-primeira-liga-predictions-stats-odds/sporting-lisbon-vs-estoril/"
-      }
-     ],
-     "riesgo": "Cuota muy baja: un empate o un mal día se lleva la apuesta. La mayoría de casas pagan entre 1,15 y 1,18, por debajo de la mínima; Ioannidis aparece como baja.",
-     "calculo": "Media de 13 casas sin comisión y ajuste con el histórico: 82,4 %. A 1,20 hace falta 83,3 %; ventaja -1,1 %.",
-     "estado": "acertada",
-     "marcador": "3-1",
-     "local": {
-      "color": "#00845c",
-      "color2": "#ffffff",
-      "dibujo": "franjas"
-     }
-    },
-    {
-     "partido": "Mansfield - Leyton Orient",
-     "competicion": "League One",
-     "hora": "20:45",
-     "apuesta": "Gana el Mansfield",
-     "cuota": 2.03,
-     "fuente_cuota": "1xBet, según el comparador Wincomparator",
-     "minima": 2.14,
-     "confianza": 48,
-     "porque": [
-      {
-       "t": "Las casas del comparador ponen al Mansfield entre 1,95 y 2,03 y al Orient entre 3,28 y 3,45.",
-       "u": "https://www.wincomparator.com/predictions/mansfield-town-leyton-orient-9185292/"
-      },
-      {
-       "t": "El Mansfield es 19.º con 21 puntos (23 goles a favor, 25 en contra); el Orient, 11.º con 26 (27 y 19).",
-       "u": "https://www.futbol24.com/pt/apostas-palpites/previa/22-12-2026-mansfield-town-leyton-orient-dica/"
-      }
-     ],
-     "riesgo": "El Orient va mejor en la tabla y en goles, y el empate también hace perder. A esta cuota no compensa: hace falta 2,14 o más.",
-     "calculo": "Media de 8 casas sin comisión y ajuste con el histórico: 47,8 %. A 2,03 hace falta 49,3 %; ventaja -2,9 %.",
-     "estado": "fallada",
-     "marcador": "1-1",
-     "local": {
-      "color": "#f2a900",
-      "color2": "#1d3c87",
-      "dibujo": "lisa"
-     },
-     "visitante": {
-      "color": "#d3171e",
-      "color2": "#ffffff",
-      "dibujo": "lisa"
-     }
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-23",
-   "nota": "No se ha podido ver la cuota de Winamax: mira la mínima de cada una. Hoy ninguna compensa a la cuota encontrada. 23 de diciembre con muy pocos partidos de ligas conocidas: solo hay dos atrevidas del Olympiacos - AEK. Sus córners quedan muy por debajo de la mínima, no se han encontrado cuotas de tarjetas ni de tiros, y de los partidos de Escocia y de la Copa griega no hay cuotas que lleguen al mínimo ni cuotas completas de una casa identificada.",
-   "picks": [
-    {
-     "partido": "Olympiacos - AEK",
-     "competicion": "Super League Grecia",
-     "hora": "19:00",
-     "apuesta": "Gana el Olympiacos",
-     "cuota": 1.92,
-     "fuente_cuota": "Paripesa, según MightyTips",
-     "minima": 1.97,
-     "confianza": 52,
-     "porque": [
-      {
-       "t": "Olympiacos es 2.º con 35 puntos y AEK 3.º con 33, tras 14 jornadas.",
-       "u": "https://www.wincomparator.com/predictions/olympiacos-aek-athens-9136936/"
-      },
-      {
-       "t": "En casa, el Olympiacos marca 2,33 goles por partido y encaja 0,67.",
-       "u": "https://gainblers.com/ca/bets/football/greece/superleague/olympiakos-aek/"
-      },
-      {
-       "t": "Las casas lo pagan entre 1,80 y 1,92.",
-       "u": "https://www.mightytips.com/football-predictions/olympiacos-vs-aek-athens-prediction-23-12-2026/"
-      }
-     ],
-     "riesgo": "Derbi igualado: AEK solo ha perdido un partido de liga. El Olympiacos no tiene a su goleador El Kaabi, ni a Chiquinho ni a Puerta. A esta cuota no compensa: hace falta 1,97 o más.",
-     "calculo": "Media de 24 casas sin comisión y ajuste con el histórico: 52,0 %. A 1,92 hace falta 52,1 %; ventaja -0,2 %.",
-     "estado": "pendiente",
-     "marcador": "",
-     "local": {
-      "color": "#d71920",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     },
-     "visitante": {
-      "color": "#ffd200",
-      "color2": "#000000",
-      "dibujo": "lisa"
-     }
-    },
-    {
-     "partido": "Olympiacos - AEK",
-     "competicion": "Super League Grecia",
-     "hora": "19:00",
-     "apuesta": "Menos de 2,5 goles",
-     "cuota": 1.97,
-     "fuente_cuota": "Paripesa, según MightyTips",
-     "minima": 2.07,
-     "confianza": 49,
-     "porque": [
-      {
-       "t": "Los dos han encajado solo 8 goles en 14 jornadas (0,57 por partido).",
-       "u": "https://www.apwin.com/predictions/olympiakos-piraeus-vs-aek-athens-prediction-super-league-23-12-2026/"
-      },
-      {
-       "t": "Olympiacos llega sin El Kaabi, Yazici, Chiquinho ni Puerta; AEK, sin Arriaga ni Zubkov.",
-       "u": "https://www.sportsgambler.com/betting-tips/football/olympiacos-vs-aek-prediction-lineups-odds-2026-12-23/"
-      }
-     ],
-     "riesgo": "Los dos marcan más de 2 goles por partido en liga y AEK tiene a Jović (17 goles). A esta cuota no compensa: hace falta 2,07 o más.",
-     "calculo": "Media de 22 casas sin comisión y ajuste con el histórico: 49,4 %. A 1,97 hace falta 50,8 %; ventaja -2,7 %.",
-     "estado": "pendiente",
-     "marcador": "",
-     "local": {
-      "color": "#d71920",
-      "color2": "#ffffff",
-      "dibujo": "rayas"
-     },
-     "visitante": {
-      "color": "#ffd200",
-      "color2": "#000000",
-      "dibujo": "lisa"
-     }
-    }
-   ]
-  }
- ]
+  ]
 }

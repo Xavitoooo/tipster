@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T09:46:00+01:00",
+  "actualizado": "2026-12-25T09:46:00+01:00",
   "dias": [
     {
       "fecha": "2026-12-16",
@@ -1237,6 +1237,11 @@
     {
       "fecha": "2026-12-24",
       "nota": "Nochebuena sin partidos de fútbol de ligas conocidas: hoy no hay apuestas. Vuelven el sábado 26 con el Boxing Day.",
+      "picks": []
+    },
+    {
+      "fecha": "2026-12-25",
+      "nota": "Navidad sin partidos de fútbol de ligas conocidas: las grandes ligas europeas, la turca y la griega están en pausa. Hoy no hay apuestas. Vuelven el sábado 26 con el Boxing Day.",
       "picks": []
     }
   ]

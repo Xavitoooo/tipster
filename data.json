@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T09:46:00+01:00",
+  "actualizado": "2026-12-26T09:45:00+01:00",
   "dias": [
     {
       "fecha": "2026-12-16",
@@ -1243,6 +1243,250 @@
       "fecha": "2026-12-25",
       "nota": "Navidad sin partidos de fútbol de ligas conocidas: las grandes ligas europeas, la turca y la griega están en pausa. Hoy no hay apuestas. Vuelven el sábado 26 con el Boxing Day.",
       "picks": []
+    },
+    {
+      "fecha": "2026-12-26",
+      "nota": "No se ha podido ver la cuota de Winamax: las cuotas son de BetMGM publicadas el 24 y 25 de diciembre, así que mira la mínima de cada una. Hoy ninguna compensa a la cuota encontrada. No se han encontrado cuotas de tarjetas ni de tiros a puerta de equipo, y no hay atrevidas de cuota alta con ventaja suficiente.",
+      "picks": [
+        {
+          "partido": "Brujas - Charleroi",
+          "competicion": "Pro League Bélgica",
+          "hora": "13:30",
+          "apuesta": "Gana el Brujas",
+          "cuota": 1.3,
+          "fuente_cuota": "BetMGM, según SportsGambler (24-25 dic)",
+          "minima": 1.37,
+          "confianza": 75,
+          "porque": [
+            {
+              "t": "En sus 10 últimos partidos de liga, el Brujas marca 2,8 goles por partido y el Charleroi encaja 1,6.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/club-brugge-vs-charleroi-prediction-lineups-odds-2026-12-26/"
+            },
+            {
+              "t": "El Brujas saca 7,6 córners por partido y concede 4,0; el Charleroi, 4,2 a favor.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/club-brugge-vs-charleroi-prediction-lineups-odds-2026-12-26/"
+            }
+          ],
+          "riesgo": "El Brujas no tiene a Ordóñez ni a Gustaf Nilsson. El Charleroi también marca bastante (1,9 por partido). A esta cuota no compensa: hace falta 1,37 o más.",
+          "calculo": "Cuotas de 1 casa sin comisión y ajuste con el histórico: 74,6 %. A 1,30 hace falta 76,9 %; ventaja -3,0 %.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#0a4ea2",
+            "color2": "#000000",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#000000",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Ipswich - Brentford",
+          "competicion": "Premier League",
+          "hora": "16:00",
+          "apuesta": "Gana el Brentford",
+          "cuota": 1.66,
+          "fuente_cuota": "BetMGM, según SportsGambler (24-25 dic)",
+          "minima": 1.72,
+          "confianza": 59,
+          "porque": [
+            {
+              "t": "En sus 10 últimos partidos de liga, el Ipswich encaja 2,3 goles por partido y marca 0,9.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/ipswich-vs-brentford-prediction-lineups-odds-2026-12-26/"
+            },
+            {
+              "t": "El Brentford marca 1,7 goles por partido en ese tramo.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/ipswich-vs-brentford-prediction-lineups-odds-2026-12-26/"
+            }
+          ],
+          "riesgo": "El Brentford llega con muchas bajas (Kelleher sancionado; Collins, Hickey, Schuster, Henry y otros lesionados). A esta cuota no compensa: hace falta 1,72 o más.",
+          "calculo": "Cuotas de 1 casa sin comisión y ajuste con el histórico: 59,4 %. A 1,66 hace falta 60,2 %; ventaja -1,3 %.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#0044a9",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#e30613",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Sheffield Utd - Middlesbrough",
+          "competicion": "Championship",
+          "hora": "13:30",
+          "apuesta": "Middlesbrough menos de 5,5 córners",
+          "cuota": 1.7,
+          "fuente_cuota": "BetMGM, según SportsGambler (24-25 dic)",
+          "minima": 1.76,
+          "confianza": 58,
+          "porque": [
+            {
+              "t": "En sus 10 últimos partidos de liga, el Middlesbrough saca 4,8 córners por partido.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/sheffield-united-vs-middlesbrough-prediction-lineups-odds-2026-12-26/"
+            },
+            {
+              "t": "El Sheffield United concede 4,4 córners por partido en ese tramo.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/sheffield-united-vs-middlesbrough-prediction-lineups-odds-2026-12-26/"
+            }
+          ],
+          "riesgo": "El Middlesbrough es favorito y tiene más posesión, lo que suele traer más córners. A esta cuota no compensa: hace falta 1,76 o más.",
+          "calculo": "Córners esperados del Middlesbrough: 4,8. Cuota 53,8 %, modelo 65,4 %; mezcla 58,0 %. Ventaja -1,4 %.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#ee2737",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#e21a23",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Ipswich - Brentford",
+          "competicion": "Premier League",
+          "hora": "16:00",
+          "apuesta": "Ipswich menos de 4,5 córners",
+          "cuota": 1.79,
+          "fuente_cuota": "BetMGM, según SportsGambler (24-25 dic)",
+          "minima": 1.86,
+          "confianza": 55,
+          "porque": [
+            {
+              "t": "El Ipswich saca solo 3,3 córners por partido en sus 10 últimos de liga.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/ipswich-vs-brentford-prediction-lineups-odds-2026-12-26/"
+            },
+            {
+              "t": "El Brentford concede 5,7 córners por partido en ese tramo.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/ipswich-vs-brentford-prediction-lineups-odds-2026-12-26/"
+            }
+          ],
+          "riesgo": "Si el Ipswich va por detrás, atacará más y puede sumar córners. A esta cuota no compensa: hace falta 1,86 o más.",
+          "calculo": "Córners esperados del Ipswich: 4,1. Cuota 51,4 %, modelo 61,3 %; mezcla 55,0 %. Ventaja -1,6 %.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#0044a9",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#e30613",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Tottenham - Bournemouth",
+          "competicion": "Premier League",
+          "hora": "16:00",
+          "apuesta": "Menos de 10,5 córners",
+          "cuota": 1.84,
+          "fuente_cuota": "BetMGM, según SportsGambler (24-25 dic)",
+          "minima": 1.9,
+          "confianza": 54,
+          "porque": [
+            {
+              "t": "En sus 10 últimos de liga, el Tottenham saca 7,1 córners y concede 3,7 por partido.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/tottenham-vs-bournemouth-prediction-lineups-odds-2026-12-26/"
+            },
+            {
+              "t": "El Bournemouth saca 6,2 y concede 3,8 por partido en ese tramo.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/tottenham-vs-bournemouth-prediction-lineups-odds-2026-12-26/"
+            }
+          ],
+          "riesgo": "Los dos equipos atacan mucho por banda y el mercado lo da al 50 %. A esta cuota no compensa: hace falta 1,90 o más.",
+          "calculo": "Córners esperados: 9,8. Cuota 50,0 %, modelo 60,7 %; mezcla 53,8 %. Ventaja -1,0 %.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#ffffff",
+            "color2": "#132257",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#da291c",
+            "color2": "#000000",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Everton - Sunderland",
+          "competicion": "Premier League",
+          "hora": "16:00",
+          "apuesta": "Gana el Everton",
+          "cuota": 1.83,
+          "fuente_cuota": "BetMGM, según SportsGambler (24-25 dic)",
+          "minima": 1.9,
+          "confianza": 54,
+          "porque": [
+            {
+              "t": "En sus 10 últimos de liga, el Sunderland marca 0,8 goles y tira 2,3 veces a puerta por partido.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/everton-vs-sunderland-prediction-lineups-odds-2026-12-26/"
+            },
+            {
+              "t": "El Sunderland no tiene a Brobbey, Xhaka ni Talbi.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/everton-vs-sunderland-prediction-lineups-odds-2026-12-26/"
+            }
+          ],
+          "riesgo": "El Everton también marca poco (1,0 por partido) y no tiene a Garner (sancionado) ni a Nørgaard. A esta cuota no compensa: hace falta 1,90 o más.",
+          "calculo": "Cuotas de 1 casa sin comisión y ajuste con el histórico: 53,7 %. A 1,83 hace falta 54,6 %; ventaja -1,7 %.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#003399",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#eb172b",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Fulham - Brighton",
+          "competicion": "Premier League",
+          "hora": "16:00",
+          "apuesta": "Gana el Brighton",
+          "cuota": 1.85,
+          "fuente_cuota": "BetMGM, según SportsGambler (24-25 dic)",
+          "minima": 1.92,
+          "confianza": 53,
+          "porque": [
+            {
+              "t": "En sus 10 últimos de liga, el Brighton encaja 0,6 goles por partido y marca 1,4.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/fulham-vs-brighton-prediction-lineups-odds-2026-12-26/"
+            },
+            {
+              "t": "El Fulham marca 0,9 goles por partido en ese tramo.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/fulham-vs-brighton-prediction-lineups-odds-2026-12-26/"
+            }
+          ],
+          "riesgo": "El Brighton juega fuera y no tiene a Dunk, Mitoma ni Ferguson. A esta cuota no compensa: hace falta 1,92 o más.",
+          "calculo": "Cuotas de 1 casa sin comisión y ajuste con el histórico: 53,1 %. A 1,85 hace falta 54,1 %; ventaja -1,7 %.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#ffffff",
+            "color2": "#000000",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#0057b8",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          }
+        }
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T09:45:00+01:00",
+  "actualizado": "2026-12-27T09:50:00+01:00",
   "dias": [
     {
       "fecha": "2026-12-16",
@@ -1269,8 +1269,8 @@
           ],
           "riesgo": "El Brujas no tiene a Ordóñez ni a Gustaf Nilsson. El Charleroi también marca bastante (1,9 por partido). A esta cuota no compensa: hace falta 1,37 o más.",
           "calculo": "Cuotas de 1 casa sin comisión y ajuste con el histórico: 74,6 %. A 1,30 hace falta 76,9 %; ventaja -3,0 %.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "fallada",
+          "marcador": "2-2",
           "local": {
             "color": "#0a4ea2",
             "color2": "#000000",
@@ -1303,8 +1303,8 @@
           ],
           "riesgo": "El Brentford llega con muchas bajas (Kelleher sancionado; Collins, Hickey, Schuster, Henry y otros lesionados). A esta cuota no compensa: hace falta 1,72 o más.",
           "calculo": "Cuotas de 1 casa sin comisión y ajuste con el histórico: 59,4 %. A 1,66 hace falta 60,2 %; ventaja -1,3 %.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "fallada",
+          "marcador": "0-0",
           "local": {
             "color": "#0044a9",
             "color2": "#ffffff",
@@ -1405,8 +1405,8 @@
           ],
           "riesgo": "Los dos equipos atacan mucho por banda y el mercado lo da al 50 %. A esta cuota no compensa: hace falta 1,90 o más.",
           "calculo": "Córners esperados: 9,8. Cuota 50,0 %, modelo 60,7 %; mezcla 53,8 %. Ventaja -1,0 %.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "acertada",
+          "marcador": "9 córners",
           "local": {
             "color": "#ffffff",
             "color2": "#132257",
@@ -1439,8 +1439,8 @@
           ],
           "riesgo": "El Everton también marca poco (1,0 por partido) y no tiene a Garner (sancionado) ni a Nørgaard. A esta cuota no compensa: hace falta 1,90 o más.",
           "calculo": "Cuotas de 1 casa sin comisión y ajuste con el histórico: 53,7 %. A 1,83 hace falta 54,6 %; ventaja -1,7 %.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "fallada",
+          "marcador": "0-2",
           "local": {
             "color": "#003399",
             "color2": "#ffffff",
@@ -1473,8 +1473,8 @@
           ],
           "riesgo": "El Brighton juega fuera y no tiene a Dunk, Mitoma ni Ferguson. A esta cuota no compensa: hace falta 1,92 o más.",
           "calculo": "Cuotas de 1 casa sin comisión y ajuste con el histórico: 53,1 %. A 1,85 hace falta 54,1 %; ventaja -1,7 %.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "acertada",
+          "marcador": "0-4",
           "local": {
             "color": "#ffffff",
             "color2": "#000000",
@@ -1484,6 +1484,194 @@
             "color": "#0057b8",
             "color2": "#ffffff",
             "dibujo": "rayas"
+          }
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-27",
+      "nota": "No se ha podido ver la cuota de Winamax: las cuotas son de BetMGM publicadas el 25 y 26 de diciembre y, en el Gent, de un comparador sin casa indicada, así que mira la mínima de cada una. Hoy ninguna compensa a la cuota encontrada. No hay confiadas: la victoria del Arsenal (1,36) queda demasiado lejos de su mínima (1,45). No se han encontrado cuotas de tarjetas ni de tiros a puerta de equipo.",
+      "picks": [
+        {
+          "partido": "Coventry - Chelsea",
+          "competicion": "Premier League",
+          "hora": "15:00",
+          "apuesta": "Gana el Chelsea",
+          "cuota": 1.62,
+          "fuente_cuota": "BetMGM, según SportsGambler (25-26 dic)",
+          "minima": 1.67,
+          "confianza": 61,
+          "porque": [
+            {
+              "t": "El Chelsea saca 5,8 tiros a puerta por partido en sus 10 últimos de liga; el Coventry encaja 5,5.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/coventry-vs-chelsea-prediction-lineups-odds-2026-12-27/"
+            },
+            {
+              "t": "El Coventry concede 2,3 goles por partido en ese tramo.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/coventry-vs-chelsea-prediction-lineups-odds-2026-12-27/"
+            },
+            {
+              "t": "Partido de la Premier del domingo 27 a las 14:00 hora inglesa.",
+              "u": "https://www.footballwebpages.co.uk/20261227"
+            }
+          ],
+          "riesgo": "Bajas en el Chelsea (Colwill sancionado, Reece James y Hato lesionados). A esta cuota no compensa: hace falta 1,67 o más.",
+          "calculo": "Media sin comisión de BetMGM y ajuste con el histórico: 61,1 %. Ventaja -1,0 %.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#59cbe8",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#034694",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Crystal Palace - Arsenal",
+          "competicion": "Premier League",
+          "hora": "20:00",
+          "apuesta": "Arsenal más de 5,5 córners",
+          "cuota": 1.67,
+          "fuente_cuota": "BetMGM, según SportsGambler (25-26 dic)",
+          "minima": 1.71,
+          "confianza": 60,
+          "porque": [
+            {
+              "t": "El Crystal Palace concede 8,9 córners por partido en sus 10 últimos de liga.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/crystal-palace-vs-arsenal-prediction-lineups-odds-2026-12-27/"
+            },
+            {
+              "t": "El Arsenal saca 5,3 córners por partido en ese tramo.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/crystal-palace-vs-arsenal-prediction-lineups-odds-2026-12-27/"
+            },
+            {
+              "t": "El Arsenal es claro favorito: alrededor de 1,40 en la mayoría de casas.",
+              "u": "https://www.wincomparator.com/predictions/crystal-palace-arsenal-8558975/"
+            }
+          ],
+          "riesgo": "Sin Saka, su principal generador por banda. A esta cuota no compensa: hace falta 1,71 o más.",
+          "calculo": "Córners esperados del Arsenal: 7,4. Cuota 55,1 %, modelo 67,9 %; mezcla 59,7 %. Ventaja -0,2 %.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#1b458f",
+            "color2": "#c4122e",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#ef0107",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Gent - Antwerp",
+          "competicion": "Pro League Bélgica",
+          "hora": "18:30",
+          "apuesta": "Gana el Gent",
+          "cuota": 1.62,
+          "fuente_cuota": "Wincomparator, cuota general sin casa indicada (27 dic)",
+          "minima": 1.7,
+          "confianza": 60,
+          "porque": [
+            {
+              "t": "Las casas del comparador dan al Gent entre 1,53 y 1,65.",
+              "u": "https://www.wincomparator.com/predictions/gent-royal-antwerp-8577791/"
+            },
+            {
+              "t": "Partido de la jornada 16 de la Pro League el domingo 27.",
+              "u": "https://www.footballwebpages.co.uk/20261227"
+            }
+          ],
+          "riesgo": "No se ha podido ver de qué casa es la cuota. A esta cuota no compensa: hace falta 1,70 o más.",
+          "calculo": "Media sin comisión de 11 casas y ajuste con el histórico: 60,1 %. Ventaja -2,6 %.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#1c3f94",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#e30613",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Man United - Forest",
+          "competicion": "Premier League",
+          "hora": "17:30",
+          "apuesta": "Man United menos de 5,5 córners",
+          "cuota": 1.92,
+          "fuente_cuota": "BetMGM, según SportsGambler (25-26 dic)",
+          "minima": 2.0,
+          "confianza": 51,
+          "porque": [
+            {
+              "t": "El Nottingham Forest solo concede 4,2 córners por partido en sus 10 últimos de liga.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/manchester-united-vs-nottingham-forest-prediction-lineups-odds-2026-12-27/"
+            },
+            {
+              "t": "El Manchester United saca 5,6 córners por partido en ese tramo.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/manchester-united-vs-nottingham-forest-prediction-lineups-odds-2026-12-27/"
+            }
+          ],
+          "riesgo": "El United juega en casa y suele cargar el ataque. A esta cuota no compensa: hace falta 2,00 o más.",
+          "calculo": "Córners esperados del United: 5,3. Cuota 48,0 %, modelo 56,7 %; mezcla 51,0 %. Ventaja -2,0 %.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#da291c",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#dd0000",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Man United - Forest",
+          "competicion": "Premier League",
+          "hora": "17:30",
+          "apuesta": "Gana el Man United",
+          "cuota": 2.04,
+          "fuente_cuota": "BetMGM, según SportsGambler (25-26 dic)",
+          "minima": 2.15,
+          "confianza": 48,
+          "porque": [
+            {
+              "t": "Las casas del comparador pagan la victoria del United entre 1,97 y 2,10.",
+              "u": "https://www.wincomparator.com/predictions/manchester-united-nottingham-forest-8558980/"
+            },
+            {
+              "t": "El United saca 5,8 tiros a puerta por partido en sus 10 últimos de liga; el Forest, 3,7.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/manchester-united-vs-nottingham-forest-prediction-lineups-odds-2026-12-27/"
+            },
+            {
+              "t": "El Forest no tendrá a Chris Wood ni a Savona.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/manchester-united-vs-nottingham-forest-prediction-lineups-odds-2026-12-27/"
+            }
+          ],
+          "riesgo": "Bajas en el United (Mbeumo, Sesko, Yoro, Ugarte). A esta cuota no compensa: hace falta 2,15 o más.",
+          "calculo": "Media sin comisión de 13 casas y ajuste con el histórico: 47,5 %. Ventaja -3,0 %.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#da291c",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#dd0000",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
           }
         }
       ]

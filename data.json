@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T17:24:34+01:00",
+  "actualizado": "2026-12-28T19:34:13+01:00",
   "dias": [
     {
       "fecha": "2026-12-16",
@@ -1740,6 +1740,303 @@
           "calculo": "Media de 10 casas sin comisión y ajuste con el histórico: 46,6 %. La cuota pide un 46,5 %. Ventaja 0,1 %.",
           "estado": "pendiente",
           "marcador": ""
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-29",
+      "nota": "Avance de la noche anterior, con las cuotas de bet365 que publica SportScore; pueden cambiar y variar en bet365 España. De momento ninguna compensa: mira la mínima de cada una y la lista de cuotas que buscar.",
+      "picks": [
+        {
+          "partido": "Hull - Leeds",
+          "hora": "20:30",
+          "apuesta": "Gana el Leeds",
+          "cuota": 1.83,
+          "minima": 1.88,
+          "confianza": 54,
+          "porque": [
+            {
+              "t": "El Hull concede 6,2 tiros a puerta y 6,5 córners por partido en sus 10 últimos de liga",
+              "u": "https://www.sportsgambler.com/betting-tips/football/hull-vs-leeds-prediction-lineups-odds-2026-12-29/"
+            },
+            {
+              "t": "El Leeds remata más: 13,1 tiros por partido frente a 10,3",
+              "u": "https://www.toffeeweb.com/hull-city-v-leeds-united-betting-tips-premier-league-29-12-2026/"
+            },
+            {
+              "t": "bet365 pagaba 1,83 por el Leeds",
+              "u": "https://sportscore.com/football/match/leeds-united-vs-hull-city/23xmvkh6zjpyqg8/"
+            }
+          ],
+          "riesgo": "Van casi igualados en la tabla (27 puntos y 25) y el Hull empata mucho. Aaronson es baja en el Leeds. Se queda muy cerca, pero no compensa por debajo de 1,88.",
+          "calculo": "Media de 3 casas sin comisión y ajuste con el histórico. Ventaja -0,4 %.",
+          "local": {
+            "color": "#f5a12d",
+            "color2": "#111111",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#ffffff",
+            "color2": "#1d428a",
+            "dibujo": "lisa"
+          },
+          "competicion": "Premier League",
+          "fuente_cuota": "bet365, según SportScore (28 dic, 19:30)",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Everton - Man City",
+          "hora": "21:15",
+          "apuesta": "Gana el Man City",
+          "cuota": 1.62,
+          "minima": 1.68,
+          "confianza": 61,
+          "porque": [
+            {
+              "t": "El City es segundo con 34 puntos y ha ganado 10 de 17 partidos",
+              "u": "https://www.futbol24.com/betting-tips/preview/29-12-2026-everton-fc-manchester-city-betting-tip/"
+            },
+            {
+              "t": "Ha ganado 10 de los 13 últimos duelos de liga contra el Everton",
+              "u": "https://www.mightytips.com/football-predictions/everton-vs-manchester-city-prediction-29-12-2026/"
+            },
+            {
+              "t": "Otro modelo independiente le da un 56 %, algo menos que esta fórmula",
+              "u": "https://statz.ai/h2h/everton-vs-man-city/19722030/bets"
+            }
+          ],
+          "riesgo": "El último Everton - City acabó 3-3 y fuera de casa el City solo ha ganado 4 de 8. No compensa por debajo de 1,68.",
+          "calculo": "Media de 3 filas de cuotas sin comisión y ajuste con el histórico. Ventaja -1,6 %.",
+          "local": {
+            "color": "#003399",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#6cabdd",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "competicion": "Premier League",
+          "fuente_cuota": "bet365, según SportScore (28 dic, 19:30)",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Leeds + Man City",
+          "hora": "20:30",
+          "apuesta": "Combinada: ganan Leeds y Man City",
+          "cuota": 2.96,
+          "minima": 3.09,
+          "confianza": 33,
+          "patas": [
+            {
+              "partido": "Hull - Leeds",
+              "hora": "20:30",
+              "apuesta": "Gana el Leeds",
+              "cuota": 1.83,
+              "local": {
+                "color": "#f5a12d",
+                "color2": "#111111",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#ffffff",
+                "color2": "#1d428a",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Everton - Man City",
+              "hora": "21:15",
+              "apuesta": "Gana el Man City",
+              "cuota": 1.62,
+              "local": {
+                "color": "#003399",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#6cabdd",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Son partidos distintos, así que un resultado no depende del otro",
+              "u": "https://sportscore.com/football/match/leeds-united-vs-hull-city/23xmvkh6zjpyqg8/"
+            }
+          ],
+          "riesgo": "Falla si falla una de las dos: se pierde unas dos de cada tres veces. En una combinada la comisión de la casa se paga dos veces, por eso exige más cuota: 3,09.",
+          "calculo": "54,4 % x 60,7 % = 33,0 %. Ventaja -2,3 %.",
+          "competicion": "Premier League, 2 partidos",
+          "fuente_cuota": "bet365, multiplicando las dos cuotas de SportScore (28 dic, 19:30)",
+          "estado": "pendiente",
+          "marcador": ""
+        }
+      ],
+      "buscar": [
+        {
+          "partido": "Hull - Leeds",
+          "hora": "20:30",
+          "filas": [
+            {
+              "m": "Más de 1,5 goles",
+              "p": 71,
+              "min": 1.44
+            },
+            {
+              "m": "Menos de 3,5 goles",
+              "p": 77,
+              "min": 1.34
+            },
+            {
+              "m": "Marcan los dos",
+              "p": 48,
+              "min": 2.11
+            },
+            {
+              "m": "Leeds marca",
+              "p": 80,
+              "min": 1.28
+            },
+            {
+              "m": "Leeds, empate devuelve",
+              "p": 73,
+              "min": 1.4
+            },
+            {
+              "m": "Gana el Leeds y más de 1,5 goles",
+              "p": 41,
+              "min": 2.48
+            },
+            {
+              "m": "Hull más de 3,5 córners",
+              "p": 55,
+              "min": 1.87
+            },
+            {
+              "m": "Leeds menos de 5,5 córners",
+              "p": 53,
+              "min": 1.93
+            }
+          ]
+        },
+        {
+          "partido": "Tottenham - Brighton",
+          "hora": "20:30",
+          "filas": [
+            {
+              "m": "Más de 1,5 goles",
+              "p": 77,
+              "min": 1.32
+            },
+            {
+              "m": "Menos de 3,5 goles",
+              "p": 70,
+              "min": 1.47
+            },
+            {
+              "m": "Marcan los dos",
+              "p": 57,
+              "min": 1.78
+            },
+            {
+              "m": "Brighton o empate",
+              "p": 67,
+              "min": 1.52
+            },
+            {
+              "m": "Brighton marca",
+              "p": 77,
+              "min": 1.33
+            },
+            {
+              "m": "Tottenham más de 4,5 córners",
+              "p": 55,
+              "min": 1.86
+            },
+            {
+              "m": "Menos de 10,5 córners",
+              "p": 57,
+              "min": 1.8
+            }
+          ]
+        },
+        {
+          "partido": "Burnley - Lincoln",
+          "hora": "20:45",
+          "filas": [
+            {
+              "m": "Más de 1,5 goles",
+              "p": 74,
+              "min": 1.38
+            },
+            {
+              "m": "Menos de 3,5 goles",
+              "p": 73,
+              "min": 1.4
+            },
+            {
+              "m": "Marcan los dos",
+              "p": 54,
+              "min": 1.89
+            },
+            {
+              "m": "Burnley o empate",
+              "p": 71,
+              "min": 1.44
+            },
+            {
+              "m": "Burnley marca",
+              "p": 77,
+              "min": 1.33
+            }
+          ]
+        },
+        {
+          "partido": "Everton - Man City",
+          "hora": "21:15",
+          "filas": [
+            {
+              "m": "Más de 1,5 goles",
+              "p": 82,
+              "min": 1.25
+            },
+            {
+              "m": "Menos de 3,5 goles",
+              "p": 63,
+              "min": 1.64
+            },
+            {
+              "m": "Marcan los dos",
+              "p": 57,
+              "min": 1.81
+            },
+            {
+              "m": "Man City más de 1,5 goles",
+              "p": 61,
+              "min": 1.68
+            },
+            {
+              "m": "Gana el City y más de 1,5 goles",
+              "p": 52,
+              "min": 1.98
+            },
+            {
+              "m": "Everton más de 3,5 córners",
+              "p": 55,
+              "min": 1.85
+            },
+            {
+              "m": "Man City más de 5,5 córners",
+              "p": 53,
+              "min": 1.93
+            }
+          ]
         }
       ]
     }

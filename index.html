@@ -70,11 +70,17 @@ article{scroll-margin-top:84px}article.fl{animation:fl 1.2s var(--ez)}@keyframes
 <div class="hd"><div><h1 id="tit">Apuestas del día</h1><p id="sub">Cargando las apuestas…</p></div><div id="nx" hidden></div></div></div></header>
 <nav aria-label="Apartados"><div class="w"><a href="#confiadas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6zM9 12l2 2 4-4"/></svg>Confiadas</a><a href="#intermedias"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M8 20h8M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></svg>Intermedias</a><a href="#atrevidas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-3 2-4 0 2 1 3 2 3 1-3 0-6 2-10z"/></svg>Atrevidas</a><a href="#resultados"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8L4 8.500M4 4v4.500h4.500M12 8v4.500l3 2"/></svg>Historial</a></div></nav>
 <main id="main" tabindex="-1" class="w">
-<section class="hoy" id="hoy" hidden><h2>Hoy de un vistazo<span id="hn"></span></h2><ol id="hl"></ol></section>
+<section class="hoy" id="hoy" hidden><h2><b id="hq" style="font-weight:inherit">Hoy</b> de un vistazo<span id="hn"></span></h2><ol id="hl"></ol></section>
 <section class="view" id="v-confiadas"><div class="sec"><h2>Confiadas</h2><p>Cuotas de 1,20 a 1,40. Aciertan más a menudo, pero pagan poco.</p><p class="nota" hidden></p></div><div class="gr"></div></section>
 <section class="view" id="v-intermedias" hidden><div class="sec"><h2>Intermedias</h2><p>Cuotas de 1,50 a 1,80. Un punto medio entre acertar y cobrar.</p><p class="nota" hidden></p></div><div class="gr"></div></section>
 <section class="view" id="v-atrevidas" hidden><div class="sec"><h2>Atrevidas</h2><p>Cuotas por encima de 1,80. Pagan más y fallan mucho más.</p><p class="nota" hidden></p></div><div class="gr"></div></section>
+<section class="bq" id="bq" hidden><h2>Cuotas que buscar</h2><p>Otras apuestas de estos partidos. Si bet365 te paga esa cuota o más, compensa. Si paga menos, no.</p><div class="bqg" id="bql"></div></section>
 <style>
+.bq{margin-top:44px}.bq h2{font-size:30px}.bq>p{margin:6px 0 20px;max-width:64ch}.bqg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:22px;align-items:start}
+.bqg section{background:var(--card);border-radius:22px;box-shadow:var(--sh);padding:18px 22px 10px}.bqg h3{font-size:18px;font-weight:600;display:flex;justify-content:space-between;gap:12px}.bqg h3 span{color:var(--mut);font-weight:400;font-size:15px}
+.bqg ul{list-style:none;padding:0;margin:8px 0 0}.bqg li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}.bqg li small{display:block;color:var(--mut);font-size:14px}.bqg li b{font-size:19px;text-align:right}.bqg li b small{font-weight:400}
+.pt{list-style:none;padding:20px 22px 0;margin:0;display:grid;gap:12px}.pt li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;line-height:1.3}.pt .ks{margin:0;vertical-align:0}.pt small{display:block;color:var(--mut);font-size:14px}.pt b{font-weight:600}.pt+.bd{padding-top:0}
+</style><style>
 .ti{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:10px}.ti b{font-weight:600}
 #v-resultados h2{font-size:30px}
 .res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 48px;margin:8px 0 20px;align-items:center}.res p{color:var(--mut);max-width:60ch}#g{width:100%;height:170px;display:block}#g text{fill:var(--ink);font-size:15px;font-weight:600}
@@ -94,6 +100,8 @@ article{scroll-margin-top:84px}article.fl{animation:fl 1.2s var(--ez)}@keyframes
 <li><b>Cuotas sin comisión</b>Se juntan las cuotas de varias casas, se les quita su comisión y se hace la media.</li>
 <li><b>Ajuste con el histórico</b>En ganador y goles se corrige con lo que pasó en unos 46.000 partidos, de 2016 a 2023.</li>
 <li><b>Córners, tiros y tarjetas</b>Se calcula cuántos habrá según los dos equipos, la liga y quién es favorito. Pesa un 35 %, y la cuota un 65 %.</li>
+<li><b>Más mercados de gol</b>Del ganador y del más de 2,5 se deduce cuántos goles marcará cada equipo. De ahí salen el más de 1,5, si marcan los dos o los goles de un equipo.</li>
+<li><b>Combinadas</b>Se multiplican las probabilidades, solo con partidos distintos.</li>
 <li><b>Cuota mínima</b>La que deja al menos un 2 % de ventaja. Por debajo, no compensa.</li></ol>
 <p class="p">Al probarla con 21.690 partidos que no había visto, la fórmula no superó a las cuotas en ganador ni en goles. Por eso se apoya en ellas y solo busca precios más altos de lo normal. No garantiza ganar. <a href="https://github.com/Xavitoooo/tipster/tree/main/modelo">Ver la fórmula completa</a></p></div></section>
 </main>
@@ -128,17 +136,18 @@ const shirt=k=>{const n='k'+uid++,m={rayas:[30,45,60,75,90].map(x=>`<path d="M${
 return `<svg viewBox="0 0 120 120" aria-hidden="true"><clipPath id="${n}"><path d="${CU}"/></clipPath><g clip-path="url(#${n})"><path fill="${k.a}" d="M0 0h120v120H0z"/><g fill="${k.b}">${m}</g><path fill="#000" opacity=".13" d="M74 20Q84 60 72 120H120V0H77z"/><path fill="#000" opacity=".1" d="M30 46 24 62V30zM90 46l6 16V30z"/></g><path d="M43 9Q60 25 77 9" fill="none" stroke="${k.b}" stroke-width="5"/><path d="${CU}" fill="none" stroke="#000" stroke-opacity=".14" stroke-width="1.5"/></svg>`};
 const txt=s=>e(s).replace(/(\d) %/g,'$1&nbsp;%');
 const ico={acertada:'<path d="m5 10.5 3.5 3.5L15 7"/>',fallada:'<path d="m6 6 8 8M14 6l-8 8"/>',pendiente:'<path d="M10 5.5V10l3 2"/>',nula:'<path d="M6 10h8"/>'};
-const card=(p,i,n)=>{const [a,b]=eq(p);return `<article id="c${i}" style="--n:${n}"><div class="band" style="--a:${loc(p).a};--b:${vis(p).a}">${shirt(loc(p))}<p><b>${e(p.hora)}</b><span data-t="${i}">${e(when(p))}</span></p>${shirt(vis(p))}</div>
-<div class="bd"><div class="tm"><span>${e(a)}</span><span>${e(b)}</span></div><p class="cp">${e(p.competicion)}</p>
-<div class="pk"><h2>${e(p.apuesta)}</h2><p><span>Cuota</span><b>${f(p.cuota)}</b></p></div>
+const pata=q=>`<li><span class="ks">${shirt(loc(q))}${shirt(vis(q))}</span><span><b>${e(q.apuesta)}</b><small>${e(q.hora)}, ${e(q.partido)}</small></span><b>${f(q.cuota)}</b></li>`;
+const card=(p,i,n)=>{const [a,b]=eq(p);return `<article id="c${i}" style="--n:${n}">${p.patas?`<ul class="pt">${p.patas.map(pata).join('')}</ul><div class="bd">`:`<div class="band" style="--a:${loc(p).a};--b:${vis(p).a}">${shirt(loc(p))}<p><b>${e(p.hora)}</b><span data-t="${i}">${e(when(p))}</span></p>${shirt(vis(p))}</div>
+<div class="bd"><div class="tm"><span>${e(a)}</span><span>${e(b)}</span></div><p class="cp">${e(p.competicion)}</p>`}
+<div class="pk"><h2>${e(p.patas?'Combinada':p.apuesta)}</h2><p><span>Cuota</span><b>${f(p.cuota)}</b></p></div>
 <div class="bars"><p><span>Confianza</span><b>${f(p.confianza,0)}&nbsp;%</b></p><div class="t"><i class="c" style="transform:scaleX(${p.confianza/100})"></i></div><p><span id="l${i}"></span><b id="m${i}"></b></p><div class="t"><i id="s${i}"></i></div></div>
 
 <details class="why"${ancho.matches?' open':''}><summary>Por qué y riesgo</summary><div><h3>Por qué</h3><ul>${(p.porque||[]).map(x=>`<li>${txt(x.t)} <a href="${url(x.u)}">Ver fuente</a></li>`).join('')}</ul><h3>Riesgo</h3><p>${txt(p.riesgo)}</p><p class="fs">Cuota de ${e(p.fuente_cuota)}${p.calculo?'<br>'+txt(p.calculo):''}</p></div></details></div></article>`};
 const ancho=matchMedia('(min-width:761px)');
-const mer=p=>{const a=String(p.apuesta).toLowerCase();return /c[oó]rner/.test(a)?'Córners':/amarilla|tarjeta/.test(a)?'Tarjetas':/tiro|puerta/.test(a)?'Tiros a puerta':/gol/.test(a)?'Goles':/^gana|empate/.test(a)?'Ganador':'Otros'};
+const mer=p=>{const a=String(p.apuesta).toLowerCase();return p.patas?'Combinadas':/c[oó]rner/.test(a)?'Córners':/amarilla|tarjeta/.test(a)?'Tarjetas':/tiro|puerta/.test(a)?'Tiros a puerta':/gol|marca/.test(a)?'Goles':/^gana|empate/.test(a)?'Ganador':'Otros'};
 const TS=['confiadas','intermedias','atrevidas'],tier=p=>p.cuota<1.5?TS[0]:p.cuota<=1.8?TS[1]:TS[2];
-const next=()=>{const q=P.filter(p=>es(p)=='pendiente'&&ko(p)>Date.now()).sort((a,b)=>ko(a)-ko(b))[0],x=$('nx');x.hidden=!q;if(q)x.innerHTML=`<span class="ks">${shirt(loc(q))}${shirt(vis(q))}</span><p><small>Próximo partido, ${e(when(q)).toLowerCase()||e(q.hora)}</small><b>${e(q.partido)}</b></p>`};
-const show=()=>{const v=[...TS,'resultados'].find(x=>'#'+x==location.hash)||'confiadas';$('hoy').hidden=v=='resultados'||!P.length;document.querySelectorAll('.view').forEach(x=>x.hidden=x.id!='v-'+v);document.querySelectorAll('nav a').forEach(a=>a.hash=='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));return v};
+const next=()=>{const q=P.filter(p=>!p.patas&&es(p)=='pendiente'&&ko(p)>Date.now()).sort((a,b)=>ko(a)-ko(b))[0],x=$('nx');x.hidden=!q;if(q)x.innerHTML=`<span class="ks">${shirt(loc(q))}${shirt(vis(q))}</span><p><small>Próximo partido, ${e(when(q)).toLowerCase()||e(q.hora)}</small><b>${e(q.partido)}</b></p>`};
+const show=()=>{const v=[...TS,'resultados'].find(x=>'#'+x==location.hash)||'confiadas';$('hoy').hidden=v=='resultados'||!P.length;$('bq').hidden=v=='resultados'||!$('bql').children.length;document.querySelectorAll('.view').forEach(x=>x.hidden=x.id!='v-'+v);document.querySelectorAll('nav a').forEach(a=>a.hash=='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));return v};
 addEventListener('hashchange',()=>{show();const y=document.querySelector('header').offsetHeight;if(scrollY>y)scrollTo({top:y,behavior:'instant'})});show();
 const calc=i=>{const p=P[i],u=p.cuota,m=100/u;$('s'+i).style.transform=`scaleX(${Math.min(1,m/100)})`;$('l'+i).textContent=`Necesario a cuota ${f(u)}`;$('m'+i).textContent=f(m,0)+' %'};
 const graf=r=>{const g=$('g');if(r.length<2)return;g.removeAttribute('hidden');const draw=()=>{const W=g.clientWidth,H=170;if(!W)return;let s=0;const v=[0,...r.map(p=>s+=p.estado=='acertada'?p.cuota-1:-1)],lo=Math.min(...v),hi=Math.max(...v),y=n=>20+(hi-n)/((hi-lo)||1)*(H-40),x=i=>i/(v.length-1)*(W-70);
@@ -147,6 +156,7 @@ fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}
 off=(String(D.actualizado).match(/[+-]\d\d:\d\d$/)||['+01:00'])[0];
 const ds=[...D.dias].sort((a,b)=>b.fecha.localeCompare(a.fecha)),h=ds[0],n=h.picks.length,fd=dia(h.fecha,{weekday:'long',day:'numeric',month:'long'}).replace(',','');
 P=h.picks.map(p=>({...p,fecha:h.fecha,key:'tipster:'+h.fecha+p.partido+p.apuesta}));
+$('hq').textContent=h.fecha>hoy()?'Mañana':'Hoy';$('bql').innerHTML=(h.buscar||[]).map(q=>`<section><h3>${e(q.partido)}<span>${e(q.hora)}</span></h3><ul>${q.filas.map(x=>`<li><span>${e(x.m)}<small>Probabilidad ${f(x.p,0)}&nbsp;%</small></span><b><small>Desde</small>${f(x.min)}</b></li>`).join('')}</ul></section>`).join('');
 $('tit').textContent=fd[0].toUpperCase()+fd.slice(1);
 $('sub').textContent=(h.fecha<hoy()?'Las de hoy llegan hacia las 10:00. ':'')+(n?`${n} ${n==1?'apuesta':'apuestas'} de fútbol. `:'Sin apuestas. ')+'Actualizado a las '+new Date(D.actualizado).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Madrid'})+'.';
 document.querySelectorAll('.nota').forEach(x=>{x.textContent=h.nota||'';x.hidden=!h.nota||!n});
@@ -160,7 +170,7 @@ const all=ds.flatMap(d=>d.picks.map(p=>({...p,fecha:d.fecha}))),r=all.filter(p=>
 $('st').textContent=r.length?`${w.length} de ${r.length} acertadas, un ${f(100*w.length/r.length,0)} %. La confianza media era del ${f(r.reduce((a,p)=>a+p.confianza,0)/r.length,0)} %. Con 1 unidad en cada una que compensaba, el balance es de ${b>0?'+':''}${f(b)} unidades.`:`Aún no hay resultados${pe?', con '+pe+(pe>1?' apuestas pendientes':' apuesta pendiente'):''}. Los aciertos, los fallos y el balance aparecerán aquí al día siguiente.`;
 graf(rc);
 $('ti').innerHTML=TS.map(t=>{const q=r.filter(p=>tier(p)==t);return q.length?`<span>${t[0].toUpperCase()+t.slice(1)}: <b>${q.filter(p=>p.estado=='acertada').length} de ${q.length}</b></span>`:''}).join('');
-const fila=p=>`<tr data-e="${es(p)}">`+[dia(p.fecha,{day:'numeric',month:'short'}),`<span class="ks">${shirt(loc(p))}${shirt(vis(p))}</span>${e(p.partido)}`,e(p.apuesta),f(p.cuota),f(p.confianza,0)+'&nbsp;%',res(p)].map(v=>`<td>${v}</td>`).join('')+'</tr>';
+const fila=p=>`<tr data-e="${es(p)}">`+[dia(p.fecha,{day:'numeric',month:'short'}),(p.patas?'':`<span class="ks">${shirt(loc(p))}${shirt(vis(p))}</span>`)+e(p.partido),e(p.apuesta),f(p.cuota),f(p.confianza,0)+'&nbsp;%',res(p)].map(v=>`<td>${v}</td>`).join('')+'</tr>';
 $('his').innerHTML=ds.filter(d=>d.picks.length).map((d,k)=>{const q=d.picks,ac=q.filter(p=>p.estado=='acertada').length,rs=q.filter(p=>/^(acertada|fallada)$/.test(p.estado)).length,pd=q.filter(p=>es(p)=='pendiente').length,fe=dia(d.fecha,{weekday:'long',day:'numeric',month:'long'}).replace(',','');
 return `<details class="dg" style="--n:${k}"${k<2?' open':''}><summary><span><b>${fe[0].toUpperCase()+fe.slice(1)}</b><small>${rs?`${ac} de ${rs} acertadas`:''}${rs&&pd?' · ':''}${pd?`${pd} ${pd>1?'pendientes':'pendiente'}`:''}${!rs&&!pd?'Sin resultados':''}</small></span><span class="dots" aria-hidden="true">${q.map(p=>`<i class="${es(p)}"></i>`).join('')}</span></summary><table><thead><tr><th>Fecha</th><th>Partido</th><th>Apuesta</th><th>Cuota</th><th>Confianza</th><th>Resultado</th></tr></thead><tbody>${q.map(p=>fila({...p,fecha:d.fecha})).join('')}</tbody></table></details>`}).join('');
 const FI=[['todas','Todas'],['acertada','Acertadas'],['fallada','Falladas'],['pendiente','Pendientes']],cn=k=>k=='todas'?all.length:all.filter(p=>k=='pendiente'?/^(pendiente|nula)$/.test(es(p)):es(p)==k).length;

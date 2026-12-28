@@ -74,11 +74,11 @@ article{scroll-margin-top:84px}article.fl{animation:fl 1.2s var(--ez)}@keyframes
 <section class="view" id="v-confiadas"><div class="sec"><h2>Confiadas</h2><p>Cuotas de 1,20 a 1,40. Aciertan más a menudo, pero pagan poco.</p><p class="nota" hidden></p></div><div class="gr"></div></section>
 <section class="view" id="v-intermedias" hidden><div class="sec"><h2>Intermedias</h2><p>Cuotas de 1,50 a 1,80. Un punto medio entre acertar y cobrar.</p><p class="nota" hidden></p></div><div class="gr"></div></section>
 <section class="view" id="v-atrevidas" hidden><div class="sec"><h2>Atrevidas</h2><p>Cuotas por encima de 1,80. Pagan más y fallan mucho más.</p><p class="nota" hidden></p></div><div class="gr"></div></section>
-<section class="bq" id="bq" hidden><h2>Cuotas que buscar</h2><p>Otras apuestas de estos partidos. Si bet365 te paga esa cuota o más, compensa. Si paga menos, no.</p><div class="bqg" id="bql"></div></section>
+<section class="bq" id="bq" hidden><h2>Más apuestas de cada partido</h2><p>Con su probabilidad y el porqué. «Desde» es la cuota a partir de la que compensa.</p><div class="bqg" id="bql"></div></section>
 <style>
 .bq{margin-top:44px}.bq h2{font-size:30px}.bq>p{margin:6px 0 20px;max-width:64ch}.bqg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:22px;align-items:start}
 .bqg section{background:var(--card);border-radius:22px;box-shadow:var(--sh);padding:18px 22px 10px}.bqg h3{font-size:18px;font-weight:600;display:flex;justify-content:space-between;gap:12px}.bqg h3 span{color:var(--mut);font-weight:400;font-size:15px}
-.bqg ul{list-style:none;padding:0;margin:8px 0 0}.bqg li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}.bqg li small{display:block;color:var(--mut);font-size:14px}.bqg li b{font-size:19px;text-align:right}.bqg li b small{font-weight:400}
+.bqg ul{list-style:none;padding:0;margin:8px 0 0}.bqg li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}.bqg li small{display:block;color:var(--mut);font-size:14px}.bqg li b{font-size:19px;text-align:right}.bqg li p{grid-column:1/-1;font-size:15px;color:var(--mut);margin-top:2px}.bqg li p a{white-space:nowrap;font-size:14px}
 .pt{list-style:none;padding:20px 22px 0;margin:0;display:grid;gap:12px}.pt li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;line-height:1.3}.pt .ks{margin:0;vertical-align:0}.pt small{display:block;color:var(--mut);font-size:14px}.pt b{font-weight:600}.pt+.bd{padding-top:0}
 </style><style>
 .ti{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:10px}.ti b{font-weight:600}
@@ -156,7 +156,7 @@ fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}
 off=(String(D.actualizado).match(/[+-]\d\d:\d\d$/)||['+01:00'])[0];
 const ds=[...D.dias].sort((a,b)=>b.fecha.localeCompare(a.fecha)),h=ds[0],n=h.picks.length,fd=dia(h.fecha,{weekday:'long',day:'numeric',month:'long'}).replace(',','');
 P=h.picks.map(p=>({...p,fecha:h.fecha,key:'tipster:'+h.fecha+p.partido+p.apuesta}));
-$('hq').textContent=h.fecha>hoy()?'Mañana':'Hoy';$('bql').innerHTML=(h.buscar||[]).map(q=>`<section><h3>${e(q.partido)}<span>${e(q.hora)}</span></h3><ul>${q.filas.map(x=>`<li><span>${e(x.m)}<small>Probabilidad ${f(x.p,0)}&nbsp;%</small></span><b><small>Desde</small>${f(x.min)}</b></li>`).join('')}</ul></section>`).join('');
+$('hq').textContent=h.fecha>hoy()?'Mañana':'Hoy';$('bql').innerHTML=(h.buscar||[]).map(q=>`<section><h3>${e(q.partido)}<span>${e(q.hora)}</span></h3><ul>${q.filas.map(x=>`<li><span>${e(x.m)}<small>Desde ${f(x.min)}</small></span><b>${f(x.p,0)}&nbsp;%</b>${x.q?`<p>${txt(x.q)}${x.u?` <a href="${url(x.u)}">Ver fuente</a>`:''}</p>`:''}</li>`).join('')}</ul></section>`).join('');
 $('tit').textContent=fd[0].toUpperCase()+fd.slice(1);
 $('sub').textContent=(h.fecha<hoy()?'Las de hoy llegan hacia las 10:00. ':'')+(n?`${n} ${n==1?'apuesta':'apuestas'} de fútbol. `:'Sin apuestas. ')+'Actualizado a las '+new Date(D.actualizado).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Madrid'})+'.';
 document.querySelectorAll('.nota').forEach(x=>{x.textContent=h.nota||'';x.hidden=!h.nota||!n});

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T19:34:13+01:00",
+  "actualizado": "2026-12-28T21:33:22+01:00",
   "dias": [
     {
       "fecha": "2026-12-16",
@@ -1745,31 +1745,99 @@
     },
     {
       "fecha": "2026-12-29",
-      "nota": "Avance de la noche anterior, con las cuotas de bet365 que publica SportScore; pueden cambiar y variar en bet365 España. De momento ninguna compensa: mira la mínima de cada una y la lista de cuotas que buscar.",
+      "nota": "Avance de la noche anterior, con cuotas de bet365 sacadas de webs de comparación; pueden cambiar y variar en bet365 España. Son las que mejor argumento tienen, pero ninguna llega a su cuota mínima: a estas cuotas, la fórmula da ventaja a la casa. Las combinadas repiten equipos, así que un fallo puede tumbar varias.",
       "picks": [
         {
-          "partido": "Hull - Leeds",
-          "hora": "20:30",
-          "apuesta": "Gana el Leeds",
-          "cuota": 1.83,
-          "minima": 1.88,
-          "confianza": 54,
+          "partido": "Middlesbrough - Bolton",
+          "competicion": "Championship",
+          "hora": "20:45",
+          "apuesta": "Gana el Middlesbrough",
+          "cuota": 1.36,
+          "fuente_cuota": "bet365, según SportScore (28 dic, 21:30)",
+          "minima": 1.44,
+          "confianza": 71,
           "porque": [
             {
-              "t": "El Hull concede 6,2 tiros a puerta y 6,5 córners por partido en sus 10 últimos de liga",
-              "u": "https://www.sportsgambler.com/betting-tips/football/hull-vs-leeds-prediction-lineups-odds-2026-12-29/"
+              "t": "Es líder con 45 puntos y en casa no ha perdido: 8 victorias y 3 empates en 11 partidos",
+              "u": "https://www.squawka.com/en/news/championship-predictions-tips-29-12-2026/"
             },
             {
-              "t": "El Leeds remata más: 13,1 tiros por partido frente a 10,3",
-              "u": "https://www.toffeeweb.com/hull-city-v-leeds-united-betting-tips-premier-league-29-12-2026/"
-            },
-            {
-              "t": "bet365 pagaba 1,83 por el Leeds",
-              "u": "https://sportscore.com/football/match/leeds-united-vs-hull-city/23xmvkh6zjpyqg8/"
+              "t": "No ha perdido con el Bolton en los 10 últimos duelos",
+              "u": "https://gainblers.com/us/bets/football/england/league-championship/middlesbrough-bolton/"
             }
           ],
-          "riesgo": "Van casi igualados en la tabla (27 puntos y 25) y el Hull empata mucho. Aaronson es baja en el Leeds. Se queda muy cerca, pero no compensa por debajo de 1,88.",
-          "calculo": "Media de 3 casas sin comisión y ajuste con el histórico. Ventaja -0,4 %.",
+          "riesgo": "El Bolton llega bien: ha ganado 4 de los 5 últimos y marca mucho fuera. El Middlesbrough perdió su último partido.",
+          "calculo": "Media de 2 casas sin comisión y ajuste con el histórico. Ventaja -3,6 %.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#e11b22",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#ffffff",
+            "color2": "#263c7e",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "West Brom - Preston",
+          "competicion": "Championship",
+          "hora": "20:45",
+          "apuesta": "Gana el West Brom",
+          "cuota": 1.33,
+          "fuente_cuota": "bet365, según Gainblers (28 dic, 21:30)",
+          "minima": 1.43,
+          "confianza": 72,
+          "porque": [
+            {
+              "t": "El Preston es último, lleva 6 partidos sin ganar y suma 7 puntos en 11 salidas",
+              "u": "https://www.squawka.com/en/news/championship-predictions-tips-29-12-2026/"
+            },
+            {
+              "t": "El West Brom ha encajado solo 8 goles en 11 partidos en casa",
+              "u": "https://www.squawka.com/en/news/championship-predictions-tips-29-12-2026/"
+            }
+          ],
+          "riesgo": "El West Brom viene de empatar 0-0 en Lincoln, y si se atasca la cuota es muy baja para el riesgo. Solo hay cuotas de una casa.",
+          "calculo": "Cuota de bet365 sin comisión y ajuste con el histórico. Ventaja -4,7 %.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#122f67",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#ffffff",
+            "color2": "#1b2a4d",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Hull - Leeds",
+          "competicion": "Premier League",
+          "hora": "20:30",
+          "apuesta": "Más de 1,5 goles",
+          "cuota": 1.36,
+          "fuente_cuota": "bet365, según Statz (27 dic)",
+          "minima": 1.44,
+          "confianza": 71,
+          "porque": [
+            {
+              "t": "El 74 % de los partidos de los dos equipos esta temporada ha tenido 2 goles o más",
+              "u": "https://oddspedia.com/football/leeds-hull-city-51830"
+            },
+            {
+              "t": "Los 5 últimos partidos de cada uno también",
+              "u": "https://gainblers.com/us/bets/football/england/premier-league/hull-leeds/"
+            }
+          ],
+          "riesgo": "Son dos equipos que encajan poco: 17 goles el Hull y 14 el Leeds en 17 partidos.",
+          "calculo": "Goles esperados: 0,9 del Hull y 1,6 del Leeds. Ventaja -3,3 %.",
+          "estado": "pendiente",
+          "marcador": "",
           "local": {
             "color": "#f5a12d",
             "color2": "#111111",
@@ -1779,35 +1847,31 @@
             "color": "#ffffff",
             "color2": "#1d428a",
             "dibujo": "lisa"
-          },
-          "competicion": "Premier League",
-          "fuente_cuota": "bet365, según SportScore (28 dic, 19:30)",
-          "estado": "pendiente",
-          "marcador": ""
+          }
         },
         {
           "partido": "Everton - Man City",
+          "competicion": "Premier League",
           "hora": "21:15",
           "apuesta": "Gana el Man City",
           "cuota": 1.62,
+          "fuente_cuota": "bet365, según SportScore (28 dic, 19:30)",
           "minima": 1.68,
           "confianza": 61,
           "porque": [
             {
-              "t": "El City es segundo con 34 puntos y ha ganado 10 de 17 partidos",
-              "u": "https://www.futbol24.com/betting-tips/preview/29-12-2026-everton-fc-manchester-city-betting-tip/"
+              "t": "Marca 2 goles por partido (34 en 17) y el Everton encaja casi 1,5",
+              "u": "https://thefootballfaithful.com/everton-vs-manchester-city-prediction-odds-29-12-2026/"
             },
             {
               "t": "Ha ganado 10 de los 13 últimos duelos de liga contra el Everton",
               "u": "https://www.mightytips.com/football-predictions/everton-vs-manchester-city-prediction-29-12-2026/"
-            },
-            {
-              "t": "Otro modelo independiente le da un 56 %, algo menos que esta fórmula",
-              "u": "https://statz.ai/h2h/everton-vs-man-city/19722030/bets"
             }
           ],
-          "riesgo": "El último Everton - City acabó 3-3 y fuera de casa el City solo ha ganado 4 de 8. No compensa por debajo de 1,68.",
+          "riesgo": "El último Everton - City acabó 3-3 y fuera de casa el City solo ha ganado 4 de 8.",
           "calculo": "Media de 3 filas de cuotas sin comisión y ajuste con el histórico. Ventaja -1,6 %.",
+          "estado": "pendiente",
+          "marcador": "",
           "local": {
             "color": "#003399",
             "color2": "#ffffff",
@@ -1817,17 +1881,147 @@
             "color": "#6cabdd",
             "color2": "#ffffff",
             "dibujo": "lisa"
-          },
-          "competicion": "Premier League",
-          "fuente_cuota": "bet365, según SportScore (28 dic, 19:30)",
+          }
+        },
+        {
+          "partido": "Port Vale - Bristol Rovers",
+          "competicion": "League Two",
+          "hora": "20:45",
+          "apuesta": "Gana el Port Vale",
+          "cuota": 1.76,
+          "fuente_cuota": "bet365, según Gainblers (28 dic, 21:30)",
+          "minima": 1.88,
+          "confianza": 54,
+          "porque": [
+            {
+              "t": "Ha ganado 4 de sus 5 últimos partidos",
+              "u": "https://gainblers.com/us/bets/football/england/league-two/portvale-bristolrovers/"
+            },
+            {
+              "t": "Venció 3-1 al Rotherham en casa el 19 de diciembre",
+              "u": "https://gainblers.com/us/bets/football/england/league-two/accrington-rotherham/"
+            }
+          ],
+          "riesgo": "Liga pequeña, con menos datos: la probabilidad es menos fiable. El Bristol Rovers estrena entrenador este mes.",
+          "calculo": "Media de 2 filas de cuotas sin comisión y ajuste con el histórico. Ventaja -4,2 %.",
           "estado": "pendiente",
-          "marcador": ""
+          "marcador": "",
+          "local": {
+            "color": "#ffffff",
+            "color2": "#111111",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#1d57a5",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Tottenham - Brighton",
+          "competicion": "Premier League",
+          "hora": "20:30",
+          "apuesta": "Menos de 10,5 córners",
+          "cuota": 1.7,
+          "fuente_cuota": "bet365, según SportScore (28 dic, 19:30)",
+          "minima": 1.8,
+          "confianza": 57,
+          "porque": [
+            {
+              "t": "La fórmula espera 9,7 córners entre los dos",
+              "u": "https://www.sportsgambler.com/betting-tips/football/tottenham-vs-brighton-prediction-lineups-odds-2026-12-29/"
+            },
+            {
+              "t": "Los partidos del Brighton rondan los 9,3 córners en sus 10 últimos de liga",
+              "u": "https://www.sportsgambler.com/betting-tips/football/tottenham-vs-brighton-prediction-lineups-odds-2026-12-29/"
+            }
+          ],
+          "riesgo": "El Tottenham es el equipo que más córners saca de la liga (6,9 por partido) y puede romper la apuesta él solo.",
+          "calculo": "Cuota 54 %, modelo 62 %; mezcla 57 %. Ventaja -3,2 %.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#ffffff",
+            "color2": "#132257",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#0057b8",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Hull - Leeds",
+          "competicion": "Premier League",
+          "hora": "20:30",
+          "apuesta": "Gana el Leeds",
+          "cuota": 1.83,
+          "fuente_cuota": "bet365, según SportScore (28 dic, 19:30)",
+          "minima": 1.88,
+          "confianza": 54,
+          "porque": [
+            {
+              "t": "El Hull concede 6,2 tiros a puerta y 6,5 córners por partido en sus 10 últimos de liga",
+              "u": "https://www.sportsgambler.com/betting-tips/football/hull-vs-leeds-prediction-lineups-odds-2026-12-29/"
+            },
+            {
+              "t": "El Leeds es el segundo que menos goles encaja: 14 en 17 partidos",
+              "u": "https://statz.ai/news/19722028-hull-vs-leeds-predictions-betting-tips"
+            }
+          ],
+          "riesgo": "Van casi igualados en la tabla (27 puntos y 25), el Hull ha empatado 7 de 17 y Aaronson es baja en el Leeds.",
+          "calculo": "Media de 3 casas sin comisión y ajuste con el histórico. Ventaja -0,4 %.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#f5a12d",
+            "color2": "#111111",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#ffffff",
+            "color2": "#1d428a",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "York - Fleetwood",
+          "competicion": "League Two",
+          "hora": "20:45",
+          "apuesta": "Gana el York",
+          "cuota": 1.96,
+          "fuente_cuota": "bet365, según Gainblers (28 dic, 21:30)",
+          "minima": 2.13,
+          "confianza": 48,
+          "porque": [
+            {
+              "t": "No ha perdido en casa: 7 victorias y 3 empates en 10 partidos",
+              "u": "https://www.squawka.com/en/news/previews/york-vs-fleetwood-predictions-betting-tips-29-12-26/"
+            }
+          ],
+          "riesgo": "El Fleetwood va un puesto por encima en la tabla. Liga pequeña y cuotas de una sola casa: la probabilidad es menos fiable.",
+          "calculo": "Cuota de bet365 sin comisión y ajuste con el histórico. Ventaja -5,7 %.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#d2232a",
+            "color2": "#1b2a4d",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#e2231a",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
         },
         {
           "partido": "Leeds + Man City",
+          "competicion": "2 partidos",
           "hora": "20:30",
-          "apuesta": "Combinada: ganan Leeds y Man City",
+          "apuesta": "Combinada: gana el Leeds y gana el City",
           "cuota": 2.96,
+          "fuente_cuota": "bet365, multiplicando las cuotas de cada apuesta",
           "minima": 3.09,
           "confianza": 33,
           "patas": [
@@ -1866,14 +2060,326 @@
           ],
           "porque": [
             {
-              "t": "Son partidos distintos, así que un resultado no depende del otro",
-              "u": "https://sportscore.com/football/match/leeds-united-vs-hull-city/23xmvkh6zjpyqg8/"
+              "t": "Leeds: el Hull le concede a sus rivales 6,2 tiros a puerta por partido",
+              "u": "https://www.sportsgambler.com/betting-tips/football/hull-vs-leeds-prediction-lineups-odds-2026-12-29/"
+            },
+            {
+              "t": "City: marca 2 goles por partido y el Everton encaja casi 1,5",
+              "u": "https://thefootballfaithful.com/everton-vs-manchester-city-prediction-odds-29-12-2026/"
             }
           ],
-          "riesgo": "Falla si falla una de las dos: se pierde unas dos de cada tres veces. En una combinada la comisión de la casa se paga dos veces, por eso exige más cuota: 3,09.",
+          "riesgo": "Falla si falla una sola. Acertaría unas 3 de cada 10 veces, y la comisión de la casa se paga en cada apuesta.",
           "calculo": "54,4 % x 60,7 % = 33,0 %. Ventaja -2,3 %.",
-          "competicion": "Premier League, 2 partidos",
-          "fuente_cuota": "bet365, multiplicando las dos cuotas de SportScore (28 dic, 19:30)",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Leeds + Middlesbrough",
+          "competicion": "2 partidos",
+          "hora": "20:30",
+          "apuesta": "Combinada: gana el Leeds y gana el Middlesbrough",
+          "cuota": 2.49,
+          "fuente_cuota": "bet365, multiplicando las cuotas de cada apuesta",
+          "minima": 2.65,
+          "confianza": 39,
+          "patas": [
+            {
+              "partido": "Hull - Leeds",
+              "hora": "20:30",
+              "apuesta": "Gana el Leeds",
+              "cuota": 1.83,
+              "local": {
+                "color": "#f5a12d",
+                "color2": "#111111",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#ffffff",
+                "color2": "#1d428a",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Middlesbrough - Bolton",
+              "hora": "20:45",
+              "apuesta": "Gana el Middlesbrough",
+              "cuota": 1.36,
+              "local": {
+                "color": "#e11b22",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#ffffff",
+                "color2": "#263c7e",
+                "dibujo": "lisa"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Leeds: el Hull le concede a sus rivales 6,2 tiros a puerta por partido",
+              "u": "https://www.sportsgambler.com/betting-tips/football/hull-vs-leeds-prediction-lineups-odds-2026-12-29/"
+            },
+            {
+              "t": "Middlesbrough: líder e invicto en casa",
+              "u": "https://www.squawka.com/en/news/championship-predictions-tips-29-12-2026/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola. Acertaría unas 4 de cada 10 veces, y la comisión de la casa se paga en cada apuesta.",
+          "calculo": "54,4 % x 70,9 % = 38,6 %. Ventaja -4,0 %.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Hull - Leeds + Man City",
+          "competicion": "2 partidos",
+          "hora": "20:30",
+          "apuesta": "Combinada: más de 1,5 goles en el Hull - Leeds y gana el City",
+          "cuota": 2.2,
+          "fuente_cuota": "bet365, multiplicando las cuotas de cada apuesta",
+          "minima": 2.37,
+          "confianza": 43,
+          "patas": [
+            {
+              "partido": "Hull - Leeds",
+              "hora": "20:30",
+              "apuesta": "Más de 1,5 goles",
+              "cuota": 1.36,
+              "local": {
+                "color": "#f5a12d",
+                "color2": "#111111",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#ffffff",
+                "color2": "#1d428a",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Everton - Man City",
+              "hora": "21:15",
+              "apuesta": "Gana el Man City",
+              "cuota": 1.62,
+              "local": {
+                "color": "#003399",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#6cabdd",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Hull - Leeds: el 74 % de sus partidos pasa de 1,5 goles",
+              "u": "https://oddspedia.com/football/leeds-hull-city-51830"
+            },
+            {
+              "t": "City: marca 2 goles por partido y el Everton encaja casi 1,5",
+              "u": "https://thefootballfaithful.com/everton-vs-manchester-city-prediction-odds-29-12-2026/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola. Acertaría unas 4 de cada 10 veces, y la comisión de la casa se paga en cada apuesta.",
+          "calculo": "71,1 % x 60,7 % = 43,2 %. Ventaja -5,1 %.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Leeds + Tottenham",
+          "competicion": "2 partidos",
+          "hora": "20:30",
+          "apuesta": "Combinada: gana el Leeds y menos de 10,5 córners en el Tottenham",
+          "cuota": 3.11,
+          "fuente_cuota": "bet365, multiplicando las cuotas de cada apuesta",
+          "minima": 3.29,
+          "confianza": 31,
+          "patas": [
+            {
+              "partido": "Hull - Leeds",
+              "hora": "20:30",
+              "apuesta": "Gana el Leeds",
+              "cuota": 1.83,
+              "local": {
+                "color": "#f5a12d",
+                "color2": "#111111",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#ffffff",
+                "color2": "#1d428a",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Tottenham - Brighton",
+              "hora": "20:30",
+              "apuesta": "Menos de 10,5 córners",
+              "cuota": 1.7,
+              "local": {
+                "color": "#ffffff",
+                "color2": "#132257",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#0057b8",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Leeds: el Hull le concede a sus rivales 6,2 tiros a puerta por partido",
+              "u": "https://www.sportsgambler.com/betting-tips/football/hull-vs-leeds-prediction-lineups-odds-2026-12-29/"
+            },
+            {
+              "t": "Tottenham - Brighton: la fórmula espera 9,7 córners",
+              "u": "https://www.sportsgambler.com/betting-tips/football/tottenham-vs-brighton-prediction-lineups-odds-2026-12-29/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola. Acertaría unas 3 de cada 10 veces, y la comisión de la casa se paga en cada apuesta.",
+          "calculo": "54,4 % x 57,0 % = 31,0 %. Ventaja -3,6 %.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Port Vale + Man City",
+          "competicion": "2 partidos",
+          "hora": "20:45",
+          "apuesta": "Combinada: gana el Port Vale y gana el City",
+          "cuota": 2.85,
+          "fuente_cuota": "bet365, multiplicando las cuotas de cada apuesta",
+          "minima": 3.09,
+          "confianza": 33,
+          "patas": [
+            {
+              "partido": "Port Vale - Bristol Rovers",
+              "hora": "20:45",
+              "apuesta": "Gana el Port Vale",
+              "cuota": 1.76,
+              "local": {
+                "color": "#ffffff",
+                "color2": "#111111",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#1d57a5",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Everton - Man City",
+              "hora": "21:15",
+              "apuesta": "Gana el Man City",
+              "cuota": 1.62,
+              "local": {
+                "color": "#003399",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#6cabdd",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Port Vale: 4 victorias en 5 partidos",
+              "u": "https://gainblers.com/us/bets/football/england/league-two/portvale-bristolrovers/"
+            },
+            {
+              "t": "City: marca 2 goles por partido y el Everton encaja casi 1,5",
+              "u": "https://thefootballfaithful.com/everton-vs-manchester-city-prediction-odds-29-12-2026/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola. Acertaría unas 3 de cada 10 veces, y la comisión de la casa se paga en cada apuesta.",
+          "calculo": "54,4 % x 60,7 % = 33,0 %. Ventaja -5,9 %.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Leeds + Middlesbrough + Man City",
+          "competicion": "3 partidos",
+          "hora": "20:30",
+          "apuesta": "Combinada: gana el Leeds, gana el Middlesbrough y gana el City",
+          "cuota": 4.03,
+          "fuente_cuota": "bet365, multiplicando las cuotas de cada apuesta",
+          "minima": 4.36,
+          "confianza": 23,
+          "patas": [
+            {
+              "partido": "Hull - Leeds",
+              "hora": "20:30",
+              "apuesta": "Gana el Leeds",
+              "cuota": 1.83,
+              "local": {
+                "color": "#f5a12d",
+                "color2": "#111111",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#ffffff",
+                "color2": "#1d428a",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Middlesbrough - Bolton",
+              "hora": "20:45",
+              "apuesta": "Gana el Middlesbrough",
+              "cuota": 1.36,
+              "local": {
+                "color": "#e11b22",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#ffffff",
+                "color2": "#263c7e",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Everton - Man City",
+              "hora": "21:15",
+              "apuesta": "Gana el Man City",
+              "cuota": 1.62,
+              "local": {
+                "color": "#003399",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#6cabdd",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Leeds: el Hull le concede a sus rivales 6,2 tiros a puerta por partido",
+              "u": "https://www.sportsgambler.com/betting-tips/football/hull-vs-leeds-prediction-lineups-odds-2026-12-29/"
+            },
+            {
+              "t": "Middlesbrough: líder e invicto en casa",
+              "u": "https://www.squawka.com/en/news/championship-predictions-tips-29-12-2026/"
+            },
+            {
+              "t": "City: marca 2 goles por partido y el Everton encaja casi 1,5",
+              "u": "https://thefootballfaithful.com/everton-vs-manchester-city-prediction-odds-29-12-2026/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola. Acertaría unas 2 de cada 10 veces, y la comisión de la casa se paga en cada apuesta.",
+          "calculo": "54,4 % x 70,9 % x 60,7 % = 23,4 %. Ventaja -5,7 %.",
           "estado": "pendiente",
           "marcador": ""
         }
@@ -1884,44 +2390,39 @@
           "hora": "20:30",
           "filas": [
             {
-              "m": "Más de 1,5 goles",
-              "p": 71,
-              "min": 1.44
+              "m": "Leeds marca",
+              "p": 80,
+              "min": 1.28,
+              "q": "Lleva 22 goles en 17 partidos y el Hull encaja uno por partido.",
+              "u": "https://oddspedia.com/football/leeds-hull-city-51830"
             },
             {
               "m": "Menos de 3,5 goles",
               "p": 77,
-              "min": 1.34
-            },
-            {
-              "m": "Marcan los dos",
-              "p": 48,
-              "min": 2.11
-            },
-            {
-              "m": "Leeds marca",
-              "p": 80,
-              "min": 1.28
+              "min": 1.34,
+              "q": "Solo el 26 % de los partidos del Hull y el 16 % de los del Leeds han pasado de 3 goles.",
+              "u": "https://oddspedia.com/football/leeds-hull-city-51830"
             },
             {
               "m": "Leeds, empate devuelve",
               "p": 73,
-              "min": 1.4
-            },
-            {
-              "m": "Gana el Leeds y más de 1,5 goles",
-              "p": 41,
-              "min": 2.48
+              "min": 1.4,
+              "q": "El Leeds ha perdido 4 de 17 partidos y es el segundo que menos encaja.",
+              "u": "https://statz.ai/news/19722028-hull-vs-leeds-predictions-betting-tips"
             },
             {
               "m": "Hull más de 3,5 córners",
               "p": 55,
-              "min": 1.87
+              "min": 1.87,
+              "q": "Saca 4,4 por partido y el Leeds concede 4,0, en sus 10 últimos.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/hull-vs-leeds-prediction-lineups-odds-2026-12-29/"
             },
             {
               "m": "Leeds menos de 5,5 córners",
               "p": 53,
-              "min": 1.93
+              "min": 1.93,
+              "q": "No llega a 6 córners en ninguna de sus 7 últimas salidas.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/hull-vs-leeds-prediction-lineups-odds-2026-12-29/"
             }
           ]
         },
@@ -1932,37 +2433,37 @@
             {
               "m": "Más de 1,5 goles",
               "p": 77,
-              "min": 1.32
-            },
-            {
-              "m": "Menos de 3,5 goles",
-              "p": 70,
-              "min": 1.47
-            },
-            {
-              "m": "Marcan los dos",
-              "p": 57,
-              "min": 1.78
-            },
-            {
-              "m": "Brighton o empate",
-              "p": 67,
-              "min": 1.52
+              "min": 1.32,
+              "q": "El Brighton es el que más marca de la liga (2,1 por partido) y el Tottenham marca 1,1. Otro modelo, el de Statz, le da un 74 %. En contra: los dos encajan poco.",
+              "u": "https://statz.ai/news/19722024-spurs-vs-brighton-predictions-betting-tips"
             },
             {
               "m": "Brighton marca",
               "p": 77,
-              "min": 1.33
+              "min": 1.33,
+              "q": "Es el máximo goleador de la liga. En contra: se quedó sin marcar en 4 de sus 8 salidas.",
+              "u": "https://gainblers.com/us/bets/football/england/premier-league/tottenham-brighton/"
+            },
+            {
+              "m": "Menos de 3,5 goles",
+              "p": 70,
+              "min": 1.47,
+              "q": "El Tottenham es el equipo con menos partidos de 3 goles o más: el 24 %.",
+              "u": "https://statz.ai/news/19722024-spurs-vs-brighton-predictions-betting-tips"
+            },
+            {
+              "m": "Brighton o empate",
+              "p": 67,
+              "min": 1.52,
+              "q": "Es tercero con 33 puntos y el Tottenham, undécimo con 23. Es el que menos goles encaja.",
+              "u": "https://statz.ai/news/19722024-spurs-vs-brighton-predictions-betting-tips"
             },
             {
               "m": "Tottenham más de 4,5 córners",
               "p": 55,
-              "min": 1.86
-            },
-            {
-              "m": "Menos de 10,5 córners",
-              "p": 57,
-              "min": 1.8
+              "min": 1.86,
+              "q": "Es el que más córners saca de la liga: 6,9 por partido, y 8 en casa.",
+              "u": "https://statz.ai/news/19722024-spurs-vs-brighton-predictions-betting-tips"
             }
           ]
         },
@@ -1973,27 +2474,30 @@
             {
               "m": "Más de 1,5 goles",
               "p": 74,
-              "min": 1.38
-            },
-            {
-              "m": "Menos de 3,5 goles",
-              "p": 73,
-              "min": 1.4
-            },
-            {
-              "m": "Marcan los dos",
-              "p": 54,
-              "min": 1.89
-            },
-            {
-              "m": "Burnley o empate",
-              "p": 71,
-              "min": 1.44
+              "min": 1.38,
+              "q": "El Burnley es el que más goles encaja de la liga, casi 2 por partido. Statz le da un 79 %.",
+              "u": "https://statz.ai/news/19728888-burnley-vs-lincoln-predictions-betting-tips"
             },
             {
               "m": "Burnley marca",
               "p": 77,
-              "min": 1.33
+              "min": 1.33,
+              "q": "Lleva 31 goles en 23 partidos y el Lincoln ha encajado 37.",
+              "u": "https://www.squawka.com/en/news/previews/burnley-vs-lincoln-predictions-betting-tips-29-12-26/"
+            },
+            {
+              "m": "Lincoln marca",
+              "p": 68,
+              "min": 1.5,
+              "q": "El Burnley ha encajado 45 goles en 23 partidos.",
+              "u": "https://statz.ai/news/19728888-burnley-vs-lincoln-predictions-betting-tips"
+            },
+            {
+              "m": "Marcan los dos",
+              "p": 54,
+              "min": 1.89,
+              "q": "Ha pasado en el 78 % de los partidos del Burnley, el que más de la liga.",
+              "u": "https://statz.ai/news/19728888-burnley-vs-lincoln-predictions-betting-tips"
             }
           ]
         },
@@ -2004,37 +2508,37 @@
             {
               "m": "Más de 1,5 goles",
               "p": 82,
-              "min": 1.25
-            },
-            {
-              "m": "Menos de 3,5 goles",
-              "p": 63,
-              "min": 1.64
-            },
-            {
-              "m": "Marcan los dos",
-              "p": 57,
-              "min": 1.81
+              "min": 1.25,
+              "q": "En los partidos del City se marcan 3,3 goles de media; en los del Everton, 2,5.",
+              "u": "https://thefootballfaithful.com/everton-vs-manchester-city-prediction-odds-29-12-2026/"
             },
             {
               "m": "Man City más de 1,5 goles",
               "p": 61,
-              "min": 1.68
+              "min": 1.68,
+              "q": "El City marca 2 por partido y el Everton encaja casi 1,5.",
+              "u": "https://thefootballfaithful.com/everton-vs-manchester-city-prediction-odds-29-12-2026/"
             },
             {
-              "m": "Gana el City y más de 1,5 goles",
-              "p": 52,
-              "min": 1.98
+              "m": "Marcan los dos",
+              "p": 57,
+              "min": 1.81,
+              "q": "Ha pasado en el 69 % de los partidos del City y el 56 % de los del Everton.",
+              "u": "https://thefootballfaithful.com/everton-vs-manchester-city-prediction-odds-29-12-2026/"
             },
             {
               "m": "Everton más de 3,5 córners",
               "p": 55,
-              "min": 1.85
+              "min": 1.85,
+              "q": "Saca 5,5 por partido y el City concede 4,8, en sus 10 últimos.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/everton-vs-manchester-city-prediction-lineups-odds-2026-12-29/"
             },
             {
               "m": "Man City más de 5,5 córners",
               "p": 53,
-              "min": 1.93
+              "min": 1.93,
+              "q": "Saca 6,4 por partido y el Everton concede 5,6, en sus 10 últimos.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/everton-vs-manchester-city-prediction-lineups-odds-2026-12-29/"
             }
           ]
         }

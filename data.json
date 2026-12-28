@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T10:05:00+01:00",
+  "actualizado": "2026-12-28T17:24:34+01:00",
   "dias": [
     {
       "fecha": "2026-12-16",
@@ -1555,8 +1555,8 @@
           ],
           "riesgo": "Sin Saka, su principal generador por banda. A esta cuota no compensa: hace falta 1,71 o más.",
           "calculo": "Córners esperados del Arsenal: 7,4. Cuota 55,1 %, modelo 67,9 %; mezcla 59,7 %. Ventaja -0,2 %.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "acertada",
+          "marcador": "9 córners",
           "local": {
             "color": "#1b458f",
             "color2": "#c4122e",
@@ -1623,8 +1623,8 @@
           ],
           "riesgo": "El United juega en casa y suele cargar el ataque. A esta cuota no compensa: hace falta 2,00 o más.",
           "calculo": "Córners esperados del United: 5,3. Cuota 48,0 %, modelo 56,7 %; mezcla 51,0 %. Ventaja -2,0 %.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "fallada",
+          "marcador": "7 córners",
           "local": {
             "color": "#da291c",
             "color2": "#ffffff",
@@ -1678,20 +1678,20 @@
     },
     {
       "fecha": "2026-12-28",
-      "nota": "No se ha podido ver la cuota de Winamax: la del Braga es de Betano (revisada hoy a las 9:00) y la del Gil Vicente, de DraftKings vía Oddspedia, así que mira la mínima de cada una. Lunes con poco fútbol de ligas conocidas: solo juega la liga portuguesa. Hoy ninguna compensa a la cuota encontrada. No hay confiadas ni se han encontrado cuotas de córners, tarjetas o tiros a puerta para estos partidos.",
+      "nota": "Las cuotas son de bet365, según SportScore, consultadas a las 17:20; pueden cambiar hasta el inicio y variar en bet365 España. Lunes con poco fútbol de ligas conocidas: solo juega la liga portuguesa. Ninguna llega a su mínima, y tampoco los goles ni los córners de estos dos partidos.",
       "picks": [
         {
           "partido": "Marítimo - Braga",
           "competicion": "Liga Portugal",
           "hora": "19:00",
           "apuesta": "Gana el Braga",
-          "cuota": 1.67,
-          "fuente_cuota": "Betano",
-          "minima": 1.72,
-          "confianza": 59,
+          "cuota": 1.6,
+          "fuente_cuota": "bet365, según SportScore (28 dic, 17:20)",
+          "minima": 1.69,
+          "confianza": 60,
           "porque": [
             {
-              "t": "Nueve casas dan al Braga entre 1,58 y 1,68; Pinnacle, 1,65",
+              "t": "Pinnacle, una de las casas de referencia, pagaba 1,65 por el Braga anoche; bet365 está por debajo",
               "u": "https://totalfootballanalysis.com/odds/match/maritimo-vs-sc-braga-1575586"
             },
             {
@@ -1699,12 +1699,12 @@
               "u": "https://valuestats.com/en/match/19736719-maritimo-vs-sporting-braga"
             },
             {
-              "t": "Betano ofrecía 1,67 por el Braga esta mañana",
-              "u": "https://www.livetipsportal.com/de/sportwetten-tipps/maritimo-funchal-sporting-braga-2026-12-28/"
+              "t": "El Marítimo es 17.º con 9 puntos y el Braga suma 24",
+              "u": "https://www.sportytrader.com/en/betting-tips/maritimo-sporting-braga-396486/"
             }
           ],
-          "riesgo": "Juega fuera, en Madeira, y un empate tumba la apuesta; la cuota está justo por debajo de la mínima.",
-          "calculo": "Media de 9 casas sin comisión y ajuste con el histórico: 59 %. La cuota pide un 60 %.",
+          "riesgo": "Juega fuera, en Madeira, con varias bajas atrás (Niakaté y Lagerbielke) y un empate tumba la apuesta. A esta cuota no compensa: hace falta 1,69 o más.",
+          "calculo": "Media de 12 casas sin comisión, con Pinnacle y bet365, y ajuste con el histórico: 60,4 %. La cuota pide un 62,5 %. Ventaja -3,3 %.",
           "estado": "pendiente",
           "marcador": "",
           "visitante": {
@@ -1718,9 +1718,9 @@
           "competicion": "Liga Portugal",
           "hora": "19:45",
           "apuesta": "Gana el Gil Vicente",
-          "cuota": 2.1,
-          "fuente_cuota": "DraftKings (vía Oddspedia)",
-          "minima": 2.19,
+          "cuota": 2.15,
+          "fuente_cuota": "bet365, según SportScore (28 dic, 17:20)",
+          "minima": 2.2,
           "confianza": 47,
           "porque": [
             {
@@ -1736,8 +1736,8 @@
               "u": "https://oddspedia.com/football/arouca-gil-vicente-73803"
             }
           ],
-          "riesgo": "Partido igualado: el empate se paga a unos 3,30 y el Arouca ronda el 3,60.",
-          "calculo": "Media de 12 casas sin comisión y ajuste con el histórico: 47 %. La cuota pide un 48 %.",
+          "riesgo": "El Gil Vicente no ha ganado al Arouca en los 19 últimos duelos. A esta cuota se queda muy cerca, pero no compensa: hace falta 2,20 o más.",
+          "calculo": "Media de 10 casas sin comisión y ajuste con el histórico: 46,6 %. La cuota pide un 46,5 %. Ventaja 0,1 %.",
           "estado": "pendiente",
           "marcador": ""
         }

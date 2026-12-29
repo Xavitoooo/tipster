@@ -2005,7 +2005,7 @@
             }
           ],
           "riesgo": "Las dos patas son del mismo partido y la fórmula fija no las calcula: la probabilidad es una estimación, menos fiable que las demás. Falla si el City gana con goles de otros o si Haaland sale pronto. Fuera de casa el City ha ganado 4 de 8. Los superaumentos duran poco: comprueba que sigue.",
-          "calculo": "Estimación, no fórmula fija: gana el City 60 % (cuotas 5,00 / 4,33 / 1,57 sin comisión) y, si gana, Haaland marca unas 3 de cada 4 veces: 44-46 %. Compensa a 2,50: ventaja +5 % a +15 %. De cada 5 €: 1 €.",
+          "calculo": "Estimación, no fórmula fija: gana el City 60 % (cuotas 5,00 / 4,33 / 1,57 sin comisión) y, si gana, Haaland marca unas 3 de cada 4 veces: 44-46 %. Compensa a 2,50: ventaja +5 % a +15 %. De cada 5 €: 1,50 €.",
           "estado": "pendiente",
           "marcador": "",
           "local": {

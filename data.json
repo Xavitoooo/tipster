@@ -1745,7 +1745,7 @@
     },
     {
       "fecha": "2026-12-29",
-      "nota": "Las cuotas de bet365 vienen de webs de comparación (Gainblers, Statz y SportScore) y pueden variar en bet365 España; las del West Brom, el Port Vale y el Middlesbrough son de anoche y no se han podido volver a comprobar. Ninguna llega a su cuota mínima: a estos precios, la fórmula da ventaja a la casa, y no se ha encontrado ningún fallo de cuota. Se ha quitado el menos de 10,5 córners del Tottenham - Brighton: en casa el Tottenham saca 8 córners por partido. Las combinadas repiten al City, así que pueden caer juntas. El importe de cada 5 € se da según la probabilidad, aunque no compense: no hace rentable ninguna apuesta.",
+      "nota": "Las cuotas de bet365 vienen de webs de comparación (Gainblers, Statz y SportScore) y pueden variar en bet365 España; las del West Brom, el Port Vale y el Middlesbrough son de anoche y no se han podido volver a comprobar. Ninguna llega a su cuota mínima: a estos precios, la fórmula da ventaja a la casa, y no se ha encontrado ningún fallo de cuota. La excepción es el superaumento de bet365 del City + Haaland a 2,50, que sí compensa según una estimación aparte. Se ha quitado el menos de 10,5 córners del Tottenham - Brighton: en casa el Tottenham saca 8 córners por partido. Las combinadas repiten al City, así que pueden caer juntas. El importe de cada 5 € se da según la probabilidad, aunque no compense: no hace rentable ninguna apuesta.",
       "picks": [
         {
           "partido": "Middlesbrough - Bolton",
@@ -1983,6 +1983,40 @@
             "color": "#0057b8",
             "color2": "#ffffff",
             "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Everton - Man City",
+          "competicion": "Premier League",
+          "hora": "21:15",
+          "apuesta": "Superaumento: gana el City y marca Haaland",
+          "cuota": 2.5,
+          "fuente_cuota": "bet365, superaumento de la app vista por el usuario (29 dic, 11:56); antes pagaba 2,00",
+          "minima": 2.27,
+          "confianza": 45,
+          "porque": [
+            {
+              "t": "El City marca 2 goles por partido y el Everton ha perdido 4 de sus 5 últimos",
+              "u": "https://www.sportytrader.com/en/betting-tips/everton-manchester-city-396653/"
+            },
+            {
+              "t": "Haaland es el máximo goleador del City, con 16 goles en liga según SportyTrader; bet365 paga a 1,61 que marque",
+              "u": "https://www.sportytrader.com/en/betting-tips/everton-manchester-city-396653/"
+            }
+          ],
+          "riesgo": "Las dos patas son del mismo partido y la fórmula fija no las calcula: la probabilidad es una estimación, menos fiable que las demás. Falla si el City gana con goles de otros o si Haaland sale pronto. Fuera de casa el City ha ganado 4 de 8. Los superaumentos duran poco: comprueba que sigue.",
+          "calculo": "Estimación, no fórmula fija: gana el City 60 % (cuotas 5,00 / 4,33 / 1,57 sin comisión) y, si gana, Haaland marca unas 3 de cada 4 veces: 44-46 %. Compensa a 2,50: ventaja +5 % a +15 %. De cada 5 €: 1 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#003399",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#6cabdd",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
           }
         },
         {

@@ -1745,7 +1745,7 @@
     },
     {
       "fecha": "2026-12-29",
-      "nota": "Las cuotas de bet365 vienen de webs de comparación (Gainblers, Statz y SportScore) y pueden variar en bet365 España; las del West Brom, el Port Vale y el Middlesbrough son de anoche y no se han podido volver a comprobar. Ninguna llega a su cuota mínima: a estos precios, la fórmula da ventaja a la casa, y no se ha encontrado ningún fallo de cuota. Se ha quitado el menos de 10,5 córners del Tottenham - Brighton: en casa el Tottenham saca 8 córners por partido. Las combinadas repiten al City, así que pueden caer juntas.",
+      "nota": "Las cuotas de bet365 vienen de webs de comparación (Gainblers, Statz y SportScore) y pueden variar en bet365 España; las del West Brom, el Port Vale y el Middlesbrough son de anoche y no se han podido volver a comprobar. Ninguna llega a su cuota mínima: a estos precios, la fórmula da ventaja a la casa, y no se ha encontrado ningún fallo de cuota. Se ha quitado el menos de 10,5 córners del Tottenham - Brighton: en casa el Tottenham saca 8 córners por partido. Las combinadas repiten al City, así que pueden caer juntas. El importe de cada 5 € se da según la probabilidad, aunque no compense: no hace rentable ninguna apuesta.",
       "picks": [
         {
           "partido": "Middlesbrough - Bolton",
@@ -1767,7 +1767,7 @@
             }
           ],
           "riesgo": "El Bolton ha ganado 4 de sus 5 últimos (marcando 2 por partido) y el Boro perdió 0-1 en Sheffield el 26. Bajas de Alfie Jones, Pukstas y Lankshear. No compensa: hace falta 1,43.",
-          "calculo": "Media de 3 casas sin comisión (Betfred, William Hill y Smarkets) y ajuste con el histórico: 71,5 %. La cuota pide un 73,5 %. Ventaja -2,8 %.",
+          "calculo": "Media de 3 casas sin comisión (Betfred, William Hill y Smarkets) y ajuste con el histórico: 71,5 %. La cuota pide un 73,5 %. Ventaja -2,8 %. De cada 5 €: 1,50 €.",
           "estado": "pendiente",
           "marcador": "",
           "local": {
@@ -1801,7 +1801,7 @@
             }
           ],
           "riesgo": "El West Brom viene de empatar 0-0 en Lincoln, y si se atasca la cuota es muy baja para el riesgo. Solo hay cuotas de una casa. Cuota de anoche: no se ha podido volver a comprobar esta mañana. No compensa: hace falta 1,43.",
-          "calculo": "Cuota de bet365 sin comisión y ajuste con el histórico. Ventaja -4,7 %.",
+          "calculo": "Cuota de bet365 sin comisión y ajuste con el histórico. Ventaja -4,7 %. De cada 5 €: 1 €.",
           "estado": "pendiente",
           "marcador": "",
           "local": {
@@ -1835,7 +1835,7 @@
             }
           ],
           "riesgo": "Son dos equipos que encajan poco: 17 goles el Hull y 14 el Leeds en 17 partidos, y Statz espera solo 0,9 y 1,4 goles. No compensa: hace falta 1,44.",
-          "calculo": "Goles esperados: 0,9 del Hull y 1,6 del Leeds. Ventaja -3,3 %.",
+          "calculo": "Goles esperados: 0,9 del Hull y 1,6 del Leeds. Ventaja -3,3 %. De cada 5 €: 2 €.",
           "estado": "pendiente",
           "marcador": "",
           "local": {
@@ -1869,7 +1869,7 @@
             }
           ],
           "riesgo": "El último Everton - City acabó 3-3 y fuera de casa el City solo ha ganado 4 de 8. Kovacic es baja. Casi en precio: compensa desde 1,67.",
-          "calculo": "Media de 4 casas sin comisión (bet365, DraftKings, Stake y Melbet) y ajuste con el histórico: 61,1 %. La cuota pide un 61,7 %. Ventaja -1,0 %.",
+          "calculo": "Media de 4 casas sin comisión (bet365, DraftKings, Stake y Melbet) y ajuste con el histórico: 61,1 %. La cuota pide un 61,7 %. Ventaja -1,0 %. De cada 5 €: 1 €.",
           "estado": "pendiente",
           "marcador": "",
           "local": {
@@ -1903,7 +1903,7 @@
             }
           ],
           "riesgo": "Liga pequeña, con menos datos: la probabilidad es menos fiable. El Bristol Rovers estrena entrenador este mes. Cuota de anoche, sin volver a comprobar. No compensa: hace falta 1,88.",
-          "calculo": "Media de 2 filas de cuotas sin comisión y ajuste con el histórico. Ventaja -4,2 %.",
+          "calculo": "Media de 2 filas de cuotas sin comisión y ajuste con el histórico. Ventaja -4,2 %. De cada 5 €: 0,50 €.",
           "estado": "pendiente",
           "marcador": "",
           "local": {
@@ -1937,7 +1937,7 @@
             }
           ],
           "riesgo": "Van casi igualados (27 puntos y 25), el Hull ha empatado 7 de 17 y el Leeds perdió 2-0 en Villa el 26, con Aaronson y Stach de baja y Ampadu sancionado. No compensa: hace falta 1,93.",
-          "calculo": "Media de 2 casas sin comisión (bet365 y DraftKings) y ajuste con el histórico: 53,1 %. La cuota pide un 54,6 %. Ventaja -2,8 %.",
+          "calculo": "Media de 2 casas sin comisión (bet365 y DraftKings) y ajuste con el histórico: 53,1 %. La cuota pide un 54,6 %. Ventaja -2,8 %. De cada 5 €: 1 €.",
           "estado": "pendiente",
           "marcador": "",
           "local": {
@@ -1971,7 +1971,7 @@
             }
           ],
           "riesgo": "Fuera de casa va 3-2-3 y se quedó sin marcar en 4 de 8 salidas; Dunk es baja. El Tottenham encaja solo 1 por partido. No compensa: hace falta 2,40.",
-          "calculo": "Media de 2 casas sin comisión (bet365 y DraftKings) y ajuste con el histórico: 42,6 %. La cuota pide un 44,4 %. Ventaja -4,2 %.",
+          "calculo": "Media de 2 casas sin comisión (bet365 y DraftKings) y ajuste con el histórico: 42,6 %. La cuota pide un 44,4 %. Ventaja -4,2 %. De cada 5 €: 0,50 €.",
           "estado": "pendiente",
           "marcador": "",
           "local": {
@@ -2039,7 +2039,7 @@
             }
           ],
           "riesgo": "Falla si falla una sola. Acertaría unas 4 de cada 10 veces y la comisión de la casa se paga en cada pata. No compensa: hace falta 2,34.",
-          "calculo": "71,5 % x 61,1 % = 43,7 %. Ventaja -3,9 %.",
+          "calculo": "71,5 % x 61,1 % = 43,7 %. Ventaja -3,9 %. De cada 5 €: 0,50 €.",
           "estado": "pendiente",
           "marcador": ""
         },
@@ -2097,7 +2097,7 @@
             }
           ],
           "riesgo": "Falla si falla una sola. Acertaría unas 3 de cada 10 veces y la comisión de la casa se paga en cada pata. No compensa: hace falta 3,15.",
-          "calculo": "53,1 % x 61,1 % = 32,4 %. Ventaja -4,0 %.",
+          "calculo": "53,1 % x 61,1 % = 32,4 %. Ventaja -4,0 %. De cada 5 €: 0,50 €.",
           "estado": "pendiente",
           "marcador": ""
         },
@@ -2155,7 +2155,7 @@
             }
           ],
           "riesgo": "Falla si falla una sola. Acertaría unas 3 de cada 10 veces y la comisión de la casa se paga en cada pata. No compensa: hace falta 3,92.",
-          "calculo": "42,6 % x 61,1 % = 26,0 %. Ventaja -5,0 %.",
+          "calculo": "42,6 % x 61,1 % = 26,0 %. Ventaja -5,0 %. De cada 5 €: 0,50 €.",
           "estado": "pendiente",
           "marcador": ""
         },
@@ -2213,7 +2213,7 @@
             }
           ],
           "riesgo": "Falla si falla una sola. Acertaría unas 4 de cada 10 veces y la comisión de la casa se paga en cada pata. No compensa: hace falta 2,69.",
-          "calculo": "53,1 % x 71,5 % = 38,0 %. Ventaja -5,5 %.",
+          "calculo": "53,1 % x 71,5 % = 38,0 %. Ventaja -5,5 %. De cada 5 €: 0,50 €.",
           "estado": "pendiente",
           "marcador": ""
         },
@@ -2271,7 +2271,7 @@
             }
           ],
           "riesgo": "Falla si falla una sola. Acertaría unas 5 de cada 10 veces y la comisión de la casa se paga en cada pata. No compensa: hace falta 2,01.",
-          "calculo": "71,1 % x 71,5 % = 50,8 %. Ventaja -6,0 %.",
+          "calculo": "71,1 % x 71,5 % = 50,8 %. Ventaja -6,0 %. De cada 5 €: 0,50 €.",
           "estado": "pendiente",
           "marcador": ""
         }

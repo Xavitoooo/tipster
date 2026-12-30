@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T09:52:00+01:00",
+  "actualizado": "2026-12-30T09:53:00+01:00",
   "dias": [
     {
       "fecha": "2026-12-16",
@@ -1337,8 +1337,8 @@
           ],
           "riesgo": "El Middlesbrough es favorito y tiene más posesión, lo que suele traer más córners. A esta cuota no compensa: hace falta 1,76 o más.",
           "calculo": "Córners esperados del Middlesbrough: 4,8. Cuota 53,8 %, modelo 65,4 %; mezcla 58,0 %. Ventaja -1,4 %.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "acertada",
+          "marcador": "3 córners",
           "local": {
             "color": "#ee2737",
             "color2": "#ffffff",
@@ -1371,8 +1371,8 @@
           ],
           "riesgo": "Si el Ipswich va por detrás, atacará más y puede sumar córners. A esta cuota no compensa: hace falta 1,86 o más.",
           "calculo": "Córners esperados del Ipswich: 4,1. Cuota 51,4 %, modelo 61,3 %; mezcla 55,0 %. Ventaja -1,6 %.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "acertada",
+          "marcador": "2 córners",
           "local": {
             "color": "#0044a9",
             "color2": "#ffffff",
@@ -1768,8 +1768,8 @@
           ],
           "riesgo": "El Bolton ha ganado 4 de sus 5 últimos (marcando 2 por partido) y el Boro perdió 0-1 en Sheffield el 26. Bajas de Alfie Jones, Pukstas y Lankshear. No compensa: hace falta 1,43.",
           "calculo": "Media de 3 casas sin comisión (Betfred, William Hill y Smarkets) y ajuste con el histórico: 71,5 %. La cuota pide un 73,5 %. Ventaja -2,8 %. De cada 5 €: 1,50 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "acertada",
+          "marcador": "3-2",
           "local": {
             "color": "#e11b22",
             "color2": "#ffffff",
@@ -1836,8 +1836,8 @@
           ],
           "riesgo": "Son dos equipos que encajan poco: 17 goles el Hull y 14 el Leeds en 17 partidos, y Statz espera solo 0,9 y 1,4 goles. No compensa: hace falta 1,44.",
           "calculo": "Goles esperados: 0,9 del Hull y 1,6 del Leeds. Ventaja -3,3 %. De cada 5 €: 2 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "acertada",
+          "marcador": "0-5",
           "local": {
             "color": "#f5a12d",
             "color2": "#111111",
@@ -1904,8 +1904,8 @@
           ],
           "riesgo": "Liga pequeña, con menos datos: la probabilidad es menos fiable. El Bristol Rovers estrena entrenador este mes. Cuota de anoche, sin volver a comprobar. No compensa: hace falta 1,88.",
           "calculo": "Media de 2 filas de cuotas sin comisión y ajuste con el histórico. Ventaja -4,2 %. De cada 5 €: 0,50 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "acertada",
+          "marcador": "1-0",
           "local": {
             "color": "#ffffff",
             "color2": "#111111",
@@ -1938,8 +1938,8 @@
           ],
           "riesgo": "Van casi igualados (27 puntos y 25), el Hull ha empatado 7 de 17 y el Leeds perdió 2-0 en Villa el 26, con Aaronson y Stach de baja y Ampadu sancionado. No compensa: hace falta 1,93.",
           "calculo": "Media de 2 casas sin comisión (bet365 y DraftKings) y ajuste con el histórico: 53,1 %. La cuota pide un 54,6 %. Ventaja -2,8 %. De cada 5 €: 1 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "acertada",
+          "marcador": "0-5",
           "local": {
             "color": "#f5a12d",
             "color2": "#111111",
@@ -1972,8 +1972,8 @@
           ],
           "riesgo": "Fuera de casa va 3-2-3 y se quedó sin marcar en 4 de 8 salidas; Dunk es baja. El Tottenham encaja solo 1 por partido. No compensa: hace falta 2,40.",
           "calculo": "Media de 2 casas sin comisión (bet365 y DraftKings) y ajuste con el histórico: 42,6 %. La cuota pide un 44,4 %. Ventaja -4,2 %. De cada 5 €: 0,50 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "fallada",
+          "marcador": "1-1",
           "local": {
             "color": "#ffffff",
             "color2": "#132257",
@@ -2190,8 +2190,8 @@
           ],
           "riesgo": "Falla si falla una sola. Acertaría unas 3 de cada 10 veces y la comisión de la casa se paga en cada pata. No compensa: hace falta 3,92.",
           "calculo": "42,6 % x 61,1 % = 26,0 %. Ventaja -5,0 %. De cada 5 €: 0,50 €.",
-          "estado": "pendiente",
-          "marcador": ""
+          "estado": "fallada",
+          "marcador": "Brighton 1-1"
         },
         {
           "partido": "Leeds + Middlesbrough",
@@ -2248,8 +2248,8 @@
           ],
           "riesgo": "Falla si falla una sola. Acertaría unas 4 de cada 10 veces y la comisión de la casa se paga en cada pata. No compensa: hace falta 2,69.",
           "calculo": "53,1 % x 71,5 % = 38,0 %. Ventaja -5,5 %. De cada 5 €: 0,50 €.",
-          "estado": "pendiente",
-          "marcador": ""
+          "estado": "acertada",
+          "marcador": "0-5 y 3-2"
         },
         {
           "partido": "Hull - Leeds + Middlesbrough",
@@ -2306,8 +2306,8 @@
           ],
           "riesgo": "Falla si falla una sola. Acertaría unas 5 de cada 10 veces y la comisión de la casa se paga en cada pata. No compensa: hace falta 2,01.",
           "calculo": "71,1 % x 71,5 % = 50,8 %. Ventaja -6,0 %. De cada 5 €: 0,50 €.",
-          "estado": "pendiente",
-          "marcador": ""
+          "estado": "acertada",
+          "marcador": "0-5 y 3-2"
         }
       ],
       "buscar": [
@@ -2513,6 +2513,757 @@
               "min": 1.93,
               "q": "Saca 6,4 por partido y el Everton concede 5,6, en sus 10 últimos.",
               "u": "https://www.sportsgambler.com/betting-tips/football/everton-vs-manchester-city-prediction-lineups-odds-2026-12-29/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-30",
+      "nota": "Las cuotas de bet365 vienen de webs de comparación (FootballPredictions, Statz y Oddspedia) y pueden variar en bet365 España; casi todas son del 28 o 29 de diciembre y no se han podido volver a comprobar hoy. La del Brentford es de Betway, no de bet365, y en el Palace - Bournemouth y el Man United - Sunderland el ganador sale solo de Betway. Ninguna llega a su cuota mínima: a estos precios la fórmula da ventaja a la casa, y no se ha encontrado ningún fallo de cuota. No hay córners, tiros ni tarjetas porque no se han encontrado cuotas de esos mercados para hoy. Las combinadas repiten al Rangers y al Newcastle, así que pueden caer juntas. El importe de cada 5 € se da según la probabilidad, aunque no compense: no hace rentable ninguna apuesta.",
+      "picks": [
+        {
+          "partido": "Rangers - Dundee",
+          "competicion": "Premiership escocesa",
+          "hora": "20:45",
+          "apuesta": "Más de 2,5 goles",
+          "cuota": 1.33,
+          "fuente_cuota": "bet365 (1/3), según FootballPredictions (29 dic)",
+          "minima": 1.38,
+          "confianza": 74,
+          "porque": [
+            {
+              "t": "El Rangers es líder: 41 goles en 19 partidos (2,2 por partido) y 5 victorias seguidas",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            },
+            {
+              "t": "El Dundee ha encajado 37 goles en 20 partidos (1,85 por partido)",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            }
+          ],
+          "riesgo": "Liga pequeña: hay menos datos y la probabilidad es menos fiable. El Rangers solo encaja 16 en 19, así que un 2-0 la hace fallar. Cuota de ayer, sin comprobar hoy. No compensa: hace falta 1,38.",
+          "calculo": "Media de bet365 sin comisión y ajuste con el histórico: 74 %. La cuota pide un 75 %. Ventaja -1,4 %. De cada 5 €: 1 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#1b458f",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Newcastle - Forest",
+          "competicion": "Premier League",
+          "hora": "20:30",
+          "apuesta": "Más de 1,5 goles",
+          "cuota": 1.25,
+          "fuente_cuota": "bet365, según Statz (28 dic)",
+          "minima": 1.33,
+          "confianza": 77,
+          "porque": [
+            {
+              "t": "El Newcastle marca 1,53 por partido y los dos encajan 1,35 por partido",
+              "u": "https://statz.ai/news/19722025-newcastle-vs-forest-predictions-betting-tips"
+            },
+            {
+              "t": "En sus 6 últimos, los partidos de ambos han tenido 2,67 goles de media; en los últimos cara a cara, 3,67",
+              "u": "https://www.sportytrader.com/en/betting-tips/newcastle-nottingham-forest-396832/"
+            }
+          ],
+          "riesgo": "El Forest solo ha marcado 17 goles en 17 partidos y no tiene a Chris Wood; al Newcastle le faltan Livramento y Jaouen, y Thiaw es duda. Statz ve el 1-1 como resultado más probable. Cuota de hace dos días. No compensa: hace falta 1,33.",
+          "calculo": "Goles esperados: 1,60 y 1,17, con la media de 10 casas sin comisión. Modelo 77 %; la cuota pide un 80 %. Ventaja -3,8 %. De cada 5 €: 1,50 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#000000",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#dd0000",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Palace - Bournemouth",
+          "competicion": "Premier League",
+          "hora": "20:30",
+          "apuesta": "Bournemouth o empate",
+          "cuota": 1.29,
+          "fuente_cuota": "bet365 (2/7), según FootballPredictions (29 dic)",
+          "minima": 1.37,
+          "confianza": 75,
+          "porque": [
+            {
+              "t": "El Palace es penúltimo: 13 puntos, 3 victorias en 17 partidos y 39 goles encajados",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            },
+            {
+              "t": "El Bournemouth es 12.º con 23 puntos y solo 23 goles encajados",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            }
+          ],
+          "riesgo": "El Bournemouth no gana en 5 partidos (2 empates y 3 derrotas) y tiene sancionado a Truffert. El ganador sale de una sola casa (Betway). Cuota de ayer. No compensa: hace falta 1,37.",
+          "calculo": "Ganador de Betway sin comisión y ajuste con el histórico: 74,7 %. La cuota pide un 77,8 %. Ventaja -3,9 %. De cada 5 €: 1,50 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#1b458f",
+            "color2": "#c4122e",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#da291c",
+            "color2": "#000000",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Coventry - Brentford",
+          "competicion": "Premier League",
+          "hora": "20:30",
+          "apuesta": "Gana el Brentford",
+          "cuota": 1.7,
+          "fuente_cuota": "Betway (no bet365), según Gainblers (29 dic, 20:46)",
+          "minima": 1.78,
+          "confianza": 58,
+          "porque": [
+            {
+              "t": "El Coventry ha encajado 37 goles en 17 partidos y 13 en sus 4 últimos sin ganar",
+              "u": "https://www.soccernews.com/december-30th-wednesdays-premier-league-accumulator-6-1-special-betting-tips-analysis/410775/"
+            },
+            {
+              "t": "El Brentford es 7.º con 26 puntos, ha encajado 17 goles y solo ha perdido 1 de sus 7 últimos",
+              "u": "https://www.soccernews.com/december-30th-wednesdays-premier-league-accumulator-6-1-special-betting-tips-analysis/410775/"
+            }
+          ],
+          "riesgo": "El Brentford empata mucho (8 de 17) y ha ganado 1 de sus 5 últimos. No tiene a Collins. La cuota es de Betway: en bet365 puede ser distinta. No compensa: hace falta 1,78.",
+          "calculo": "Solo una casa (Betway) sin comisión y ajuste con el histórico: 57,6 %. La cuota pide un 58,8 %. Ventaja -2 %. De cada 5 €: 1 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#6cabdd",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#e30613",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Man United - Sunderland",
+          "competicion": "Premier League",
+          "hora": "20:30",
+          "apuesta": "Más de 2,5 goles",
+          "cuota": 1.67,
+          "fuente_cuota": "bet365 (4/6), según FootballPredictions (29 dic)",
+          "minima": 1.77,
+          "confianza": 58,
+          "porque": [
+            {
+              "t": "El Man United lleva 23 goles a favor y 35 en contra en 17 partidos: 3,4 por partido",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            },
+            {
+              "t": "El Sunderland, 16 a favor y 25 en contra: 2,4 goles por partido",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            }
+          ],
+          "riesgo": "El Sunderland marca poco (0,94 por partido). Cuota de ayer, sin comprobar hoy. No compensa: hace falta 1,77.",
+          "calculo": "Media de bet365 sin comisión y ajuste con el histórico: 57,7 %. La cuota pide un 60 %. Ventaja -3,8 %. De cada 5 €: 1 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#da291c",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#eb172b",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Palace - Bournemouth",
+          "competicion": "Premier League",
+          "hora": "20:30",
+          "apuesta": "Más de 2,5 goles",
+          "cuota": 1.67,
+          "fuente_cuota": "bet365 (4/6), según FootballPredictions (29 dic)",
+          "minima": 1.77,
+          "confianza": 58,
+          "porque": [
+            {
+              "t": "Los partidos del Palace salen a 3,6 goles: 23 a favor y 39 en contra en 17 partidos",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            },
+            {
+              "t": "El Bournemouth lleva 22 a favor y 23 en contra: 2,6 goles por partido",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            }
+          ],
+          "riesgo": "Los partidos del Bournemouth casi no pasan de la línea, y viene marcando poco. Es del mismo partido que el Bournemouth o empate. Cuota de ayer. No compensa: hace falta 1,77.",
+          "calculo": "Media de bet365 sin comisión y ajuste con el histórico: 57,7 %. La cuota pide un 60 %. Ventaja -3,8 %. De cada 5 €: 1 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#1b458f",
+            "color2": "#c4122e",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#da291c",
+            "color2": "#000000",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Newcastle - Forest",
+          "competicion": "Premier League",
+          "hora": "20:30",
+          "apuesta": "Gana el Newcastle",
+          "cuota": 2.1,
+          "fuente_cuota": "bet365, según Statz (28 dic)",
+          "minima": 2.19,
+          "confianza": 47,
+          "porque": [
+            {
+              "t": "El Newcastle no pierde en los 6 últimos cara a cara (4 victorias) y el Forest no gana en sus 7 últimas salidas",
+              "u": "https://www.soccernews.com/december-30th-wednesdays-premier-league-accumulator-6-1-special-betting-tips-analysis/410775/"
+            },
+            {
+              "t": "En sus 6 últimos, el Newcastle marca 1,83 por partido y encaja 0,83",
+              "u": "https://www.sportytrader.com/en/betting-tips/newcastle-nottingham-forest-396832/"
+            }
+          ],
+          "riesgo": "Bajas en el Newcastle (Livramento, Jaouen; Thiaw y Joelinton, duda). Statz ve el 1-1 como resultado más probable. Cuota de hace dos días. No compensa: hace falta 2,19.",
+          "calculo": "Media de 6 casas sin comisión y ajuste con el histórico: 46,7 %. La cuota pide un 47,6 %. Ventaja -1,9 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#000000",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#dd0000",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Fulham - Arsenal",
+          "competicion": "Premier League",
+          "hora": "20:30",
+          "apuesta": "Marcan los dos",
+          "cuota": 1.95,
+          "fuente_cuota": "bet365, según Oddspedia (30 dic, 3:54) y FootballPredictions",
+          "minima": 2.06,
+          "confianza": 50,
+          "porque": [
+            {
+              "t": "En sus 10 últimos partidos han marcado los dos en 6 del Fulham y en 7 del Arsenal",
+              "u": "https://gainblers.com/ca/bets/football/england/premier-league/fulham-arsenal/"
+            },
+            {
+              "t": "Al Arsenal le faltan Saka y Arrizabalaga",
+              "u": "https://oddspedia.com/football/fulham-arsenal-51719"
+            }
+          ],
+          "riesgo": "El Fulham solo ha marcado 15 goles en 17 partidos y lleva 9 sin ganar; el Arsenal encaja menos de 1 por partido. No compensa: hace falta 2,06.",
+          "calculo": "Goles esperados: 0,80 y 2,05. Modelo 50 % y 4 casas 49,5 %: 49,7 %. La cuota pide un 51,3 %. Ventaja -3 %. De cada 5 €: 1 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#ffffff",
+            "color2": "#000000",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#ef0107",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Rangers + Newcastle",
+          "competicion": "2 partidos",
+          "hora": "20:30",
+          "apuesta": "Combinada: más de 2,5 goles en el Rangers - Dundee y gana el Newcastle",
+          "cuota": 2.8,
+          "fuente_cuota": "bet365, multiplicando las cuotas de cada apuesta",
+          "minima": 2.96,
+          "confianza": 35,
+          "patas": [
+            {
+              "partido": "Rangers - Dundee",
+              "hora": "20:45",
+              "apuesta": "Más de 2,5 goles",
+              "cuota": 1.33,
+              "local": {
+                "color": "#1b458f",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Newcastle - Forest",
+              "hora": "20:30",
+              "apuesta": "Gana el Newcastle",
+              "cuota": 2.1,
+              "local": {
+                "color": "#000000",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#dd0000",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Rangers - Dundee: el Rangers marca 2,2 por partido y el Dundee encaja 1,85",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            },
+            {
+              "t": "Newcastle: 6 cara a cara sin perder y el Forest, 7 salidas sin ganar",
+              "u": "https://www.soccernews.com/december-30th-wednesdays-premier-league-accumulator-6-1-special-betting-tips-analysis/410775/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola. Acertaría unas 3 de cada 10 veces y la comisión se paga en cada pata. No compensa: hace falta 2,96.",
+          "calculo": "Producto de las probabilidades: 34,6 %. La cuota pide un 35,7 %. Ventaja -3,2 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Rangers + Fulham - Arsenal",
+          "competicion": "2 partidos",
+          "hora": "20:30",
+          "apuesta": "Combinada: más de 2,5 goles en el Rangers - Dundee y marcan los dos en el Fulham - Arsenal",
+          "cuota": 2.6,
+          "fuente_cuota": "bet365, multiplicando las cuotas de cada apuesta",
+          "minima": 2.78,
+          "confianza": 37,
+          "patas": [
+            {
+              "partido": "Rangers - Dundee",
+              "hora": "20:45",
+              "apuesta": "Más de 2,5 goles",
+              "cuota": 1.33,
+              "local": {
+                "color": "#1b458f",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Fulham - Arsenal",
+              "hora": "20:30",
+              "apuesta": "Marcan los dos",
+              "cuota": 1.95,
+              "local": {
+                "color": "#ffffff",
+                "color2": "#000000",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#ef0107",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Rangers - Dundee: el Rangers marca 2,2 por partido y el Dundee encaja 1,85",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            },
+            {
+              "t": "Fulham - Arsenal: marcaron los dos en 6 y 7 de sus 10 últimos",
+              "u": "https://gainblers.com/ca/bets/football/england/premier-league/fulham-arsenal/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola. Acertaría unas 4 de cada 10 veces y la comisión se paga en cada pata. No compensa: hace falta 2,78.",
+          "calculo": "Producto de las probabilidades: 36,8 %. La cuota pide un 38,5 %. Ventaja -4,4 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Rangers + Newcastle",
+          "competicion": "2 partidos",
+          "hora": "20:30",
+          "apuesta": "Combinada: más de 2,5 goles en el Rangers - Dundee y más de 1,5 goles en el Newcastle - Forest",
+          "cuota": 1.67,
+          "fuente_cuota": "bet365, multiplicando las cuotas de cada apuesta",
+          "minima": 1.8,
+          "confianza": 57,
+          "patas": [
+            {
+              "partido": "Rangers - Dundee",
+              "hora": "20:45",
+              "apuesta": "Más de 2,5 goles",
+              "cuota": 1.33,
+              "local": {
+                "color": "#1b458f",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Newcastle - Forest",
+              "hora": "20:30",
+              "apuesta": "Más de 1,5 goles",
+              "cuota": 1.25,
+              "local": {
+                "color": "#000000",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#dd0000",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Rangers - Dundee: el Rangers marca 2,2 por partido y el Dundee encaja 1,85",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            },
+            {
+              "t": "Newcastle - Forest: 2,67 goles de media en los 6 últimos de cada uno",
+              "u": "https://www.sportytrader.com/en/betting-tips/newcastle-nottingham-forest-396832/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola. Acertaría unas 6 de cada 10 veces y la comisión se paga en cada pata. No compensa: hace falta 1,8.",
+          "calculo": "Producto de las probabilidades: 57,0 %. La cuota pide un 59,9 %. Ventaja -4,8 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Newcastle + Fulham - Arsenal",
+          "competicion": "2 partidos",
+          "hora": "20:30",
+          "apuesta": "Combinada: gana el Newcastle y marcan los dos en el Fulham - Arsenal",
+          "cuota": 4.09,
+          "fuente_cuota": "bet365, multiplicando las cuotas de cada apuesta",
+          "minima": 4.4,
+          "confianza": 23,
+          "patas": [
+            {
+              "partido": "Newcastle - Forest",
+              "hora": "20:30",
+              "apuesta": "Gana el Newcastle",
+              "cuota": 2.1,
+              "local": {
+                "color": "#000000",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#dd0000",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Fulham - Arsenal",
+              "hora": "20:30",
+              "apuesta": "Marcan los dos",
+              "cuota": 1.95,
+              "local": {
+                "color": "#ffffff",
+                "color2": "#000000",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#ef0107",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Newcastle: 6 cara a cara sin perder y el Forest, 7 salidas sin ganar",
+              "u": "https://www.soccernews.com/december-30th-wednesdays-premier-league-accumulator-6-1-special-betting-tips-analysis/410775/"
+            },
+            {
+              "t": "Fulham - Arsenal: marcaron los dos en 6 y 7 de sus 10 últimos",
+              "u": "https://gainblers.com/ca/bets/football/england/premier-league/fulham-arsenal/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola. Acertaría unas 2 de cada 10 veces y la comisión se paga en cada pata. No compensa: hace falta 4,4.",
+          "calculo": "Producto de las probabilidades: 23,2 %. La cuota pide un 24,4 %. Ventaja -5,1 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Man United + Newcastle",
+          "competicion": "2 partidos",
+          "hora": "20:30",
+          "apuesta": "Combinada: más de 2,5 goles en el Man United - Sunderland y gana el Newcastle",
+          "cuota": 3.5,
+          "fuente_cuota": "bet365, multiplicando las cuotas de cada apuesta",
+          "minima": 3.79,
+          "confianza": 27,
+          "patas": [
+            {
+              "partido": "Man United - Sunderland",
+              "hora": "20:30",
+              "apuesta": "Más de 2,5 goles",
+              "cuota": 1.67,
+              "local": {
+                "color": "#da291c",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#eb172b",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              }
+            },
+            {
+              "partido": "Newcastle - Forest",
+              "hora": "20:30",
+              "apuesta": "Gana el Newcastle",
+              "cuota": 2.1,
+              "local": {
+                "color": "#000000",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#dd0000",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Man United - Sunderland: los partidos del United salen a 3,4 goles",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            },
+            {
+              "t": "Newcastle: 6 cara a cara sin perder y el Forest, 7 salidas sin ganar",
+              "u": "https://www.soccernews.com/december-30th-wednesdays-premier-league-accumulator-6-1-special-betting-tips-analysis/410775/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola. Acertaría unas 3 de cada 10 veces y la comisión se paga en cada pata. No compensa: hace falta 3,79.",
+          "calculo": "Producto de las probabilidades: 26,9 %. La cuota pide un 28,6 %. Ventaja -5,7 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Bournemouth + Newcastle",
+          "competicion": "2 partidos",
+          "hora": "20:30",
+          "apuesta": "Combinada: Bournemouth o empate y gana el Newcastle",
+          "cuota": 2.7,
+          "fuente_cuota": "bet365, multiplicando las cuotas de cada apuesta",
+          "minima": 2.93,
+          "confianza": 35,
+          "patas": [
+            {
+              "partido": "Palace - Bournemouth",
+              "hora": "20:30",
+              "apuesta": "Bournemouth o empate",
+              "cuota": 1.29,
+              "local": {
+                "color": "#1b458f",
+                "color2": "#c4122e",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#da291c",
+                "color2": "#000000",
+                "dibujo": "rayas"
+              }
+            },
+            {
+              "partido": "Newcastle - Forest",
+              "hora": "20:30",
+              "apuesta": "Gana el Newcastle",
+              "cuota": 2.1,
+              "local": {
+                "color": "#000000",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#dd0000",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Bournemouth: 23 encajados en 17, frente a 39 del Palace",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            },
+            {
+              "t": "Newcastle: 6 cara a cara sin perder y el Forest, 7 salidas sin ganar",
+              "u": "https://www.soccernews.com/december-30th-wednesdays-premier-league-accumulator-6-1-special-betting-tips-analysis/410775/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola. Acertaría unas 3 de cada 10 veces y la comisión se paga en cada pata. No compensa: hace falta 2,93.",
+          "calculo": "Producto de las probabilidades: 34,9 %. La cuota pide un 37,0 %. Ventaja -5,8 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
+        }
+      ],
+      "buscar": [
+        {
+          "partido": "Newcastle - Forest",
+          "hora": "20:30",
+          "filas": [
+            {
+              "m": "Newcastle marca",
+              "p": 80,
+              "min": 1.28,
+              "q": "El Newcastle marca 1,53 por partido y el Forest solo deja la portería a cero en el 12 % de sus partidos.",
+              "u": "https://statz.ai/news/19722025-newcastle-vs-forest-predictions-betting-tips"
+            },
+            {
+              "m": "Forest marca",
+              "p": 69,
+              "min": 1.49,
+              "q": "El Newcastle encaja 1,35 por partido; en contra: el Forest solo ha marcado 17 en 17.",
+              "u": "https://statz.ai/news/19722025-newcastle-vs-forest-predictions-betting-tips"
+            },
+            {
+              "m": "Menos de 3,5 goles",
+              "p": 70,
+              "min": 1.46,
+              "q": "Los dos promedian 2,67 goles en sus 6 últimos partidos; en contra, los cara a cara recientes salen a 3,67.",
+              "u": "https://www.sportytrader.com/en/betting-tips/newcastle-nottingham-forest-396832/"
+            },
+            {
+              "m": "Newcastle, empate devuelve",
+              "p": 63,
+              "min": 1.62,
+              "q": "El Forest no gana en 7 salidas seguidas (4 derrotas y 3 empates).",
+              "u": "https://www.soccernews.com/december-30th-wednesdays-premier-league-accumulator-6-1-special-betting-tips-analysis/410775/"
+            }
+          ]
+        },
+        {
+          "partido": "Fulham - Arsenal",
+          "hora": "20:30",
+          "filas": [
+            {
+              "m": "Arsenal marca",
+              "p": 87,
+              "min": 1.18,
+              "q": "El Arsenal marca 1,7 por partido y el Fulham encaja 1,6; el Fulham solo dejó la portería a cero 1 vez en 10.",
+              "u": "https://gainblers.com/ca/bets/football/england/premier-league/fulham-arsenal/"
+            },
+            {
+              "m": "Arsenal o empate",
+              "p": 87,
+              "min": 1.18,
+              "q": "El Arsenal es líder con 1 sola derrota en 17 partidos y el Fulham lleva 9 sin ganar.",
+              "u": "https://www.wincomparator.com/predictions/fulham-arsenal-8558987/"
+            },
+            {
+              "m": "Arsenal más de 1,5 goles",
+              "p": 61,
+              "min": 1.68,
+              "q": "El Arsenal marca 1,7 por partido y el Fulham encaja 1,6; en contra: falta Saka.",
+              "u": "https://oddspedia.com/football/fulham-arsenal-51719"
+            },
+            {
+              "m": "Más de 1,5 goles",
+              "p": 78,
+              "min": 1.31,
+              "q": "Pasaron de 1 gol el 75 % de los partidos del Fulham y el 80 % de los del Arsenal.",
+              "u": "https://oddspedia.com/football/fulham-arsenal-51719"
+            },
+            {
+              "m": "Menos de 3,5 goles",
+              "p": 68,
+              "min": 1.5,
+              "q": "Solo el 25 % de los partidos del Fulham y el 32 % de los del Arsenal pasaron de 3 goles.",
+              "u": "https://oddspedia.com/football/fulham-arsenal-51719"
+            }
+          ]
+        },
+        {
+          "partido": "Man United - Sunderland",
+          "hora": "20:30",
+          "filas": [
+            {
+              "m": "Man United o empate",
+              "p": 83,
+              "min": 1.24,
+              "q": "El Sunderland solo ha marcado 16 goles en 17 partidos.",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            },
+            {
+              "m": "Más de 1,5 goles",
+              "p": 81,
+              "min": 1.27,
+              "q": "Los partidos del Man United salen a 3,4 goles (23 a favor y 35 en contra).",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            },
+            {
+              "m": "Man United marca",
+              "p": 87,
+              "min": 1.18,
+              "q": "El Sunderland ha encajado 25 en 17 y el United ha marcado 23.",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            },
+            {
+              "m": "Marcan los dos",
+              "p": 54,
+              "min": 1.88,
+              "q": "El United encaja 2,1 por partido; en contra: el Sunderland marca 0,94.",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            }
+          ]
+        },
+        {
+          "partido": "Aston Villa - Liverpool",
+          "hora": "21:15",
+          "filas": [
+            {
+              "m": "Más de 1,5 goles",
+              "p": 87,
+              "min": 1.18,
+              "q": "El Villa lleva 31 goles a favor y 23 en contra en 17 partidos; el Liverpool, 24 y 17.",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            },
+            {
+              "m": "Marcan los dos",
+              "p": 67,
+              "min": 1.53,
+              "q": "El Villa marca 1,8 por partido y encaja 1,35; el Liverpool marca 1,4. En contra: el Liverpool encaja solo 1 por partido.",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            },
+            {
+              "m": "Villa marca",
+              "p": 82,
+              "min": 1.24,
+              "q": "El Villa ha ganado 4 de sus 5 últimos y marca 1,8 por partido.",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            },
+            {
+              "m": "Liverpool marca",
+              "p": 82,
+              "min": 1.24,
+              "q": "El Villa encaja 1,35 por partido; en contra: baja de Ekitike.",
+              "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
             }
           ]
         }

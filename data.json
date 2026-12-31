@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T09:53:00+01:00",
+  "actualizado": "2026-12-31T09:50:00+01:00",
   "dias": [
     {
       "fecha": "2026-12-16",
@@ -1738,8 +1738,8 @@
           ],
           "riesgo": "El Gil Vicente no ha ganado al Arouca en los 19 últimos duelos. A esta cuota se queda muy cerca, pero no compensa: hace falta 2,20 o más.",
           "calculo": "Media de 10 casas sin comisión y ajuste con el histórico: 46,6 %. La cuota pide un 46,5 %. Ventaja 0,1 %.",
-          "estado": "pendiente",
-          "marcador": ""
+          "estado": "fallada",
+          "marcador": "1-1"
         }
       ]
     },
@@ -1802,8 +1802,8 @@
           ],
           "riesgo": "El West Brom viene de empatar 0-0 en Lincoln, y si se atasca la cuota es muy baja para el riesgo. Solo hay cuotas de una casa. Cuota de anoche: no se ha podido volver a comprobar esta mañana. No compensa: hace falta 1,43.",
           "calculo": "Cuota de bet365 sin comisión y ajuste con el histórico. Ventaja -4,7 %. De cada 5 €: 1 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "fallada",
+          "marcador": "0-6",
           "local": {
             "color": "#122f67",
             "color2": "#ffffff",
@@ -1870,8 +1870,8 @@
           ],
           "riesgo": "El último Everton - City acabó 3-3 y fuera de casa el City solo ha ganado 4 de 8. Kovacic es baja. Casi en precio: compensa desde 1,67.",
           "calculo": "Media de 4 casas sin comisión (bet365, DraftKings, Stake y Melbet) y ajuste con el histórico: 61,1 %. La cuota pide un 61,7 %. Ventaja -1,0 %. De cada 5 €: 1 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "fallada",
+          "marcador": "0-0",
           "local": {
             "color": "#003399",
             "color2": "#ffffff",
@@ -2006,8 +2006,8 @@
           ],
           "riesgo": "Las dos patas son del mismo partido y la fórmula fija no las calcula: la probabilidad es una estimación, menos fiable que las demás. Falla si el City gana con goles de otros o si Haaland sale pronto. Fuera de casa el City ha ganado 4 de 8. Los superaumentos duran poco: comprueba que sigue.",
           "calculo": "Estimación, no fórmula fija: gana el City 60 % (cuotas 5,00 / 4,33 / 1,57 sin comisión) y, si gana, Haaland marca unas 3 de cada 4 veces: 44-46 %. Compensa a 2,50: ventaja +5 % a +15 %. De cada 5 €: 1,50 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "fallada",
+          "marcador": "0-0",
           "local": {
             "color": "#003399",
             "color2": "#ffffff",
@@ -2074,8 +2074,8 @@
           ],
           "riesgo": "Falla si falla una sola. Acertaría unas 4 de cada 10 veces y la comisión de la casa se paga en cada pata. No compensa: hace falta 2,34.",
           "calculo": "71,5 % x 61,1 % = 43,7 %. Ventaja -3,9 %. De cada 5 €: 0,50 €.",
-          "estado": "pendiente",
-          "marcador": ""
+          "estado": "fallada",
+          "marcador": "3-2 y 0-0"
         },
         {
           "partido": "Leeds + City",
@@ -2132,8 +2132,8 @@
           ],
           "riesgo": "Falla si falla una sola. Acertaría unas 3 de cada 10 veces y la comisión de la casa se paga en cada pata. No compensa: hace falta 3,15.",
           "calculo": "53,1 % x 61,1 % = 32,4 %. Ventaja -4,0 %. De cada 5 €: 0,50 €.",
-          "estado": "pendiente",
-          "marcador": ""
+          "estado": "fallada",
+          "marcador": "0-5 y 0-0"
         },
         {
           "partido": "Brighton + City",
@@ -2543,8 +2543,8 @@
           ],
           "riesgo": "Liga pequeña: hay menos datos y la probabilidad es menos fiable. El Rangers solo encaja 16 en 19, así que un 2-0 la hace fallar. Cuota de ayer, sin comprobar hoy. No compensa: hace falta 1,38.",
           "calculo": "Media de bet365 sin comisión y ajuste con el histórico: 74 %. La cuota pide un 75 %. Ventaja -1,4 %. De cada 5 €: 1 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "acertada",
+          "marcador": "3-0",
           "local": {
             "color": "#1b458f",
             "color2": "#ffffff",
@@ -2572,8 +2572,8 @@
           ],
           "riesgo": "El Forest solo ha marcado 17 goles en 17 partidos y no tiene a Chris Wood; al Newcastle le faltan Livramento y Jaouen, y Thiaw es duda. Statz ve el 1-1 como resultado más probable. Cuota de hace dos días. No compensa: hace falta 1,33.",
           "calculo": "Goles esperados: 1,60 y 1,17, con la media de 10 casas sin comisión. Modelo 77 %; la cuota pide un 80 %. Ventaja -3,8 %. De cada 5 €: 1,50 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "acertada",
+          "marcador": "2-2",
           "local": {
             "color": "#000000",
             "color2": "#ffffff",
@@ -2606,8 +2606,8 @@
           ],
           "riesgo": "El Bournemouth no gana en 5 partidos (2 empates y 3 derrotas) y tiene sancionado a Truffert. El ganador sale de una sola casa (Betway). Cuota de ayer. No compensa: hace falta 1,37.",
           "calculo": "Ganador de Betway sin comisión y ajuste con el histórico: 74,7 %. La cuota pide un 77,8 %. Ventaja -3,9 %. De cada 5 €: 1,50 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "acertada",
+          "marcador": "0-2",
           "local": {
             "color": "#1b458f",
             "color2": "#c4122e",
@@ -2640,8 +2640,8 @@
           ],
           "riesgo": "El Brentford empata mucho (8 de 17) y ha ganado 1 de sus 5 últimos. No tiene a Collins. La cuota es de Betway: en bet365 puede ser distinta. No compensa: hace falta 1,78.",
           "calculo": "Solo una casa (Betway) sin comisión y ajuste con el histórico: 57,6 %. La cuota pide un 58,8 %. Ventaja -2 %. De cada 5 €: 1 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "acertada",
+          "marcador": "1-3",
           "local": {
             "color": "#6cabdd",
             "color2": "#ffffff",
@@ -2674,8 +2674,8 @@
           ],
           "riesgo": "El Sunderland marca poco (0,94 por partido). Cuota de ayer, sin comprobar hoy. No compensa: hace falta 1,77.",
           "calculo": "Media de bet365 sin comisión y ajuste con el histórico: 57,7 %. La cuota pide un 60 %. Ventaja -3,8 %. De cada 5 €: 1 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "fallada",
+          "marcador": "2-0",
           "local": {
             "color": "#da291c",
             "color2": "#ffffff",
@@ -2708,8 +2708,8 @@
           ],
           "riesgo": "Los partidos del Bournemouth casi no pasan de la línea, y viene marcando poco. Es del mismo partido que el Bournemouth o empate. Cuota de ayer. No compensa: hace falta 1,77.",
           "calculo": "Media de bet365 sin comisión y ajuste con el histórico: 57,7 %. La cuota pide un 60 %. Ventaja -3,8 %. De cada 5 €: 1 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "fallada",
+          "marcador": "0-2",
           "local": {
             "color": "#1b458f",
             "color2": "#c4122e",
@@ -2742,8 +2742,8 @@
           ],
           "riesgo": "Bajas en el Newcastle (Livramento, Jaouen; Thiaw y Joelinton, duda). Statz ve el 1-1 como resultado más probable. Cuota de hace dos días. No compensa: hace falta 2,19.",
           "calculo": "Media de 6 casas sin comisión y ajuste con el histórico: 46,7 %. La cuota pide un 47,6 %. Ventaja -1,9 %. De cada 5 €: 0,50 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "fallada",
+          "marcador": "2-2",
           "local": {
             "color": "#000000",
             "color2": "#ffffff",
@@ -2776,8 +2776,8 @@
           ],
           "riesgo": "El Fulham solo ha marcado 15 goles en 17 partidos y lleva 9 sin ganar; el Arsenal encaja menos de 1 por partido. No compensa: hace falta 2,06.",
           "calculo": "Goles esperados: 0,80 y 2,05. Modelo 50 % y 4 casas 49,5 %: 49,7 %. La cuota pide un 51,3 %. Ventaja -3 %. De cada 5 €: 1 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "acertada",
+          "marcador": "1-2",
           "local": {
             "color": "#ffffff",
             "color2": "#000000",
@@ -2839,8 +2839,8 @@
           ],
           "riesgo": "Falla si falla una sola. Acertaría unas 3 de cada 10 veces y la comisión se paga en cada pata. No compensa: hace falta 2,96.",
           "calculo": "Producto de las probabilidades: 34,6 %. La cuota pide un 35,7 %. Ventaja -3,2 %. De cada 5 €: 0,50 €.",
-          "estado": "pendiente",
-          "marcador": ""
+          "estado": "fallada",
+          "marcador": "3-0 y 2-2"
         },
         {
           "partido": "Rangers + Fulham - Arsenal",
@@ -2892,8 +2892,8 @@
           ],
           "riesgo": "Falla si falla una sola. Acertaría unas 4 de cada 10 veces y la comisión se paga en cada pata. No compensa: hace falta 2,78.",
           "calculo": "Producto de las probabilidades: 36,8 %. La cuota pide un 38,5 %. Ventaja -4,4 %. De cada 5 €: 0,50 €.",
-          "estado": "pendiente",
-          "marcador": ""
+          "estado": "acertada",
+          "marcador": "3-0 y 1-2"
         },
         {
           "partido": "Rangers + Newcastle",
@@ -2945,8 +2945,8 @@
           ],
           "riesgo": "Falla si falla una sola. Acertaría unas 6 de cada 10 veces y la comisión se paga en cada pata. No compensa: hace falta 1,8.",
           "calculo": "Producto de las probabilidades: 57,0 %. La cuota pide un 59,9 %. Ventaja -4,8 %. De cada 5 €: 0,50 €.",
-          "estado": "pendiente",
-          "marcador": ""
+          "estado": "acertada",
+          "marcador": "3-0 y 2-2"
         },
         {
           "partido": "Newcastle + Fulham - Arsenal",
@@ -3003,8 +3003,8 @@
           ],
           "riesgo": "Falla si falla una sola. Acertaría unas 2 de cada 10 veces y la comisión se paga en cada pata. No compensa: hace falta 4,4.",
           "calculo": "Producto de las probabilidades: 23,2 %. La cuota pide un 24,4 %. Ventaja -5,1 %. De cada 5 €: 0,50 €.",
-          "estado": "pendiente",
-          "marcador": ""
+          "estado": "fallada",
+          "marcador": "2-2 y 1-2"
         },
         {
           "partido": "Man United + Newcastle",
@@ -3061,8 +3061,8 @@
           ],
           "riesgo": "Falla si falla una sola. Acertaría unas 3 de cada 10 veces y la comisión se paga en cada pata. No compensa: hace falta 3,79.",
           "calculo": "Producto de las probabilidades: 26,9 %. La cuota pide un 28,6 %. Ventaja -5,7 %. De cada 5 €: 0,50 €.",
-          "estado": "pendiente",
-          "marcador": ""
+          "estado": "fallada",
+          "marcador": "2-0 y 2-2"
         },
         {
           "partido": "Bournemouth + Newcastle",
@@ -3119,8 +3119,8 @@
           ],
           "riesgo": "Falla si falla una sola. Acertaría unas 3 de cada 10 veces y la comisión se paga en cada pata. No compensa: hace falta 2,93.",
           "calculo": "Producto de las probabilidades: 34,9 %. La cuota pide un 37,0 %. Ventaja -5,8 %. De cada 5 €: 0,50 €.",
-          "estado": "pendiente",
-          "marcador": ""
+          "estado": "fallada",
+          "marcador": "0-2 y 2-2"
         }
       ],
       "buscar": [
@@ -3264,6 +3264,115 @@
               "min": 1.24,
               "q": "El Villa encaja 1,35 por partido; en contra: baja de Ekitike.",
               "u": "https://footballpredictions.com/footballpredictions/?date=30-12-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-31",
+      "nota": "Nochevieja con muy poco fútbol: no hay partidos de las ligas europeas habituales entre las 10:00 de hoy y las 06:00 de mañana, así que solo hay una apuesta, de la liga saudí. Su cuota no es de bet365: es de 1xBet (y Megapari), vista en webs de comparación, porque no se ha encontrado ninguna cuota de bet365 para estos partidos; en bet365 España puede ser distinta. No compensa a ese precio y no se ha encontrado ningún fallo de cuota. Sin cuotas de goles ni de córners de ninguna casa, en «Más apuestas» solo hay ganador y doble oportunidad. No hay combinadas porque solo hay una apuesta. El importe de cada 5 € se da según la probabilidad, aunque no compense: no hace rentable ninguna apuesta.",
+      "picks": [
+        {
+          "partido": "Al Ittihad - Al Taawoun",
+          "competicion": "Liga saudí",
+          "hora": "18:00",
+          "apuesta": "Gana el Al Ittihad",
+          "cuota": 1.51,
+          "fuente_cuota": "1xBet (no bet365), según DailySports (31 dic, 1:00); Megapari da lo mismo en OddsCalendar (31 dic)",
+          "minima": 1.6,
+          "confianza": 64,
+          "porque": [
+            {
+              "t": "El Al Ittihad es 5.º con 33 puntos, solo ha perdido 1 de 16 partidos y lleva 31 goles a favor y 18 en contra",
+              "u": "https://dailysports.net/stat/football/al-ittihad-2-vs-al-taawoun/"
+            },
+            {
+              "t": "En casa no ha perdido: 5 victorias y 3 empates en 8 partidos",
+              "u": "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-taawoun-prediction-team-news-lineups_612050.html"
+            },
+            {
+              "t": "El Al Taawoun es 16.º: 2 puntos en 8 partidos fuera y solo 11 goles marcados en 16",
+              "u": "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-taawoun-prediction-team-news-lineups_612050.html"
+            }
+          ],
+          "riesgo": "Liga pequeña: hay menos datos y la probabilidad es menos fiable. El Al Ittihad empata mucho (6 de 16, 3 en casa) y Rios es duda; Al-Ghamdi no juega. La cuota es de 1xBet: si bet365 paga menos de 1,50, no entra en ninguna pestaña. No compensa: hace falta 1,60.",
+          "calculo": "Media de 6 casas sin comisión y ajuste con el histórico: 64 %. La cuota pide un 66 %. Ventaja -3,5 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#ffd200",
+            "color2": "#000000",
+            "dibujo": "rayas"
+          }
+        }
+      ],
+      "buscar": [
+        {
+          "partido": "Al Ittihad - Al Taawoun",
+          "hora": "18:00",
+          "filas": [
+            {
+              "m": "Gana el Al Ittihad",
+              "p": 64,
+              "min": 1.6,
+              "q": "Es 5.º con 33 puntos y marca 1,9 por partido; el Al Taawoun, 16.º, marca 0,7. En contra: el Al Ittihad ha empatado 6 de 16.",
+              "u": "https://dailysports.net/stat/football/al-ittihad-2-vs-al-taawoun/"
+            },
+            {
+              "m": "Al Ittihad o empate",
+              "p": 84,
+              "min": 1.22,
+              "q": "El Al Ittihad no ha perdido en casa (5 victorias y 3 empates) y el Al Taawoun solo tiene 2 puntos de 24 fuera.",
+              "u": "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-taawoun-prediction-team-news-lineups_612050.html"
+            },
+            {
+              "m": "No hay empate",
+              "p": 80,
+              "min": 1.28,
+              "q": "El Al Ittihad gana 9 de 16. En contra: 6 empates suyos y 6 del Al Taawoun.",
+              "u": "https://dailysports.net/stat/football/al-ittihad-2-vs-al-taawoun/"
+            },
+            {
+              "m": "Al Taawoun o empate",
+              "p": 36,
+              "min": 2.83,
+              "q": "Solo 2 victorias en 16 partidos y 24 goles encajados.",
+              "u": "https://dailysports.net/stat/football/al-ittihad-2-vs-al-taawoun/"
+            }
+          ]
+        },
+        {
+          "partido": "Al Ettifaq - Al Fayha",
+          "hora": "14:10",
+          "filas": [
+            {
+              "m": "Al Ettifaq o empate",
+              "p": 74,
+              "min": 1.38,
+              "q": "El Al Fayha solo suma 4 puntos en 8 partidos fuera y marca 0,63 por partido lejos de casa. En contra: el Al Ettifaq encaja 2,1 en casa.",
+              "u": "https://www.soccerstats.com/en-gb/leagues/saudi%20arabia/professional-league/saudiarabia/matches/al-ettifaq-vs-al-fayha/40214"
+            },
+            {
+              "m": "Gana el Al Ettifaq",
+              "p": 50,
+              "min": 2.05,
+              "q": "Es 9.º con 22 puntos; el Al Fayha, 12.º con 15. En contra: el Al Ettifaq solo ha ganado 2 de 8 en casa y ha perdido 3 de sus 4 últimos.",
+              "u": "https://www.sportsmole.co.uk/football/al-ittifaq/preview/al-ettifaq-vs-al-fayha-prediction-team-news-lineups_612054.html"
+            },
+            {
+              "m": "Al Fayha o empate",
+              "p": 50,
+              "min": 2.04,
+              "q": "El Al Fayha ha ganado 3 de los 5 últimos cara a cara. En contra: 0,5 puntos por partido fuera.",
+              "u": "https://dailysports.net/stat/football/al-ettifaq-vs-al-fayha/"
+            },
+            {
+              "m": "Gana el Al Fayha",
+              "p": 26,
+              "min": 3.97,
+              "q": "El Al Ettifaq encaja 2,13 por partido en casa. En contra: el Al Fayha tiene 7 bajas y solo 5 goles fuera.",
+              "u": "https://www.sportsmole.co.uk/football/al-ittifaq/preview/al-ettifaq-vs-al-fayha-prediction-team-news-lineups_612054.html"
             }
           ]
         }

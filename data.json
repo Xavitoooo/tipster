@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T09:50:00+01:00",
+  "actualizado": "2027-01-01T09:52:00+01:00",
   "dias": [
     {
       "fecha": "2026-12-16",
@@ -3298,8 +3298,8 @@
           ],
           "riesgo": "Liga pequeña: hay menos datos y la probabilidad es menos fiable. El Al Ittihad empata mucho (6 de 16, 3 en casa) y Rios es duda; Al-Ghamdi no juega. La cuota es de 1xBet: si bet365 paga menos de 1,50, no entra en ninguna pestaña. Cuota mínima: 1,60.",
           "calculo": "Media de 6 casas sin comisión y ajuste con el histórico: 64 %. La cuota pide un 66 %. Ventaja -3,5 %. De cada 5 €: 0,50 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "fallada",
+          "marcador": "2-2",
           "local": {
             "color": "#ffd200",
             "color2": "#000000",
@@ -3373,6 +3373,360 @@
               "min": 3.97,
               "q": "El Al Ettifaq encaja 2,13 por partido en casa. En contra: el Al Fayha tiene 7 bajas y solo 5 goles fuera.",
               "u": "https://www.sportsmole.co.uk/football/al-ittifaq/preview/al-ettifaq-vs-al-fayha-prediction-team-news-lineups_612054.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-01",
+      "nota": "Las cuotas de bet365 vienen de webs de comparación (Gainblers, SportyTrader y Oddspedia) y pueden variar en bet365 España; la del Leeds es de ayer. No se ha encontrado ningún fallo de cuota: en las tres apuestas bet365 paga menos que la media de las demás casas. Año Nuevo con poco donde elegir: para el resto de la Championship, la League One y la League Two no se han encontrado cuotas completas de bet365 ni datos contrastados, así que no hay apuestas de córners, tiros ni tarjetas, y no hay ninguna atrevida (las candidatas pasaban de -6 de ventaja o iban contra otra apuesta ya elegida). El Birmingham - Portsmouth queda solo en «Más apuestas» porque su ventaja (-6,7) pasa del límite. Las dos combinadas repiten al Middlesbrough y pueden caer juntas. El importe de cada 5 € se da según la probabilidad: no hace rentable ninguna apuesta.",
+      "picks": [
+        {
+          "partido": "Middlesbrough - Preston",
+          "competicion": "Championship",
+          "hora": "16:00",
+          "apuesta": "Gana el Middlesbrough",
+          "cuota": 1.27,
+          "fuente_cuota": "bet365, según Gainblers (1 ene, 3:14)",
+          "minima": 1.35,
+          "confianza": 76,
+          "porque": [
+            {
+              "t": "Es líder con 48 puntos (14 victorias, 6 empates y 4 derrotas) y lleva 44 goles a favor y 27 en contra",
+              "u": "https://thefootballfaithful.com/middlesbrough-vs-preston-north-end-prediction-odds-01-01-2027/"
+            },
+            {
+              "t": "El Preston tiene 19 puntos y ha encajado 39 goles en 24 partidos",
+              "u": "https://thefootballfaithful.com/middlesbrough-vs-preston-north-end-prediction-odds-01-01-2027/"
+            },
+            {
+              "t": "El Boro ha ganado 4 de sus 5 últimos, entre ellos un 3-1 en Preston el 12 de diciembre",
+              "u": "https://gainblers.com/us/bets/football/england/league-championship/middlesbrough-preston/"
+            }
+          ],
+          "riesgo": "El Preston viene de ganar 6-0 en West Brom y ha marcado en 9 de sus 10 últimos. Al Boro le faltan Alfie Jones, Pukstas y Lankshear. bet365 paga menos que la media de las demás casas. Cuota mínima: 1,35.",
+          "calculo": "Media de 5 casas sin comisión (bet365, DraftKings, Betfred, William Hill y Smarkets) y ajuste con el histórico: 76 %. La cuota pide un 78,7 %. Ventaja -3,5 %. De cada 5 €: 2 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#e11b22",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#ffffff",
+            "color2": "#0a2240",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Leeds - Everton",
+          "competicion": "Premier League",
+          "hora": "21:00",
+          "apuesta": "Gana el Leeds",
+          "cuota": 1.8,
+          "fuente_cuota": "bet365, según SportyTrader (31 dic, 17:47); Squawka daba 1,85 el 30 dic",
+          "minima": 1.86,
+          "confianza": 55,
+          "porque": [
+            {
+              "t": "El Leeds no ha perdido en casa en liga: 5 victorias y 3 empates, con solo 4 goles encajados",
+              "u": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html"
+            },
+            {
+              "t": "El Everton solo ha ganado 1 de sus 9 partidos fuera y no gana en liga desde principios de noviembre",
+              "u": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html"
+            },
+            {
+              "t": "El Leeds es 5.º con 30 puntos y +13 de diferencia; el Everton, 14.º con 19 y -7",
+              "u": "https://oddspedia.com/football/leeds-everton-51823"
+            }
+          ],
+          "riesgo": "El Leeds ha empatado 6 de 18 y perdió 0-2 con el Villa hace una semana. Bajas de Aaronson y Mateo Joseph; el Everton recupera a Grealish y a Barry (13 goles). Cuota de ayer, sin volver a comprobar hoy. Cuota mínima: 1,86.",
+          "calculo": "Media de 4 casas sin comisión (bet365, Stake, 1xBet y Melbet) y ajuste con el histórico: 55,1 %. La cuota pide un 55,6 %. Ventaja -0,9 %. De cada 5 €: 1 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#ffffff",
+            "color2": "#1d428a",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#003399",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Leeds - Everton",
+          "competicion": "Premier League",
+          "hora": "21:00",
+          "apuesta": "Menos de 2,5 goles",
+          "cuota": 1.8,
+          "fuente_cuota": "bet365, según Oddspedia (1 ene, 3:22); Squawka daba 1,72 el 30 dic",
+          "minima": 1.88,
+          "confianza": 54,
+          "porque": [
+            {
+              "t": "El 61 % de los partidos del Leeds y el 56 % de los del Everton han acabado con menos de 2,5 goles",
+              "u": "https://www.sportytrader.com/en/betting-tips/leeds-everton-397221/"
+            },
+            {
+              "t": "El Leeds encaja 0,8 goles por partido y el Everton marca 1,0",
+              "u": "https://oddspedia.com/football/leeds-everton-51823"
+            },
+            {
+              "t": "Los 8 últimos Leeds - Everton salen a 2,1 goles de media",
+              "u": "https://oddspedia.com/football/leeds-everton-51823"
+            }
+          ],
+          "riesgo": "Según SportyTrader, 5 de las 6 últimas salidas del Everton pasaron de 2,5 goles, y el Leeds viene de ganar 5-0 en Hull. Es del mismo partido que «Gana el Leeds»: un 2-1 o un 3-0 la hace fallar. Cuota mínima: 1,88.",
+          "calculo": "Media de bet365 sin comisión y ajuste con el histórico: 54,3 %. La cuota pide un 55,6 %. Ventaja -2,3 %. De cada 5 €: 1 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#ffffff",
+            "color2": "#1d428a",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#003399",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Middlesbrough + Leeds",
+          "competicion": "2 partidos",
+          "hora": "16:00",
+          "apuesta": "Combinada: gana el Middlesbrough y gana el Leeds",
+          "cuota": 2.29,
+          "fuente_cuota": "bet365, multiplicando las cuotas de cada apuesta",
+          "minima": 2.44,
+          "confianza": 42,
+          "patas": [
+            {
+              "partido": "Middlesbrough - Preston",
+              "hora": "16:00",
+              "apuesta": "Gana el Middlesbrough",
+              "cuota": 1.27,
+              "local": {
+                "color": "#e11b22",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#ffffff",
+                "color2": "#0a2240",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Leeds - Everton",
+              "hora": "21:00",
+              "apuesta": "Gana el Leeds",
+              "cuota": 1.8,
+              "local": {
+                "color": "#ffffff",
+                "color2": "#1d428a",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#003399",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Middlesbrough: líder con 48 puntos; el Preston tiene 19 y encaja 1,6 por partido",
+              "u": "https://thefootballfaithful.com/middlesbrough-vs-preston-north-end-prediction-odds-01-01-2027/"
+            },
+            {
+              "t": "Leeds: invicto en casa en liga (5 victorias y 3 empates) ante un Everton con 1 victoria en 9 salidas",
+              "u": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html"
+            }
+          ],
+          "riesgo": "Falla si falla una sola. Acertaría unas 4 de cada 10 veces y la comisión de la casa se paga en cada pata. Cuota mínima: 2,44.",
+          "calculo": "76 % x 55,1 % = 41,9 %. Ventaja -4,1 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Middlesbrough + Leeds - Everton",
+          "competicion": "2 partidos",
+          "hora": "16:00",
+          "apuesta": "Combinada: gana el Middlesbrough y menos de 2,5 goles en el Leeds - Everton",
+          "cuota": 2.29,
+          "fuente_cuota": "bet365, multiplicando las cuotas de cada apuesta",
+          "minima": 2.48,
+          "confianza": 41,
+          "patas": [
+            {
+              "partido": "Middlesbrough - Preston",
+              "hora": "16:00",
+              "apuesta": "Gana el Middlesbrough",
+              "cuota": 1.27,
+              "local": {
+                "color": "#e11b22",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#ffffff",
+                "color2": "#0a2240",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Leeds - Everton",
+              "hora": "21:00",
+              "apuesta": "Menos de 2,5 goles",
+              "cuota": 1.8,
+              "local": {
+                "color": "#ffffff",
+                "color2": "#1d428a",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#003399",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Middlesbrough: ha ganado 4 de sus 5 últimos, con un 3-1 en Preston el 12 de diciembre",
+              "u": "https://gainblers.com/us/bets/football/england/league-championship/middlesbrough-preston/"
+            },
+            {
+              "t": "Leeds - Everton: el 61 % de los partidos del Leeds y el 56 % de los del Everton acaban con menos de 2,5 goles",
+              "u": "https://www.sportytrader.com/en/betting-tips/leeds-everton-397221/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola. Acertaría unas 4 de cada 10 veces y la comisión de la casa se paga en cada pata. Cuota mínima: 2,48.",
+          "calculo": "76 % x 54,3 % = 41,3 %. Ventaja -5,5 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
+        }
+      ],
+      "buscar": [
+        {
+          "partido": "Leeds - Everton",
+          "hora": "21:00",
+          "filas": [
+            {
+              "m": "Leeds o empate",
+              "p": 81,
+              "min": 1.27,
+              "q": "El Leeds no ha perdido en casa en liga (5 victorias y 3 empates) y el Everton solo ha ganado 1 de 9 fuera.",
+              "u": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html"
+            },
+            {
+              "m": "Leeds, empate devuelve",
+              "p": 74,
+              "min": 1.38,
+              "q": "El Everton no gana en liga desde noviembre: empate, tres derrotas y empate en sus 5 últimos. En contra: el Leeds ha empatado 6 de 18.",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-leeds-vs-everton-01-01-27-premier-league/"
+            },
+            {
+              "m": "Más de 1,5 goles",
+              "p": 72,
+              "min": 1.42,
+              "q": "El 75 % de los partidos del Leeds y el 77 % de los del Everton han tenido 2 goles o más. En contra: el Leeds solo encaja 0,8 por partido.",
+              "u": "https://oddspedia.com/football/leeds-everton-51823"
+            },
+            {
+              "m": "Marca el Leeds",
+              "p": 81,
+              "min": 1.27,
+              "q": "El Leeds marca 1,5 goles por partido y el Everton encaja 1,4.",
+              "u": "https://oddspedia.com/football/leeds-everton-51823"
+            },
+            {
+              "m": "Everton, menos de 1,5 goles",
+              "p": 79,
+              "min": 1.3,
+              "q": "El Everton marca 1,0 por partido y el Leeds solo ha encajado 4 goles en 8 partidos en casa.",
+              "u": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html"
+            },
+            {
+              "m": "Marcan los dos",
+              "p": 48,
+              "min": 2.11,
+              "q": "Marcan los dos en el 40 % de los partidos del Leeds y en el 45 % de los del Everton.",
+              "u": "https://oddspedia.com/football/leeds-everton-51823"
+            }
+          ]
+        },
+        {
+          "partido": "Middlesbrough - Preston",
+          "hora": "16:00",
+          "filas": [
+            {
+              "m": "Gana el Middlesbrough",
+              "p": 76,
+              "min": 1.35,
+              "q": "Es líder con 48 puntos; el Preston tiene 19 y ha encajado 39 goles en 24 partidos.",
+              "u": "https://thefootballfaithful.com/middlesbrough-vs-preston-north-end-prediction-odds-01-01-2027/"
+            },
+            {
+              "m": "Middlesbrough o empate",
+              "p": 91,
+              "min": 1.12,
+              "q": "El Boro ha ganado 4 de sus 5 últimos y venció 3-1 en Preston el 12 de diciembre.",
+              "u": "https://gainblers.com/us/bets/football/england/league-championship/middlesbrough-preston/"
+            },
+            {
+              "m": "Middlesbrough, empate devuelve",
+              "p": 90,
+              "min": 1.14,
+              "q": "El Preston solo ha ganado 1 de sus 5 últimos. En contra: ese triunfo fue un 6-0 en West Brom.",
+              "u": "https://thefootballfaithful.com/middlesbrough-vs-preston-north-end-prediction-odds-01-01-2027/"
+            },
+            {
+              "m": "Preston o empate",
+              "p": 24,
+              "min": 4.25,
+              "q": "El Preston marca 1,8 por partido en sus 5 últimos. En contra: solo 19 puntos en 24 partidos.",
+              "u": "https://thefootballfaithful.com/middlesbrough-vs-preston-north-end-prediction-odds-01-01-2027/"
+            }
+          ]
+        },
+        {
+          "partido": "Birmingham - Portsmouth",
+          "hora": "16:00",
+          "filas": [
+            {
+              "m": "Gana el Birmingham",
+              "p": 56,
+              "min": 1.82,
+              "q": "Ganó 1-0 en Portsmouth el 12 de diciembre y el Portsmouth ha perdido 3 de sus 5 últimos. En contra: el Birmingham encajó 4 ante el Cardiff.",
+              "u": "https://gainblers.com/us/bets/football/england/league-championship/birmingham-portsmouth/"
+            },
+            {
+              "m": "Birmingham o empate",
+              "p": 81,
+              "min": 1.27,
+              "q": "En los cara a cara, 4 victorias del Birmingham, 5 empates y solo 1 del Portsmouth.",
+              "u": "https://gainblers.com/us/bets/football/england/league-championship/birmingham-portsmouth/"
+            },
+            {
+              "m": "Birmingham, empate devuelve",
+              "p": 74,
+              "min": 1.38,
+              "q": "El Portsmouth solo ha ganado 1 de sus 5 últimos y encajó 4 en Millwall.",
+              "u": "https://gainblers.com/us/bets/football/england/league-championship/birmingham-portsmouth/"
+            },
+            {
+              "m": "Portsmouth o empate",
+              "p": 44,
+              "min": 2.33,
+              "q": "El Birmingham solo ha ganado 2 de sus 5 últimos. En contra: el Portsmouth ha perdido 3 de 5.",
+              "u": "https://gainblers.com/us/bets/football/england/league-championship/birmingham-portsmouth/"
             }
           ]
         }

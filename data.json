@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T17:12:58+01:00",
+  "actualizado": "2027-01-02T17:21:41+01:00",
   "dias": [
     {
       "fecha": "2026-12-16",
@@ -3924,7 +3924,8 @@
             "color": "#670e36",
             "color2": "#95bfe5",
             "dibujo": "lisa"
-          }
+          },
+          "recomendada": "Es la más arriesgada: falla más veces de las que acierta. Al Villa le faltan tres centrocampistas y ha encajado 28 goles en 18 partidos. Por eso va con lo mínimo."
         },
         {
           "partido": "Brighton + Brentford",
@@ -4326,7 +4327,8 @@
             "color": "#a50044",
             "color2": "#004d98",
             "dibujo": "rayas"
-          }
+          },
+          "recomendada": "Es la más probable de las que quedan hoy. El Barça ha marcado 35 goles en sus 8 salidas, así que puede acercarse a los 3 él solo."
         },
         {
           "partido": "Toulouse - Angers",
@@ -4360,7 +4362,8 @@
             "color": "#111111",
             "color2": "#ffffff",
             "dibujo": "rayas"
-          }
+          },
+          "recomendada": "El Angers llega con 5 derrotas seguidas fuera, 16 goles encajados y 2 marcados. De las intermedias es la más probable, y su cuota es la única vista hoy."
         },
         {
           "partido": "Real Sociedad - Osasuna",
@@ -4578,7 +4581,8 @@
           "riesgo": "Falla si falla una sola pata, y la comisión de la casa se paga en cada una. Cuota mínima: 3,09.",
           "calculo": "60,3 % x 54,8 % = 33,0 %. Ventaja -3,5 %. De cada 5 €: 0,50 €.",
           "estado": "pendiente",
-          "marcador": ""
+          "marcador": "",
+          "recomendada": "Junta dos favoritos de ligas distintas y no repite ninguna de las otras recomendaciones, así que un solo fallo no las tumba todas."
         },
         {
           "partido": "Real Sociedad + Toulouse",

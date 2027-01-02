@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T09:52:00+01:00",
+  "actualizado": "2027-01-02T10:15:00+01:00",
   "dias": [
     {
       "fecha": "2026-12-16",
@@ -3407,8 +3407,8 @@
           ],
           "riesgo": "El Preston viene de ganar 6-0 en West Brom y ha marcado en 9 de sus 10 últimos. Al Boro le faltan Alfie Jones, Pukstas y Lankshear. bet365 paga menos que la media de las demás casas. Cuota mínima: 1,35.",
           "calculo": "Media de 5 casas sin comisión (bet365, DraftKings, Betfred, William Hill y Smarkets) y ajuste con el histórico: 76 %. La cuota pide un 78,7 %. Ventaja -3,5 %. De cada 5 €: 2 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "acertada",
+          "marcador": "7-1",
           "local": {
             "color": "#e11b22",
             "color2": "#ffffff",
@@ -3445,8 +3445,8 @@
           ],
           "riesgo": "El Leeds ha empatado 6 de 18 y perdió 0-2 con el Villa hace una semana. Bajas de Aaronson y Mateo Joseph; el Everton recupera a Grealish y a Barry (13 goles). Cuota de ayer, sin volver a comprobar hoy. Cuota mínima: 1,86.",
           "calculo": "Media de 4 casas sin comisión (bet365, Stake, 1xBet y Melbet) y ajuste con el histórico: 55,1 %. La cuota pide un 55,6 %. Ventaja -0,9 %. De cada 5 €: 1 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "acertada",
+          "marcador": "3-1",
           "local": {
             "color": "#ffffff",
             "color2": "#1d428a",
@@ -3483,8 +3483,8 @@
           ],
           "riesgo": "Según SportyTrader, 5 de las 6 últimas salidas del Everton pasaron de 2,5 goles, y el Leeds viene de ganar 5-0 en Hull. Es del mismo partido que «Gana el Leeds»: un 2-1 o un 3-0 la hace fallar. Cuota mínima: 1,88.",
           "calculo": "Media de bet365 sin comisión y ajuste con el histórico: 54,3 %. La cuota pide un 55,6 %. Ventaja -2,3 %. De cada 5 €: 1 €.",
-          "estado": "pendiente",
-          "marcador": "",
+          "estado": "fallada",
+          "marcador": "3-1",
           "local": {
             "color": "#ffffff",
             "color2": "#1d428a",
@@ -3551,8 +3551,8 @@
           ],
           "riesgo": "Falla si falla una sola. Acertaría unas 4 de cada 10 veces y la comisión de la casa se paga en cada pata. Cuota mínima: 2,44.",
           "calculo": "76 % x 55,1 % = 41,9 %. Ventaja -4,1 %. De cada 5 €: 0,50 €.",
-          "estado": "pendiente",
-          "marcador": ""
+          "estado": "acertada",
+          "marcador": "7-1 y 3-1"
         },
         {
           "partido": "Middlesbrough + Leeds - Everton",
@@ -3609,8 +3609,8 @@
           ],
           "riesgo": "Falla si falla una sola. Acertaría unas 4 de cada 10 veces y la comisión de la casa se paga en cada pata. Cuota mínima: 2,48.",
           "calculo": "76 % x 54,3 % = 41,3 %. Ventaja -5,5 %. De cada 5 €: 0,50 €.",
-          "estado": "pendiente",
-          "marcador": ""
+          "estado": "fallada",
+          "marcador": "7-1 y 3-1"
         }
       ],
       "buscar": [
@@ -3727,6 +3727,736 @@
               "min": 2.33,
               "q": "El Birmingham solo ha ganado 2 de sus 5 últimos. En contra: el Portsmouth ha perdido 3 de 5.",
               "u": "https://gainblers.com/us/bets/football/england/league-championship/birmingham-portsmouth/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-02",
+      "nota": "Las cuotas de bet365 vienen de webs de comparación (Gainblers, SportyTrader y Squawka) y pueden variar en bet365 España; son de la tarde y la noche del 1 de enero, sin volver a comprobar hoy. La de «Forest, empate devuelve» es de William Hill (no se ha visto la de bet365). No se ha encontrado ningún fallo de cuota: en todas bet365 paga igual o menos que la media de las demás casas. No hay más confiadas porque las demás candidatas (Brighton o empate, Brentford empate devuelve) dependen de otra apuesta ya elegida, y «Gana el Forest» no se publica porque depende de «Forest, empate devuelve». Sin cuotas de córners de bet365, y con las de BetMGM todas las de córners pasaban de -6 de ventaja. Las combinadas repiten al Brighton, al Brentford o al Forest y pueden caer juntas. El importe de cada 5 € se da según la probabilidad: no hace rentable ninguna apuesta. Pronósticos hechos con IA.",
+      "picks": [
+        {
+          "partido": "Nottingham Forest - Fulham",
+          "competicion": "Premier League",
+          "hora": "16:00",
+          "apuesta": "Forest, empate devuelve",
+          "cuota": 1.36,
+          "fuente_cuota": "William Hill, Coral y Ladbrokes, según The Football Faithful (31 dic); no se ha visto la de bet365",
+          "minima": 1.44,
+          "confianza": 71,
+          "porque": [
+            {
+              "t": "El Forest es 13.º con 19 puntos (19 goles a favor y 25 en contra); el Fulham, 18.º con 13 y 29 encajados en 18 partidos",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-nottingham-forest-vs-fulham-02-01-27-premier-league/"
+            },
+            {
+              "t": "El Fulham no gana en sus 5 últimos: un empate y cuatro derrotas (0-4 con el Brighton, 0-3 en Leeds)",
+              "u": "https://www.sportsgambler.com/betting-tips/football/nottingham-forest-vs-fulham-prediction-lineups-odds-2027-01-02/"
+            },
+            {
+              "t": "En sus 10 últimos, el Fulham recibe 5,2 tiros a puerta por partido y el Forest solo 3,8",
+              "u": "https://www.sportsgambler.com/betting-tips/football/nottingham-forest-vs-fulham-prediction-lineups-odds-2027-01-02/"
+            }
+          ],
+          "riesgo": "El Forest marca poco (1,06 por partido) y no tiene a Chris Wood ni a Savona; el último Forest - Fulham acabó 0-0. Si empatan, se devuelve el dinero. Cuota de otra casa y de hace dos días. Cuota mínima: 1,44.",
+          "calculo": "Media de 3 casas sin comisión y ajuste con el histórico: 70,8 %. La cuota pide un 73,5 %. Ventaja -3,6 %. De cada 5 €: 1,50 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#dd0000",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#ffffff",
+            "color2": "#000000",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Brighton - Man United",
+          "competicion": "Premier League",
+          "hora": "13:30",
+          "apuesta": "Gana el Brighton",
+          "cuota": 1.8,
+          "fuente_cuota": "bet365, según Gainblers (1 ene, 23:00); SportyTrader daba 1,82 (1 ene, 22:40)",
+          "minima": 1.84,
+          "confianza": 56,
+          "porque": [
+            {
+              "t": "En casa, el Brighton lleva 6 victorias, 1 empate y 1 derrota, con 21 goles a favor y 3 en contra",
+              "u": "https://gainblers.com/us/bets/football/england/premier-league/brighton-manchesterunited/"
+            },
+            {
+              "t": "El United no ha ganado ninguna de sus 9 salidas en liga: 3 empates, 6 derrotas y 8-19 en goles",
+              "u": "https://gainblers.com/us/bets/football/england/premier-league/brighton-manchesterunited/"
+            },
+            {
+              "t": "El Brighton es 3.º con 34 puntos y +25; el United, 15.º con 17 y -10",
+              "u": "https://www.sportytrader.com/en/betting-tips/brighton-manchester-united-397461/"
+            }
+          ],
+          "riesgo": "El United viene de ganar 2-0 al Forest y al Sunderland, y en los últimos cara a cara ha ganado 2 de 6. Dunk es baja en el Brighton. bet365 paga algo menos que la media de las demás casas. Cuota mínima: 1,84.",
+          "calculo": "Media de 10 casas sin comisión (bet365, Stake, Melbet, 7bet, Betfred, Ladbrokes, Coral, William Hill, BetMGM y DraftKings) y ajuste con el histórico: 55,7 %. La cuota pide un 55,6 %. Ventaja +0,2 %. De cada 5 €: 1 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#0057b8",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#da291c",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Brentford - Crystal Palace",
+          "competicion": "Premier League",
+          "hora": "16:00",
+          "apuesta": "Gana el Brentford",
+          "cuota": 1.61,
+          "fuente_cuota": "bet365, según Squawka (1 ene, 15:00)",
+          "minima": 1.67,
+          "confianza": 61,
+          "porque": [
+            {
+              "t": "El Brentford es 6.º con 29 puntos (7 victorias, 8 empates y 3 derrotas) y solo ha encajado 18 goles en 18 partidos",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-brentford-vs-crystal-palace-02-01-27-premier-league/"
+            },
+            {
+              "t": "El Palace es 19.º con 13 puntos y 41 goles encajados, el 2,28 por partido",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-brentford-vs-crystal-palace-02-01-27-premier-league/"
+            },
+            {
+              "t": "En sus 10 últimos, el Palace recibe 7,2 tiros a puerta por partido y solo hace 3,2",
+              "u": "https://www.sportsgambler.com/betting-tips/football/brentford-vs-crystal-palace-prediction-lineups-odds-2027-01-02/"
+            }
+          ],
+          "riesgo": "El Brentford ha empatado 8 de 18 y tiene muchas bajas (Collins, Hickey, Henry, Jensen y Callum Wilson). Al Palace le faltan Mateta y Sarr, pero ha perdido solo 1 de sus 5 últimos. bet365 paga menos que la media de las demás casas. Cuota mínima: 1,67.",
+          "calculo": "Media de 3 casas sin comisión (Betfred, William Hill y BetMGM) y ajuste con el histórico: 61,2 %. La cuota pide un 62,1 %. Ventaja -1,4 %. De cada 5 €: 1 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#e30613",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#1b458f",
+            "color2": "#c4122e",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Bournemouth - Aston Villa",
+          "competicion": "Premier League",
+          "hora": "18:30",
+          "apuesta": "Más de 2,5 goles",
+          "cuota": 1.61,
+          "fuente_cuota": "bet365, según Squawka (1 ene, 15:00)",
+          "minima": 1.72,
+          "confianza": 60,
+          "porque": [
+            {
+              "t": "Los partidos del Villa salen a 3,4 goles: 33 a favor y 28 en contra en 18 jornadas",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-bournemouth-vs-aston-villa-02-01-27-premier-league/"
+            },
+            {
+              "t": "En sus 5 últimos, los partidos del Bournemouth promedian 3,2 goles y los del Villa 3,8 (2-5 con el Liverpool, 6-0 en Coventry)",
+              "u": "https://thefootballfaithful.com/afc-bournemouth-vs-aston-villa-prediction-odds-02-01-2027/"
+            },
+            {
+              "t": "Al Villa le faltan Onana y Goretzka y João Gomes está sancionado; al Bournemouth, Truffert (sancionado), Juanlu y Tóth",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-bournemouth-vs-aston-villa-02-01-27-premier-league/"
+            }
+          ],
+          "riesgo": "El Bournemouth solo ha marcado 24 goles en 18 partidos y 1,2 por partido en sus 5 últimos. bet365 paga menos que la media de las demás casas. Cuota mínima: 1,72.",
+          "calculo": "Cuotas de Grosvenor sin comisión y ajuste con el histórico: 59,6 %. La cuota pide un 62,1 %. Ventaja -4,1 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#da291c",
+            "color2": "#000000",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#670e36",
+            "color2": "#95bfe5",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Bournemouth - Aston Villa",
+          "competicion": "Premier League",
+          "hora": "18:30",
+          "apuesta": "Gana el Bournemouth",
+          "cuota": 2.25,
+          "fuente_cuota": "bet365, según Squawka (1 ene, 15:00)",
+          "minima": 2.39,
+          "confianza": 43,
+          "porque": [
+            {
+              "t": "El Villa llega con tres bajas en el centro del campo: Onana, Goretzka y João Gomes (sancionado)",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-bournemouth-vs-aston-villa-02-01-27-premier-league/"
+            },
+            {
+              "t": "El Villa ha encajado 28 goles en 18 partidos y perdió 2-5 en casa con el Liverpool en su último partido",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-bournemouth-vs-aston-villa-02-01-27-premier-league/"
+            },
+            {
+              "t": "El Bournemouth viene de ganar 0-2 en Selhurst Park al Crystal Palace",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-bournemouth-vs-aston-villa-02-01-27-premier-league/"
+            }
+          ],
+          "riesgo": "Los datos van más bien en contra: el Villa es 8.º con 28 puntos y ganó 3 de sus 5 últimos, y el Bournemouth perdió 3 de sus 5 últimos, encajando 2 por partido. bet365 paga menos que la media de las demás casas. Cuota mínima: 2,39.",
+          "calculo": "Media de 4 casas sin comisión (Betfred, William Hill, Smarkets y DraftKings) y ajuste con el histórico: 42,7 %. La cuota pide un 44,4 %. Ventaja -4 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#da291c",
+            "color2": "#000000",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#670e36",
+            "color2": "#95bfe5",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Brighton + Brentford",
+          "competicion": "2 partidos",
+          "hora": "13:30",
+          "apuesta": "Combinada: gana el Brighton y gana el Brentford",
+          "cuota": 2.9,
+          "fuente_cuota": "Multiplicando las cuotas de cada apuesta (bet365)",
+          "minima": 3.0,
+          "confianza": 34,
+          "patas": [
+            {
+              "partido": "Brighton - Man United",
+              "hora": "13:30",
+              "apuesta": "Gana el Brighton",
+              "cuota": 1.8,
+              "local": {
+                "color": "#0057b8",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#da291c",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Brentford - Crystal Palace",
+              "hora": "16:00",
+              "apuesta": "Gana el Brentford",
+              "cuota": 1.61,
+              "local": {
+                "color": "#e30613",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#1b458f",
+                "color2": "#c4122e",
+                "dibujo": "rayas"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Brighton: 6 victorias en 8 partidos en casa; el United no gana fuera en 9",
+              "u": "https://gainblers.com/us/bets/football/england/premier-league/brighton-manchesterunited/"
+            },
+            {
+              "t": "Brentford: 6.º y 18 goles encajados; el Palace, 19.º con 41",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-brentford-vs-crystal-palace-02-01-27-premier-league/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola pata, y la comisión de la casa se paga en cada una. Cuota mínima: 3,0.",
+          "calculo": "55,7 % x 61,2 % = 34 %. Ventaja -1,1 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Brighton + Forest",
+          "competicion": "2 partidos",
+          "hora": "13:30",
+          "apuesta": "Combinada: gana el Brighton y Forest, empate devuelve",
+          "cuota": 2.45,
+          "fuente_cuota": "Multiplicando las cuotas de cada apuesta (la del Forest es de William Hill)",
+          "minima": 2.59,
+          "confianza": 39,
+          "patas": [
+            {
+              "partido": "Brighton - Man United",
+              "hora": "13:30",
+              "apuesta": "Gana el Brighton",
+              "cuota": 1.8,
+              "local": {
+                "color": "#0057b8",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#da291c",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Nottingham Forest - Fulham",
+              "hora": "16:00",
+              "apuesta": "Forest, empate devuelve",
+              "cuota": 1.36,
+              "local": {
+                "color": "#dd0000",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#ffffff",
+                "color2": "#000000",
+                "dibujo": "lisa"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Brighton: 6 victorias en 8 partidos en casa; el United no gana fuera en 9",
+              "u": "https://gainblers.com/us/bets/football/england/premier-league/brighton-manchesterunited/"
+            },
+            {
+              "t": "Forest: 13.º con 19 puntos; el Fulham no gana en sus 5 últimos",
+              "u": "https://www.sportsgambler.com/betting-tips/football/nottingham-forest-vs-fulham-prediction-lineups-odds-2027-01-02/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola pata, y la comisión de la casa se paga en cada una. Cuota mínima: 2,59.",
+          "calculo": "55,7 % x 70,8 % = 39 %. Ventaja -3,4 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Brighton + Bournemouth",
+          "competicion": "2 partidos",
+          "hora": "13:30",
+          "apuesta": "Combinada: gana el Brighton y gana el Bournemouth",
+          "cuota": 4.05,
+          "fuente_cuota": "Multiplicando las cuotas de cada apuesta (bet365)",
+          "minima": 4.29,
+          "confianza": 24,
+          "patas": [
+            {
+              "partido": "Brighton - Man United",
+              "hora": "13:30",
+              "apuesta": "Gana el Brighton",
+              "cuota": 1.8,
+              "local": {
+                "color": "#0057b8",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#da291c",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Bournemouth - Aston Villa",
+              "hora": "18:30",
+              "apuesta": "Gana el Bournemouth",
+              "cuota": 2.25,
+              "local": {
+                "color": "#da291c",
+                "color2": "#000000",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#670e36",
+                "color2": "#95bfe5",
+                "dibujo": "lisa"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Brighton: 6 victorias en 8 partidos en casa; el United no gana fuera en 9",
+              "u": "https://gainblers.com/us/bets/football/england/premier-league/brighton-manchesterunited/"
+            },
+            {
+              "t": "Bournemouth: al Villa le faltan Onana, Goretzka y João Gomes",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-bournemouth-vs-aston-villa-02-01-27-premier-league/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola pata, y la comisión de la casa se paga en cada una. Cuota mínima: 4,29.",
+          "calculo": "55,7 % x 42,7 % = 24 %. Ventaja -3,7 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Brighton + Bournemouth",
+          "competicion": "2 partidos",
+          "hora": "13:30",
+          "apuesta": "Combinada: gana el Brighton y más de 2,5 goles en el Bournemouth - Villa",
+          "cuota": 2.9,
+          "fuente_cuota": "Multiplicando las cuotas de cada apuesta (bet365)",
+          "minima": 3.08,
+          "confianza": 33,
+          "patas": [
+            {
+              "partido": "Brighton - Man United",
+              "hora": "13:30",
+              "apuesta": "Gana el Brighton",
+              "cuota": 1.8,
+              "local": {
+                "color": "#0057b8",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#da291c",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Bournemouth - Aston Villa",
+              "hora": "18:30",
+              "apuesta": "Más de 2,5 goles",
+              "cuota": 1.61,
+              "local": {
+                "color": "#da291c",
+                "color2": "#000000",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#670e36",
+                "color2": "#95bfe5",
+                "dibujo": "lisa"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Brighton: 6 victorias en 8 partidos en casa; el United no gana fuera en 9",
+              "u": "https://gainblers.com/us/bets/football/england/premier-league/brighton-manchesterunited/"
+            },
+            {
+              "t": "Bournemouth - Villa: los partidos del Villa salen a 3,4 goles",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-bournemouth-vs-aston-villa-02-01-27-premier-league/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola pata, y la comisión de la casa se paga en cada una. Cuota mínima: 3,08.",
+          "calculo": "55,7 % x 59,6 % = 33 %. Ventaja -3,7 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Brighton + Brentford + Forest",
+          "competicion": "3 partidos",
+          "hora": "13:30",
+          "apuesta": "Combinada: gana el Brighton, gana el Brentford y Forest, empate devuelve",
+          "cuota": 3.94,
+          "fuente_cuota": "Multiplicando las cuotas de cada apuesta (la del Forest es de William Hill)",
+          "minima": 4.23,
+          "confianza": 24,
+          "patas": [
+            {
+              "partido": "Brighton - Man United",
+              "hora": "13:30",
+              "apuesta": "Gana el Brighton",
+              "cuota": 1.8,
+              "local": {
+                "color": "#0057b8",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#da291c",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Brentford - Crystal Palace",
+              "hora": "16:00",
+              "apuesta": "Gana el Brentford",
+              "cuota": 1.61,
+              "local": {
+                "color": "#e30613",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#1b458f",
+                "color2": "#c4122e",
+                "dibujo": "rayas"
+              }
+            },
+            {
+              "partido": "Nottingham Forest - Fulham",
+              "hora": "16:00",
+              "apuesta": "Forest, empate devuelve",
+              "cuota": 1.36,
+              "local": {
+                "color": "#dd0000",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#ffffff",
+                "color2": "#000000",
+                "dibujo": "lisa"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Brighton: 6 victorias en 8 partidos en casa; el United no gana fuera en 9",
+              "u": "https://gainblers.com/us/bets/football/england/premier-league/brighton-manchesterunited/"
+            },
+            {
+              "t": "Brentford: 6.º y 18 goles encajados; el Palace, 19.º con 41",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-brentford-vs-crystal-palace-02-01-27-premier-league/"
+            },
+            {
+              "t": "Forest: 13.º con 19 puntos; el Fulham no gana en sus 5 últimos",
+              "u": "https://www.sportsgambler.com/betting-tips/football/nottingham-forest-vs-fulham-prediction-lineups-odds-2027-01-02/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola pata, y la comisión de la casa se paga en cada una. Cuota mínima: 4,23.",
+          "calculo": "55,7 % x 61,2 % x 70,8 % = 24 %. Ventaja -4,9 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Brentford + Forest",
+          "competicion": "2 partidos",
+          "hora": "16:00",
+          "apuesta": "Combinada: gana el Brentford y Forest, empate devuelve",
+          "cuota": 2.19,
+          "fuente_cuota": "Multiplicando las cuotas de cada apuesta (la del Forest es de William Hill)",
+          "minima": 2.36,
+          "confianza": 43,
+          "patas": [
+            {
+              "partido": "Brentford - Crystal Palace",
+              "hora": "16:00",
+              "apuesta": "Gana el Brentford",
+              "cuota": 1.61,
+              "local": {
+                "color": "#e30613",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#1b458f",
+                "color2": "#c4122e",
+                "dibujo": "rayas"
+              }
+            },
+            {
+              "partido": "Nottingham Forest - Fulham",
+              "hora": "16:00",
+              "apuesta": "Forest, empate devuelve",
+              "cuota": 1.36,
+              "local": {
+                "color": "#dd0000",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#ffffff",
+                "color2": "#000000",
+                "dibujo": "lisa"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Brentford: 6.º y 18 goles encajados; el Palace, 19.º con 41",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-brentford-vs-crystal-palace-02-01-27-premier-league/"
+            },
+            {
+              "t": "Forest: 13.º con 19 puntos; el Fulham no gana en sus 5 últimos",
+              "u": "https://www.sportsgambler.com/betting-tips/football/nottingham-forest-vs-fulham-prediction-lineups-odds-2027-01-02/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola pata, y la comisión de la casa se paga en cada una. Cuota mínima: 2,36.",
+          "calculo": "61,2 % x 70,8 % = 43 %. Ventaja -5,1 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
+        }
+      ],
+      "buscar": [
+        {
+          "partido": "Brighton - Man United",
+          "hora": "13:30",
+          "filas": [
+            {
+              "m": "Más de 1,5 goles",
+              "p": 86,
+              "min": 1.19,
+              "q": "El Brighton marca 2,63 por partido en casa y el United encaja 2,11 fuera. En contra: el Brighton solo encaja 0,38 en casa.",
+              "u": "https://gainblers.com/us/bets/football/england/premier-league/brighton-manchesterunited/"
+            },
+            {
+              "m": "Brighton o empate",
+              "p": 78,
+              "min": 1.31,
+              "q": "El Brighton ha perdido 1 de 8 en casa y el United no ha ganado ninguna de sus 9 salidas.",
+              "u": "https://gainblers.com/us/bets/football/england/premier-league/brighton-manchesterunited/"
+            },
+            {
+              "m": "Más de 1,5 goles del Brighton",
+              "p": 62,
+              "min": 1.64,
+              "q": "El Brighton lleva 21 goles en 8 partidos en casa y el United ha encajado 19 en 9 salidas.",
+              "u": "https://gainblers.com/us/bets/football/england/premier-league/brighton-manchesterunited/"
+            },
+            {
+              "m": "Marcan los dos",
+              "p": 63,
+              "min": 1.62,
+              "q": "En los 6 últimos del Brighton y del United marcaron los dos en el 67 %. En contra: el Brighton ha dejado la portería a cero en 5 de 8 en casa.",
+              "u": "https://www.sportytrader.com/en/betting-tips/brighton-manchester-united-397461/"
+            },
+            {
+              "m": "Gana el Brighton y más de 1,5 goles",
+              "p": 49,
+              "min": 2.07,
+              "q": "El Brighton gana 6 de 8 en casa con 2,63 goles por partido; el United ha encajado al menos 2 en sus 7 últimas salidas.",
+              "u": "https://www.sportytrader.com/en/betting-tips/brighton-manchester-united-397461/"
+            }
+          ]
+        },
+        {
+          "partido": "Brentford - Crystal Palace",
+          "hora": "16:00",
+          "filas": [
+            {
+              "m": "Más de 1,5 goles",
+              "p": 83,
+              "min": 1.23,
+              "q": "En sus 10 últimos, el Brentford marca 1,8 por partido y el Palace encaja 2,2.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/brentford-vs-crystal-palace-prediction-lineups-odds-2027-01-02/"
+            },
+            {
+              "m": "Más de 2,5 goles",
+              "p": 61,
+              "min": 1.67,
+              "q": "El Palace ha encajado 41 goles en 18 partidos y el Brentford ha marcado 32. En contra: el Brentford solo encaja 1 por partido.",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-brentford-vs-crystal-palace-02-01-27-premier-league/"
+            },
+            {
+              "m": "Más de 1,5 goles del Brentford",
+              "p": 63,
+              "min": 1.64,
+              "q": "El Palace recibe 7,2 tiros a puerta por partido en sus 10 últimos y encaja 2,28 goles por partido en la liga.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/brentford-vs-crystal-palace-prediction-lineups-odds-2027-01-02/"
+            },
+            {
+              "m": "Marcan los dos",
+              "p": 57,
+              "min": 1.79,
+              "q": "Los dos han visto marcar a ambos en el 60 % de sus 5 últimos. En contra: al Palace le faltan Mateta y Sarr.",
+              "u": "https://thefootballfaithful.com/brentford-vs-crystal-palace-prediction-odds-02-01-2027/"
+            },
+            {
+              "m": "Menos de 3,5 córners del Palace",
+              "p": 56,
+              "min": 1.82,
+              "q": "El Palace saca 2,2 córners por partido en sus 10 últimos (2,2 también fuera).",
+              "u": "https://www.sportsgambler.com/betting-tips/football/brentford-vs-crystal-palace-prediction-lineups-odds-2027-01-02/"
+            }
+          ]
+        },
+        {
+          "partido": "Bournemouth - Aston Villa",
+          "hora": "18:30",
+          "filas": [
+            {
+              "m": "Más de 1,5 goles",
+              "p": 82,
+              "min": 1.25,
+              "q": "Los partidos del Villa salen a 3,4 goles y los del Bournemouth a 2,6 en la liga.",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-bournemouth-vs-aston-villa-02-01-27-premier-league/"
+            },
+            {
+              "m": "Marca el Bournemouth",
+              "p": 81,
+              "min": 1.26,
+              "q": "El Villa ha encajado 28 goles en 18 partidos y le faltan Onana, Goretzka y João Gomes.",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-bournemouth-vs-aston-villa-02-01-27-premier-league/"
+            },
+            {
+              "m": "Marca el Villa",
+              "p": 76,
+              "min": 1.35,
+              "q": "El Villa marca 2,6 por partido en sus 5 últimos y el Bournemouth encaja 2,0.",
+              "u": "https://thefootballfaithful.com/afc-bournemouth-vs-aston-villa-prediction-odds-02-01-2027/"
+            },
+            {
+              "m": "Marcan los dos",
+              "p": 62,
+              "min": 1.65,
+              "q": "Los dos equipos han visto marcar a ambos en el 53 % de sus partidos de liga.",
+              "u": "https://thefootballfaithful.com/afc-bournemouth-vs-aston-villa-prediction-odds-02-01-2027/"
+            },
+            {
+              "m": "Más de 3,5 goles",
+              "p": 37,
+              "min": 2.74,
+              "q": "Villa 6-0 en Coventry y 2-5 con el Liverpool en sus dos últimos. En contra: el Bournemouth marca 1,2 por partido en sus 5 últimos.",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-bournemouth-vs-aston-villa-02-01-27-premier-league/"
+            }
+          ]
+        },
+        {
+          "partido": "Nottingham Forest - Fulham",
+          "hora": "16:00",
+          "filas": [
+            {
+              "m": "Forest o empate",
+              "p": 79,
+              "min": 1.3,
+              "q": "El Fulham no gana en sus 5 últimos (4 derrotas) y es 18.º con 13 puntos.",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-nottingham-forest-vs-fulham-02-01-27-premier-league/"
+            },
+            {
+              "m": "Más de 1,5 goles",
+              "p": 73,
+              "min": 1.39,
+              "q": "Los 5 últimos del Fulham promedian 3,2 goles y los del Forest 2,6. En contra: el Forest marca 1,06 por partido.",
+              "u": "https://thefootballfaithful.com/nottingham-forest-vs-fulham-prediction-odds-02-01-2027/"
+            },
+            {
+              "m": "Menos de 2,5 goles",
+              "p": 53,
+              "min": 1.95,
+              "q": "Forest (19) y Fulham (16) están entre los que menos marcan; el último cara a cara acabó 0-0.",
+              "u": "https://www.squawka.com/ca/news/premier-league/match-preview-nottingham-forest-vs-fulham-02-01-27-premier-league/"
+            },
+            {
+              "m": "El Fulham no marca",
+              "p": 39,
+              "min": 2.65,
+              "q": "El Forest recibe 3,8 tiros a puerta por partido en sus 10 últimos. En contra: el Fulham marcó en 3 de sus 5 últimos.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/nottingham-forest-vs-fulham-prediction-lineups-odds-2027-01-02/"
+            },
+            {
+              "m": "Menos de 9,5 córners",
+              "p": 53,
+              "min": 1.93,
+              "q": "El Forest saca 3,6 córners por partido y el Fulham 3,9 en sus 10 últimos.",
+              "u": "https://www.sportsgambler.com/betting-tips/football/nottingham-forest-vs-fulham-prediction-lineups-odds-2027-01-02/"
             }
           ]
         }

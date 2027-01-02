@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T09:53:00+01:00",
+  "actualizado": "2027-01-02T17:12:58+01:00",
   "dias": [
     {
       "fecha": "2026-12-16",
@@ -3734,7 +3734,7 @@
     },
     {
       "fecha": "2027-01-02",
-      "nota": "Las cuotas de bet365 vienen de webs de comparación (Gainblers, SportyTrader y Squawka) y pueden variar en bet365 España; son de la tarde y la noche del 1 de enero, sin volver a comprobar hoy. La de «Forest, empate devuelve» es de William Hill (no se ha visto la de bet365). No se ha encontrado ningún fallo de cuota: en todas bet365 paga igual o menos que la media de las demás casas. No hay más confiadas porque las demás candidatas (Brighton o empate, Brentford empate devuelve) dependen de otra apuesta ya elegida, y «Gana el Forest» no se publica porque depende de «Forest, empate devuelve». Sin cuotas de córners de bet365, y con las de BetMGM todas las de córners pasaban de -6 de ventaja. Las combinadas repiten al Brighton, al Brentford o al Forest y pueden caer juntas. El importe de cada 5 € se da según la probabilidad: no hace rentable ninguna apuesta. Pronósticos hechos con IA.",
+      "nota": "Ampliado por la tarde con España, Italia y Francia. Las cuotas de bet365 vienen de webs de comparación (Gainblers, SportyTrader y Squawka) y pueden variar en bet365 España; son de la tarde y la noche del 1 de enero, sin volver a comprobar hoy. La de «Forest, empate devuelve» es de William Hill (no se ha visto la de bet365). No se ha encontrado ningún fallo de cuota: en todas bet365 paga igual o menos que la media de las demás casas. No hay más confiadas porque las demás candidatas (Brighton o empate, Brentford empate devuelve) dependen de otra apuesta ya elegida, y «Gana el Forest» no se publica porque depende de «Forest, empate devuelve». Sin cuotas de córners de bet365, y con las de BetMGM todas las de córners pasaban de -6 de ventaja. Las combinadas repiten al Brighton, al Brentford o al Forest y pueden caer juntas. El importe de cada 5 € se da según la probabilidad: no hace rentable ninguna apuesta. Pronósticos hechos con IA. Las apuestas añadidas por la tarde también repiten equipos en las combinadas, y sus cuotas son casi todas del 1 de enero.",
       "picks": [
         {
           "partido": "Nottingham Forest - Fulham",
@@ -4293,9 +4293,584 @@
           "calculo": "61,2 % x 70,8 % = 43 %. Ventaja -5,1 %. De cada 5 €: 0,50 €.",
           "estado": "pendiente",
           "marcador": ""
+        },
+        {
+          "partido": "Espanyol - Barcelona",
+          "competicion": "LaLiga",
+          "hora": "21:00",
+          "apuesta": "Más de 2,5 goles",
+          "cuota": 1.29,
+          "fuente_cuota": "bet365, según Statz (31 dic); SportyTrader daba 1,31 en otra casa",
+          "minima": 1.36,
+          "confianza": 75,
+          "porque": [
+            {
+              "t": "Los 10 últimos partidos del Barcelona han tenido 3 goles o más",
+              "u": "https://gainblers.com/ca/bets/football/spain/liga-primera-division/espanyol-barcelona/"
+            },
+            {
+              "t": "El Barcelona ha ganado sus 8 salidas y ha marcado 35 goles en ellas",
+              "u": "https://gainblers.com/us/picks/football/spain/liga-primera-division/prediction-espanyol-barcelona-02-01-2027/"
+            }
+          ],
+          "riesgo": "Solo 4 de los 10 últimos partidos del Espanyol llegaron a 3 goles, y Lamine Yamal es baja. Cuota mínima: 1,36.",
+          "calculo": "Media de 2 filas de cuotas sin comisión y ajuste con el histórico: 75,3 %. La cuota pide un 77,5 %. Ventaja -2,9 %. De cada 5 €: 1,50 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#1c6dd0",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#a50044",
+            "color2": "#004d98",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Toulouse - Angers",
+          "competicion": "Ligue 1",
+          "hora": "21:00",
+          "apuesta": "Gana el Toulouse",
+          "cuota": 1.5,
+          "fuente_cuota": "bet365, según Squawka (2 ene)",
+          "minima": 1.56,
+          "confianza": 66,
+          "porque": [
+            {
+              "t": "El Angers ha perdido sus 5 últimas salidas, con 16 goles encajados y 2 marcados",
+              "u": "https://www.sportskeeda.com/football/toulouse-vs-angers-prediction-betting-tips-january-2nd-2027"
+            },
+            {
+              "t": "Es el 17.º y solo lleva 5 goles fuera de casa en toda la temporada",
+              "u": "https://footballwhispers.com/blog/toulouse-vs-angers-prediction-02-01-2027/"
+            }
+          ],
+          "riesgo": "El Toulouse tampoco es muy fiable en casa: 4 victorias, 2 empates y 4 derrotas en las 10 últimas. Cuota mínima: 1,56.",
+          "calculo": "Media de 4 filas de cuotas sin comisión, con Pinnacle, y ajuste con el histórico: 65,7 %. La cuota pide un 66,7 %. Ventaja -1,4 %. De cada 5 €: 1,50 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#5b2d8e",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#111111",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Real Sociedad - Osasuna",
+          "competicion": "LaLiga",
+          "hora": "18:30",
+          "apuesta": "Gana la Real Sociedad",
+          "cuota": 1.62,
+          "fuente_cuota": "bet365, según SportyTrader (1 ene)",
+          "minima": 1.7,
+          "confianza": 60,
+          "porque": [
+            {
+              "t": "El Osasuna ha perdido 6 de sus 8 salidas y ha encajado 25 goles en ellas",
+              "u": "https://betsuites.com/pronosticos/futbol/la-liga/real-sociedad-vs-osasuna-02-01-2027/"
+            },
+            {
+              "t": "Solo lleva 17 goles en 17 jornadas, y Boyomo y Moncayola no juegan por sanción",
+              "u": "https://betsuites.com/pronosticos/futbol/la-liga/real-sociedad-vs-osasuna-02-01-2027/"
+            }
+          ],
+          "riesgo": "La Real ha encajado 37 goles en 18 jornadas y solo ha ganado uno de sus 5 últimos partidos. Cuota mínima: 1,70.",
+          "calculo": "Media de 3 filas de cuotas sin comisión y ajuste con el histórico: 60,3 %. La cuota pide un 61,7 %. Ventaja -2,3 %. De cada 5 €: 1 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#0a5bb5",
+            "color2": "#ffffff",
+            "dibujo": "rayas"
+          },
+          "visitante": {
+            "color": "#c8102e",
+            "color2": "#0a2240",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Lorient - Auxerre",
+          "competicion": "Ligue 1",
+          "hora": "21:00",
+          "apuesta": "Gana el Lorient",
+          "cuota": 1.65,
+          "fuente_cuota": "bet365, según SportyTrader (sin hora)",
+          "minima": 1.73,
+          "confianza": 59,
+          "porque": [
+            {
+              "t": "El Lorient es el que menos goles encaja de la liga: 11 en 14 partidos",
+              "u": "https://www.bleachernation.com/picks/2027/01/02/fc-lorient-vs-aj-auxerre-prediction-picks-live-odds-jan-2/"
+            },
+            {
+              "t": "El Auxerre es 16.º, ha encajado 29 y lleva 7 partidos de liga sin ganar",
+              "u": "https://dailysports.net/predictions/the-leagues-best-defence-against-a-struggling-opponent-lorient-vs-auxerre-prediction-02012027/"
+            }
+          ],
+          "riesgo": "El Lorient marca poco, un gol por partido, y cuando ha sido favorito solo ha ganado 1 de 6. Cuota mínima: 1,73.",
+          "calculo": "Media de 3 filas de cuotas sin comisión, con Pinnacle, y ajuste con el histórico: 59,0 %. La cuota pide un 60,6 %. Ventaja -2,6 %. De cada 5 €: 1 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#f58113",
+            "color2": "#111111",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#ffffff",
+            "color2": "#1b4b9b",
+            "dibujo": "lisa"
+          }
+        },
+        {
+          "partido": "Monza - Milan",
+          "competicion": "Serie A",
+          "hora": "20:45",
+          "apuesta": "Gana el Milan",
+          "cuota": 1.8,
+          "fuente_cuota": "bet365, según SportyTrader (1 ene)",
+          "minima": 1.87,
+          "confianza": 55,
+          "porque": [
+            {
+              "t": "El Milan es 3.º con 35 puntos y solo ha perdido un partido en toda la temporada",
+              "u": "https://statz.ai/news/19713452-monza-vs-ac-milan-predictions-betting-tips"
+            },
+            {
+              "t": "En sus 6 últimos partidos marca 1,8 goles y encaja 0,7",
+              "u": "https://www.sportytrader.com/en/betting-tips/monza-ac-milan-397432/"
+            }
+          ],
+          "riesgo": "El Monza ha ganado los 3 últimos y viene de ganar a la Juventus. El Milan ha empatado los 2 últimos y tiene varias bajas. Cuota mínima: 1,87.",
+          "calculo": "Media de 5 casas sin comisión, con Pinnacle, y ajuste con el histórico: 54,8 %. La cuota pide un 55,6 %. Ventaja -1,3 %. De cada 5 €: 1 €.",
+          "estado": "pendiente",
+          "marcador": "",
+          "local": {
+            "color": "#e4002b",
+            "color2": "#ffffff",
+            "dibujo": "lisa"
+          },
+          "visitante": {
+            "color": "#d0021b",
+            "color2": "#111111",
+            "dibujo": "rayas"
+          }
+        },
+        {
+          "partido": "Milan + Toulouse",
+          "competicion": "2 partidos",
+          "hora": "20:45",
+          "apuesta": "Combinada: gana el Milan y gana el Toulouse",
+          "cuota": 2.7,
+          "fuente_cuota": "Multiplicando las cuotas de cada apuesta (bet365)",
+          "minima": 2.84,
+          "confianza": 36,
+          "patas": [
+            {
+              "partido": "Monza - Milan",
+              "hora": "20:45",
+              "apuesta": "Gana el Milan",
+              "cuota": 1.8,
+              "local": {
+                "color": "#e4002b",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#d0021b",
+                "color2": "#111111",
+                "dibujo": "rayas"
+              }
+            },
+            {
+              "partido": "Toulouse - Angers",
+              "hora": "21:00",
+              "apuesta": "Gana el Toulouse",
+              "cuota": 1.5,
+              "local": {
+                "color": "#5b2d8e",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#111111",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Milan: una sola derrota en toda la temporada",
+              "u": "https://statz.ai/news/19713452-monza-vs-ac-milan-predictions-betting-tips"
+            },
+            {
+              "t": "Toulouse: el Angers ha perdido sus 5 últimas salidas",
+              "u": "https://www.sportskeeda.com/football/toulouse-vs-angers-prediction-betting-tips-january-2nd-2027"
+            }
+          ],
+          "riesgo": "Falla si falla una sola pata, y la comisión de la casa se paga en cada una. Cuota mínima: 2,84.",
+          "calculo": "54,8 % x 65,7 % = 36,0 %. Ventaja -2,8 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Real Sociedad + Milan",
+          "competicion": "2 partidos",
+          "hora": "18:30",
+          "apuesta": "Combinada: gana la Real Sociedad y gana el Milan",
+          "cuota": 2.92,
+          "fuente_cuota": "Multiplicando las cuotas de cada apuesta (bet365)",
+          "minima": 3.09,
+          "confianza": 33,
+          "patas": [
+            {
+              "partido": "Real Sociedad - Osasuna",
+              "hora": "18:30",
+              "apuesta": "Gana la Real Sociedad",
+              "cuota": 1.62,
+              "local": {
+                "color": "#0a5bb5",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#c8102e",
+                "color2": "#0a2240",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Monza - Milan",
+              "hora": "20:45",
+              "apuesta": "Gana el Milan",
+              "cuota": 1.8,
+              "local": {
+                "color": "#e4002b",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#d0021b",
+                "color2": "#111111",
+                "dibujo": "rayas"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Real Sociedad: el Osasuna ha perdido 6 de 8 salidas",
+              "u": "https://betsuites.com/pronosticos/futbol/la-liga/real-sociedad-vs-osasuna-02-01-2027/"
+            },
+            {
+              "t": "Milan: una sola derrota en toda la temporada",
+              "u": "https://statz.ai/news/19713452-monza-vs-ac-milan-predictions-betting-tips"
+            }
+          ],
+          "riesgo": "Falla si falla una sola pata, y la comisión de la casa se paga en cada una. Cuota mínima: 3,09.",
+          "calculo": "60,3 % x 54,8 % = 33,0 %. Ventaja -3,5 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Real Sociedad + Toulouse",
+          "competicion": "2 partidos",
+          "hora": "18:30",
+          "apuesta": "Combinada: gana la Real Sociedad y gana el Toulouse",
+          "cuota": 2.43,
+          "fuente_cuota": "Multiplicando las cuotas de cada apuesta (bet365)",
+          "minima": 2.58,
+          "confianza": 40,
+          "patas": [
+            {
+              "partido": "Real Sociedad - Osasuna",
+              "hora": "18:30",
+              "apuesta": "Gana la Real Sociedad",
+              "cuota": 1.62,
+              "local": {
+                "color": "#0a5bb5",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#c8102e",
+                "color2": "#0a2240",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Toulouse - Angers",
+              "hora": "21:00",
+              "apuesta": "Gana el Toulouse",
+              "cuota": 1.5,
+              "local": {
+                "color": "#5b2d8e",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#111111",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Real Sociedad: el Osasuna ha perdido 6 de 8 salidas",
+              "u": "https://betsuites.com/pronosticos/futbol/la-liga/real-sociedad-vs-osasuna-02-01-2027/"
+            },
+            {
+              "t": "Toulouse: el Angers ha perdido sus 5 últimas salidas",
+              "u": "https://www.sportskeeda.com/football/toulouse-vs-angers-prediction-betting-tips-january-2nd-2027"
+            }
+          ],
+          "riesgo": "Falla si falla una sola pata, y la comisión de la casa se paga en cada una. Cuota mínima: 2,58.",
+          "calculo": "60,3 % x 65,7 % = 39,6 %. Ventaja -3,7 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Milan + Barcelona",
+          "competicion": "2 partidos",
+          "hora": "20:45",
+          "apuesta": "Combinada: gana el Milan y más de 2,5 goles en el Espanyol - Barcelona",
+          "cuota": 2.32,
+          "fuente_cuota": "Multiplicando las cuotas de cada apuesta (bet365)",
+          "minima": 2.48,
+          "confianza": 41,
+          "patas": [
+            {
+              "partido": "Monza - Milan",
+              "hora": "20:45",
+              "apuesta": "Gana el Milan",
+              "cuota": 1.8,
+              "local": {
+                "color": "#e4002b",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#d0021b",
+                "color2": "#111111",
+                "dibujo": "rayas"
+              }
+            },
+            {
+              "partido": "Espanyol - Barcelona",
+              "hora": "21:00",
+              "apuesta": "Más de 2,5 goles",
+              "cuota": 1.29,
+              "local": {
+                "color": "#1c6dd0",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#a50044",
+                "color2": "#004d98",
+                "dibujo": "rayas"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Milan: una sola derrota en toda la temporada",
+              "u": "https://statz.ai/news/19713452-monza-vs-ac-milan-predictions-betting-tips"
+            },
+            {
+              "t": "Barcelona: 10 partidos seguidos con 3 goles o más",
+              "u": "https://gainblers.com/ca/bets/football/spain/liga-primera-division/espanyol-barcelona/"
+            }
+          ],
+          "riesgo": "Falla si falla una sola pata, y la comisión de la casa se paga en cada una. Cuota mínima: 2,48.",
+          "calculo": "54,8 % x 75,3 % = 41,3 %. Ventaja -4,3 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
+        },
+        {
+          "partido": "Real Sociedad + Milan + Toulouse",
+          "competicion": "3 partidos",
+          "hora": "18:30",
+          "apuesta": "Combinada: gana la Real Sociedad, gana el Milan y gana el Toulouse",
+          "cuota": 4.37,
+          "fuente_cuota": "Multiplicando las cuotas de cada apuesta (bet365)",
+          "minima": 4.7,
+          "confianza": 22,
+          "patas": [
+            {
+              "partido": "Real Sociedad - Osasuna",
+              "hora": "18:30",
+              "apuesta": "Gana la Real Sociedad",
+              "cuota": 1.62,
+              "local": {
+                "color": "#0a5bb5",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              },
+              "visitante": {
+                "color": "#c8102e",
+                "color2": "#0a2240",
+                "dibujo": "lisa"
+              }
+            },
+            {
+              "partido": "Monza - Milan",
+              "hora": "20:45",
+              "apuesta": "Gana el Milan",
+              "cuota": 1.8,
+              "local": {
+                "color": "#e4002b",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#d0021b",
+                "color2": "#111111",
+                "dibujo": "rayas"
+              }
+            },
+            {
+              "partido": "Toulouse - Angers",
+              "hora": "21:00",
+              "apuesta": "Gana el Toulouse",
+              "cuota": 1.5,
+              "local": {
+                "color": "#5b2d8e",
+                "color2": "#ffffff",
+                "dibujo": "lisa"
+              },
+              "visitante": {
+                "color": "#111111",
+                "color2": "#ffffff",
+                "dibujo": "rayas"
+              }
+            }
+          ],
+          "porque": [
+            {
+              "t": "Real Sociedad: el Osasuna ha perdido 6 de 8 salidas",
+              "u": "https://betsuites.com/pronosticos/futbol/la-liga/real-sociedad-vs-osasuna-02-01-2027/"
+            },
+            {
+              "t": "Milan: una sola derrota en toda la temporada",
+              "u": "https://statz.ai/news/19713452-monza-vs-ac-milan-predictions-betting-tips"
+            },
+            {
+              "t": "Toulouse: el Angers ha perdido sus 5 últimas salidas",
+              "u": "https://www.sportskeeda.com/football/toulouse-vs-angers-prediction-betting-tips-january-2nd-2027"
+            }
+          ],
+          "riesgo": "Falla si falla una sola pata, y la comisión de la casa se paga en cada una. Cuota mínima: 4,70.",
+          "calculo": "60,3 % x 54,8 % x 65,7 % = 21,7 %. Ventaja -5,1 %. De cada 5 €: 0,50 €.",
+          "estado": "pendiente",
+          "marcador": ""
         }
       ],
       "buscar": [
+        {
+          "partido": "Valladolid - Burgos (Segunda)",
+          "hora": "18:30",
+          "filas": [
+            {
+              "m": "Más de 1,5 goles",
+              "p": 71,
+              "min": 1.43,
+              "q": "El Valladolid encaja siempre: lleva 10 partidos seguidos recibiendo gol. En contra: el Burgos se quedó sin marcar en 3 de 7 salidas.",
+              "u": "https://gainblers.com/us/bets/football/spain/segunda-division/valladolid-burgos/"
+            },
+            {
+              "m": "Valladolid marca",
+              "p": 80,
+              "min": 1.29,
+              "q": "Ha marcado al menos 2 goles en 6 de sus 7 últimos partidos de liga en casa.",
+              "u": "https://scores24.live/en/soccer/m-03-01-2027-real-valladolid-burgos-cf-prediction"
+            },
+            {
+              "m": "Marcan los dos",
+              "p": 49,
+              "min": 2.09,
+              "q": "Ha pasado en 8 de los 10 últimos partidos del Valladolid.",
+              "u": "https://gainblers.com/us/bets/football/spain/segunda-division/valladolid-burgos/"
+            },
+            {
+              "m": "Gana el Valladolid",
+              "p": 53,
+              "min": 1.92,
+              "q": "Viene de ganar al Almería, segundo. En contra: el Burgos va por encima en la tabla y solo ha perdido por 2 o más goles en 2 de 25 partidos.",
+              "u": "https://scores24.live/en/soccer/m-03-01-2027-real-valladolid-burgos-cf-prediction"
+            }
+          ]
+        },
+        {
+          "partido": "Espanyol - Barcelona",
+          "hora": "21:00",
+          "filas": [
+            {
+              "m": "Barcelona más de 1,5 goles",
+              "p": 82,
+              "min": 1.25,
+              "q": "Lleva 35 goles en 8 salidas, más de 4 por partido.",
+              "u": "https://gainblers.com/us/picks/football/spain/liga-primera-division/prediction-espanyol-barcelona-02-01-2027/"
+            },
+            {
+              "m": "Barcelona más de 2,5 goles",
+              "p": 61,
+              "min": 1.68,
+              "q": "Lleva 71 goles en liga, unos 4 por partido.",
+              "u": "https://thefootballfaithful.com/espanyol-vs-fc-barcelona-prediction-odds-02-01-2027/"
+            },
+            {
+              "m": "Más de 3,5 goles",
+              "p": 56,
+              "min": 1.84,
+              "q": "bet365 lo pagaba a 1,73, según Gainblers. Los 5 últimos duelos entre los dos rondan los 4 goles de media.",
+              "u": "https://gainblers.com/us/picks/football/spain/liga-primera-division/prediction-espanyol-barcelona-02-01-2027/"
+            },
+            {
+              "m": "Espanyol marca",
+              "p": 55,
+              "min": 1.85,
+              "q": "Solo se ha quedado sin marcar en 1 de sus 10 últimos partidos.",
+              "u": "https://gainblers.com/ca/bets/football/spain/liga-primera-division/espanyol-barcelona/"
+            }
+          ]
+        },
+        {
+          "partido": "Lorient - Auxerre",
+          "hora": "21:00",
+          "filas": [
+            {
+              "m": "Lorient o empate",
+              "p": 84,
+              "min": 1.23,
+              "q": "No ha perdido en 5 de sus 6 últimos partidos de liga en casa.",
+              "u": "https://www.sportskeeda.com/football/lorient-vs-auxerre-prediction-betting-tips-january-2nd-2027"
+            },
+            {
+              "m": "Lorient marca",
+              "p": 83,
+              "min": 1.24,
+              "q": "El Auxerre ha encajado 29 goles en 14 partidos.",
+              "u": "https://www.bleachernation.com/picks/2027/01/02/fc-lorient-vs-aj-auxerre-prediction-picks-live-odds-jan-2/"
+            },
+            {
+              "m": "Menos de 3,5 goles",
+              "p": 74,
+              "min": 1.37,
+              "q": "En los partidos del Lorient se marcan 1,8 goles de media: 14 a favor y 11 en contra en 14.",
+              "u": "https://www.bleachernation.com/picks/2027/01/02/fc-lorient-vs-aj-auxerre-prediction-picks-live-odds-jan-2/"
+            }
+          ]
+        },
         {
           "partido": "Brighton - Man United",
           "hora": "13:30",
